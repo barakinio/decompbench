@@ -39,7 +39,13 @@ def run(cmd, cwd=None, timeout=120):
     return p.returncode, (p.stdout + p.stderr)[-2000:]
 
 
-def evaluate(opt, rec, code, base_dir):
+def evaluate_build_only(opt, rec, code):
+    """Compile and link only, without running tests (used for compiler feedback)."""
+    base = prepare_base(opt)
+    return evaluate(opt, rec, code, base, run_tests=False)
+
+
+def evaluate(opt, rec, code, base_dir, run_tests=True):
     """Build with one function replaced; return the tier 1 and tier 2 outcome."""
     out = {"name": rec["name"], "compiles": False, "links": False, "tests_pass": False,
            "error": None}
@@ -80,6 +86,8 @@ def evaluate(opt, rec, code, base_dir):
             out["error"] = "link infcover: " + log
             return out
         out["links"] = True
+        if not run_tests:
+            return out
         rc, log = run(["ldd", os.path.join(w, "minigzip")])
         if os.path.join(w, "libz.so.1") not in log:
             out["error"] = "harness: driver does not load the rebuilt library: " + log

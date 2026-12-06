@@ -1,0 +1,44 @@
+[
+ {
+  "name": "_tr_align",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpz3xwu164/trees.c:969:5: error: call to undeclared function 'sub_417eb0'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  969 |     sub_417eb0(a0);\n      |     ^\n/tmp/tmpz3xwu164/trees.c:969:5: note: did you mean 'sub_417fc0'?\n/tmp/tmpz3xwu164/trees.c:904:6: note: 'sub_417fc0' declared here\n  904 | void sub_417fc0(st_417fc0_0 *a0)\n      |      ^\n1 error generated.\n"
+ },
+ {
+  "name": "_tr_flush_bits",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpxhbu1gmk/trees.c:883:5: error: call to undeclared function 'sub_417eb0'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  883 |     sub_417eb0(a0);\n      |     ^\n/tmp/tmpxhbu1gmk/trees.c:883:5: note: did you mean 'sub_417e90'?\n/tmp/tmpxhbu1gmk/trees.c:881:6: note: 'sub_417e90' declared here\n  881 | void sub_417e90(long long a0)\n      |      ^\n  882 | {\n  883 |     sub_417eb0(a0);\n      |     ~~~~~~~~~~\n      |     sub_417e90\n1 error generated.\n"
+ },
+ {
+  "name": "_tr_flush_block",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile:     |      ^\n/tmp/tmpbgheyj40/trees.c:1113:9: error: call to undeclared function 'sub_418c30'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 1113 |         sub_418c30(a0, &g_421bb0, &g_422030);\n      |         ^\n/tmp/tmpbgheyj40/trees.c:1113:9: note: did you mean 'sub_418230'?\n/tmp/tmpbgheyj40/trees.c:1040:6: note: 'sub_418230' declared here\n 1040 | void sub_418230(st_418230_1 *a0, long long a1, unsigned long long a2, unsigned int a3)\n      |      ^\n/tmp/tmpbgheyj40/trees.c:1140:9: error: call to undeclared function 'sub_419520'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 1140 |         sub_419520(a0, a0->field_b60 + 1, a0->field_b78 + 1, v4 + 1);\n      |         ^\n/tmp/tmpbgheyj40/trees.c:1140:9: note: did you mean 'sub_418230'?\n/tmp/tmpbgheyj40/trees.c:1040:6: note: 'sub_418230' declared here\n 1040 | void sub_418230(st_418230_1 *a0, long long a1, unsigned long long a2, unsigned int a3)\n      |      ^\n/tmp/tmpbgheyj40/trees.c:1141:9: error: call to undeclared function 'sub_418c30'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 1141 |         sub_418c30(a0, &a0->field_d4, &a0->field_9c8);\n      |         ^\n/tmp/tmpbgheyj40/trees.c:1143:5: error: call to undeclared function 'sub_417a60'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 1143 |     sub_417a60(a0);\n      |     ^\n/tmp/tmpbgheyj40/trees.c:1143:5: note: did you mean 'sub_418230'?\n/tmp/tmpbgheyj40/trees.c:1040:6: note: 'sub_418230' declared here\n 1040 | void sub_418230(st_418230_1 *a0, long long a1, unsigned long long a2, unsigned int a3)\n      |      ^\n/tmp/tmpbgheyj40/trees.c:1145:9: error: call to undeclared function 'sub_417d90'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 1145 |         sub_417d90(a0);\n      |         ^\n9 errors generated.\n"
+ },
+ {
+  "name": "_tr_init",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: icit function declarations [-Wimplicit-function-declaration]\n  487 |     sub_417a50();\n      |     ^\n/tmp/tmpjvma6p9z/trees.c:487:5: note: did you mean 'sub_417980'?\n/tmp/tmpjvma6p9z/trees.c:485:6: note: 'sub_417980' declared here\n  485 | void sub_417980(st_417980_0 *a0)\n      |      ^\n  486 | {\n  487 |     sub_417a50();\n      |     ~~~~~~~~~~\n      |     sub_417980\n/tmp/tmpjvma6p9z/trees.c:488:19: error: incompatible pointer to integer conversion assigning to 'unsigned long long' from 'char *' [-Wint-conversion]\n  488 |     a0->field_b58 = &a0->field_d4;\n      |                   ^ ~~~~~~~~~~~~~\n/tmp/tmpjvma6p9z/trees.c:489:19: error: incompatible pointer to integer conversion assigning to 'unsigned long long' from 'char *' [-Wint-conversion]\n  489 |     a0->field_b68 = &g_424d20;\n      |                   ^ ~~~~~~~~~\n/tmp/tmpjvma6p9z/trees.c:490:19: error: incompatible pointer to integer conversion assigning to 'unsigned long long' from 'char *' [-Wint-conversion]\n  490 |     a0->field_b70 = &a0->field_9c8;\n      |                   ^ ~~~~~~~~~~~~~~\n/tmp/tmpjvma6p9z/trees.c:491:19: error: incompatible pointer to integer conversion assigning to 'unsigned long long' from 'char *' [-Wint-conversion]\n  491 |     a0->field_b80 = &g_424d40;\n      |                   ^ ~~~~~~~~~\n/tmp/tmpjvma6p9z/trees.c:492:19: error: incompatible pointer to integer conversion assigning to 'unsigned long long' from 'char *' [-Wint-conversion]\n  492 |     a0->field_b88 = &a0->field_abc;\n      |                   ^ ~~~~~~~~~~~~~~\n/tmp/tmpjvma6p9z/trees.c:493:19: error: incompatible pointer to integer conversion assigning to 'unsigned long long' from 'char *' [-Wint-conversion]\n  493 |     a0->field_b98 = &g_424d60;\n      |                   ^ ~~~~~~~~~\n/tmp/tmpjvma6p9z/trees.c:497:5: error: call to undeclared function 'sub_417a60'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  497 |     sub_417a60(a0);\n      |     ^\n8 errors generated.\n"
+ },
+ {
+  "name": "_tr_stored_block",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp0adxpatv/trees.c:916:5: error: call to undeclared function 'sub_417d90'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  916 |     sub_417d90(a0);\n      |     ^\n/tmp/tmp0adxpatv/trees.c:916:5: note: did you mean 'sub_417b50'?\n/tmp/tmp0adxpatv/trees.c:876:6: note: 'sub_417b50' declared here\n  876 | void sub_417b50(st_417b50_0 *a0, void* a1, unsigned long n, unsigned short a3)\n      |      ^\n1 error generated.\n"
+ },
+ {
+  "name": "_tr_tally",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link: /usr/bin/ld: /tmp/tmp9qn699q0/trees.o: in function `sub_419a70':\n/tmp/tmp9qn699q0/trees.c:1149:(.text+0x2221): undefined reference to `g_421ab0'\n/usr/bin/ld: /tmp/tmp9qn699q0/trees.c:1152:(.text+0x228b): undefined reference to `g_4218b0'\n/usr/bin/ld: /tmp/tmp9qn699q0/trees.c:1152:(.text+0x22ad): undefined reference to `g_4218b0'\nclang: error: linker command failed with exit code 1 (use -v to see invocation)\n"
+ }
+]
