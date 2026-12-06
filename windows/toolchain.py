@@ -94,6 +94,17 @@ def cflags(config):
     return f
 
 
+def ast_flags(config):
+    """Flags for clang-cl's AST dump (srcfuncs.py): the config's preprocessor view.
+
+    The AST always comes from clang-cl, also for msvc configs; it gets cl.exe's _MSC_VER
+    and the same defines, and funcmap_pdb.py checks the result against the PDB at Od.
+    """
+    _, opt = split(config)
+    major, minor, _ = cl_version()[1].split(".")
+    return [f"/{opt}", *DEFINES, "/I" + SRC, f"-fms-compatibility-version={major}.{minor}"]
+
+
 def compile_cmd(config, c_file, obj, extra=()):
     cmd = [compiler(config), *cflags(config), *extra, c_file, "/Fo" + obj]
     if split(config)[0] == "msvc":
