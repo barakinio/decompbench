@@ -12,10 +12,12 @@ typedef uint8_t  _BYTE;
 typedef uint16_t _WORD;
 typedef uint32_t _DWORD;
 typedef uint64_t _QWORD;
+#ifndef _MSC_VER /* built-in types in MSVC and clang-cl */
 typedef int8_t   __int8;
 typedef int16_t  __int16;
 typedef int32_t  __int32;
 typedef int64_t  __int64;
+#endif
 typedef uint8_t  _BOOL1;
 typedef uint32_t _BOOL4;
 
