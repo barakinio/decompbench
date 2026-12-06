@@ -13,9 +13,14 @@ import os
 import subprocess
 
 
+def _norm(path):
+    """Canonical path for comparisons (case- and slash-insensitive on Windows only)."""
+    return os.path.normcase(os.path.realpath(path))
+
+
 class _Walker:
     def __init__(self, main_file):
-        self.main = os.path.realpath(main_file)
+        self.main = _norm(main_file)
         self.cur = None
         self.out = []
 
@@ -26,7 +31,7 @@ class _Walker:
             self._loc(loc.get("spellingLoc"))
             return self._loc(loc.get("expansionLoc"))
         if "file" in loc:
-            self.cur = os.path.realpath(loc["file"])
+            self.cur = _norm(loc["file"])
         if "offset" not in loc:
             return None
         return (self.cur, loc["offset"], loc.get("tokLen", 0))
@@ -58,10 +63,15 @@ class _Walker:
 
 
 def compiled_functions(c_file, cflags, cc="clang"):
-    """Return [{name, start, end}] for definitions in c_file, as the compiler sees it."""
-    dump = subprocess.run(
-        [cc, "-fsyntax-only", "-w", *cflags, "-Xclang", "-ast-dump=json", c_file],
-        check=True, capture_output=True).stdout
+    """Return [{name, start, end}] for definitions in c_file, as the compiler sees it.
+
+    cc may be clang (GCC-style flags) or clang-cl (MSVC-style flags, e.g. on Windows).
+    """
+    if os.path.basename(cc).lower().startswith("clang-cl"):
+        cmd = [cc, "/Zs", "/w", *cflags, "-Xclang", "-ast-dump=json", c_file]
+    else:
+        cmd = [cc, "-fsyntax-only", "-w", *cflags, "-Xclang", "-ast-dump=json", c_file]
+    dump = subprocess.run(cmd, check=True, capture_output=True).stdout
     w = _Walker(c_file)
     w.walk(json.loads(dump))
     return w.out
