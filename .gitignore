@@ -3,3 +3,4 @@ third_party/
 logs/
 agents/
 __pycache__/
+.venv/
