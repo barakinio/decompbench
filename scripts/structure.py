@@ -6,8 +6,9 @@ to their node type, so only shape is compared, not naming. Similarity is the nor
 edit similarity of the two preorder node-type sequences (1.0 = same shape). Counts of
 loops, branches, gotos, casts and lines are reported against the source.
 
-Usage: structure.py <opt> <funcmap.json> <label> <candidates.json>
-Writes results/structure-<label>-<opt>.json
+Usage: structure.py <opt> <funcmap.json> <label> <candidates.json> [out.json]
+Writes results/structure-<label>-<opt>.json, or out.json if given (Windows configs use
+results/win/<config>/structure-<label>.json)
 """
 import json
 import os
@@ -54,9 +55,9 @@ def shape(code):
 
 def main():
     opt, fmap_path, label, cand_path = sys.argv[1:5]
-    cands = json.load(open(cand_path))
+    cands = json.load(open(cand_path, encoding="utf-8"))
     out = []
-    for r in json.load(open(fmap_path)):
+    for r in json.load(open(fmap_path, encoding="utf-8")):
         if not r["in_binary"]:
             continue
         raw = open(os.path.join(SRC, r["file"]), "rb").read()
@@ -74,8 +75,9 @@ def main():
             "source": s_cnt, "candidate": c_cnt,
             "parse_errors": {"source": s_err, "candidate": c_err},
         })
-    path = os.path.join(ROOT, "results", f"structure-{label}-{opt}.json")
-    json.dump(out, open(path, "w"), indent=1)
+    path = (sys.argv[5] if len(sys.argv) > 5
+            else os.path.join(ROOT, "results", f"structure-{label}-{opt}.json"))
+    json.dump(out, open(path, "w", encoding="utf-8", newline="\n"), indent=1)
     sims = sorted(x["similarity"] for x in out)
     med = sims[len(sims) // 2]
     tot = lambda side, k: sum(x[side][k] for x in out)  # noqa: E731
