@@ -1,0 +1,842 @@
+[
+ {
+  "name": "_tr_align",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link: /usr/bin/ld: /home/claude/decompbench/work/base-O2/deflate.o: in function `deflate':\n/home/claude/decompbench/third_party/zlib/deflate.c:1259:(.text+0x1f4c): undefined reference to `_tr_align'\n/usr/bin/ld: /tmp/tmpv5dxx8yj/libz.so: hidden symbol `_tr_align' isn't defined\n/usr/bin/ld: final link failed: bad value\nclang: error: linker command failed with exit code 1 (use -v to see invocation)\n"
+ },
+ {
+  "name": "_tr_flush_bits",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link: /usr/bin/ld: /home/claude/decompbench/work/base-O2/deflate.o: in function `deflatePrime':\n/home/claude/decompbench/third_party/zlib/deflate.c:785:(.text+0x11bf): undefined reference to `_tr_flush_bits'\n/usr/bin/ld: /home/claude/decompbench/work/base-O2/deflate.o: in function `flush_pending':\n/home/claude/decompbench/third_party/zlib/deflate.c:973:(.text+0x148a): undefined reference to `_tr_flush_bits'\n/usr/bin/ld: /home/claude/decompbench/work/base-O2/deflate.o: in function `deflate':\n/home/claude/decompbench/third_party/zlib/deflate.c:973:(.text+0x1a19): undefined reference to `_tr_flush_bits'\n/usr/bin/ld: /home/claude/decompbench/third_party/zlib/deflate.c:973:(.text+0x1ae1): undefined reference to `_tr_flush_bits'\n/usr/bin/ld: /home/claude/decompbench/work/base-O2/deflate.o: in function `flush_pending':\n/home/claude/decompbench/third_party/zlib/deflate.c:973:(.text+0x1c3a): undefined reference to `_tr_flush_bits'\n/usr/bin/ld: /home/claude/decompbench/work/base-O2/deflate.o:/home/claude/decompbench/third_party/zlib/deflate.c:973: more undefined references to `_tr_flush_bits' follow\n/usr/bin/ld: /tmp/tmpptz1axac/libz.so: hidden symbol `_tr_flush_bits' isn't defined\n/usr/bin/ld: final link failed: bad value\nclang: error: linker command failed with exit code 1 (use -v to see invocation)\n"
+ },
+ {
+  "name": "_tr_flush_block",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: d' where arithmetic or pointer type is required\n 1194 |         v15 = (int)a0[2936];\n      |                    ^~~~~~~~\n/tmp/tmpgz6rkqbm/trees.c:1195:22: error: operand of type 'void' where arithmetic or pointer type is required\n 1195 |         v16 = (short)a0[2506];\n      |                      ^~~~~~~~\n/tmp/tmpgz6rkqbm/trees.c:1223:63: error: operand of type 'void' where arithmetic or pointer type is required\n 1223 |                         *(unsigned short *)&a0[2812] = (short)a0[2812] + 1;\n      |                                                               ^~~~~~~~\n/tmp/tmpgz6rkqbm/trees.c:1227:64: error: operand of type 'void' where arithmetic or pointer type is required\n 1227 |                         *(unsigned short *)&a0[0xb00] = (short)a0[0xb00] + 1;\n      |                                                                ^~~~~~~~~\n/tmp/tmpgz6rkqbm/trees.c:1231:63: error: operand of type 'void' where arithmetic or pointer type is required\n 1231 |                         *(unsigned short *)&a0[2820] = (short)a0[2820] + 1;\n      |                                                               ^~~~~~~~\n/tmp/tmpgz6rkqbm/trees.c:1253:21: error: operand of type 'void' where arithmetic or pointer type is required\n 1253 |         if (!(short)a0[2810])\n      |                     ^~~~~~~~\n/tmp/tmpgz6rkqbm/trees.c:1256:25: error: operand of type 'void' where arithmetic or pointer type is required\n 1256 |             if (!(short)a0[2754])\n      |                         ^~~~~~~~\n/tmp/tmpgz6rkqbm/trees.c:1259:29: error: operand of type 'void' where arithmetic or pointer type is required\n 1259 |                 if (!(short)a0[2806])\n      |                             ^~~~~~~~\n/tmp/tmpgz6rkqbm/trees.c:1262:33: error: operand of type 'void' where arithmetic or pointer type is required\n 1262 |                     if (!(short)a0[2758])\n      |                                 ^~~~~~~~\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\n"
+ },
+ {
+  "name": "_tr_init",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmplydm8s6k/trees.c:487:19: error: incompatible pointer to integer conversion assigning to 'unsigned long long' from 'char *' [-Wint-conversion]\n  487 |     a0->field_b68 = &g_41ad20;\n      |                   ^ ~~~~~~~~~\n/tmp/tmplydm8s6k/trees.c:488:19: error: incompatible pointer to integer conversion assigning to 'unsigned long long' from 'char *' [-Wint-conversion]\n  488 |     a0->field_b70 = &a0->field_9c8;\n      |                   ^ ~~~~~~~~~~~~~~\n/tmp/tmplydm8s6k/trees.c:489:19: error: incompatible pointer to integer conversion assigning to 'unsigned long long' from 'char *' [-Wint-conversion]\n  489 |     a0->field_b80 = &g_41ad40;\n      |                   ^ ~~~~~~~~~\n/tmp/tmplydm8s6k/trees.c:490:19: error: incompatible pointer to integer conversion assigning to 'unsigned long long' from 'char *' [-Wint-conversion]\n  490 |     a0->field_b88 = &a0->field_abc;\n      |                   ^ ~~~~~~~~~~~~~~\n/tmp/tmplydm8s6k/trees.c:491:19: error: incompatible pointer to integer conversion assigning to 'unsigned long long' from 'char *' [-Wint-conversion]\n  491 |     a0->field_b98 = &g_41ad60;\n      |                   ^ ~~~~~~~~~\n/tmp/tmplydm8s6k/trees.c:494:5: error: call to undeclared function 'sub_411900'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  494 |     sub_411900();\n      |     ^\n/tmp/tmplydm8s6k/trees.c:494:5: note: did you mean 'sub_411890'?\n/tmp/tmplydm8s6k/trees.c:484:6: note: 'sub_411890' declared here\n  484 | void sub_411890(st_411890_0 *a0)\n      |      ^\n  485 | {\n  486 |     a0->field_b58 = &a0->field_d4;\n  487 |     a0->field_b68 = &g_41ad20;\n  488 |     a0->field_b70 = &a0->field_9c8;\n  489 |     a0->field_b80 = &g_41ad40;\n  490 |     a0->field_b88 = &a0->field_abc;\n  491 |     a0->field_b98 = &g_41ad60;\n  492 |     a0->field_1730 = 0;\n  493 |     *(unsigned long long *)(a0->padding_1732)[1] = 0;\n  494 |     sub_411900();\n      |     ~~~~~~~~~~\n      |     sub_411890\n7 errors generated.\n"
+ },
+ {
+  "name": "_tr_stored_block",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link: /usr/bin/ld: /home/claude/decompbench/work/base-O2/deflate.o: in function `deflate':\n/home/claude/decompbench/third_party/zlib/deflate.c:1261:(.text+0x1f72): undefined reference to `_tr_stored_block'\n/usr/bin/ld: /home/claude/decompbench/work/base-O2/deflate.o: in function `deflate_stored':\n/home/claude/decompbench/third_party/zlib/deflate.c:1748:(.text+0x2731): undefined reference to `_tr_stored_block'\n/usr/bin/ld: /home/claude/decompbench/third_party/zlib/deflate.c:1874:(.text+0x2b81): undefined reference to `_tr_stored_block'\n/usr/bin/ld: /tmp/tmpcu3kp5jx/trees.o: in function `_tr_flush_block':\n/tmp/tmpcu3kp5jx/trees.c:1163:(.text+0xa0c): undefined reference to `_tr_stored_block'\nclang: error: linker command failed with exit code 1 (use -v to see invocation)\n"
+ },
+ {
+  "name": "_tr_tally",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link: /usr/bin/ld: /tmp/tmp1fuoweb6/trees.o: in function `sub_4133c0':\n/tmp/tmp1fuoweb6/trees.c:1140:(.text+0x1b92): undefined reference to `g_417780'\n/usr/bin/ld: /tmp/tmp1fuoweb6/trees.c:1143:(.text+0x1bbc): undefined reference to `g_417580'\nclang: error: linker command failed with exit code 1 (use -v to see invocation)\n"
+ },
+ {
+  "name": "adler32",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmptixol2qo/adler32.c:128:6: error: conflicting types for 'adler32'\n  128 | void adler32(unsigned long a0, unsigned long a1, unsigned long a2)\n      |      ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1819:23: note: previous declaration is here\n 1819 | ZEXTERN uLong ZEXPORT adler32(uLong adler, const Bytef *buf, uInt len);\n      |                       ^\n/tmp/tmptixol2qo/adler32.c:130:5: error: call to undeclared function 'sub_4037d2'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  130 |     sub_4037d2();\n      |     ^\n2 errors generated.\n"
+ },
+ {
+  "name": "adler32_combine",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmphtb18fe5/adler32.c:158:70: error: unknown type name 'uint128_t'\n  158 | unsigned long long adler32_combine(unsigned int a0, unsigned int a1, uint128_t a2)\n      |                                                                      ^\n1 error generated.\n"
+ },
+ {
+  "name": "adler32_combine64",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpn09n154w/adler32.c:162:72: error: unknown type name 'uint128_t'\n  162 | unsigned long long adler32_combine64(unsigned int a0, unsigned int a1, uint128_t a2)\n      |                                                                        ^\n1 error generated.\n"
+ },
+ {
+  "name": "adler32_z",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: iter1 + v4;\n      |              ^\n/tmp/tmp5052fh34/adler32.c:145:25: error: use of undeclared identifier 'node'\n  145 |                         node += iter[i];\n      |                         ^\n/tmp/tmp5052fh34/adler32.c:146:25: error: use of undeclared identifier 'iter1'; did you mean 'iter2'?\n  146 |                         iter1 += node;\n      |                         ^~~~~\n      |                         iter2\n/tmp/tmp5052fh34/adler32.c:115:24: note: 'iter2' declared here\n  115 |     unsigned long long iter2;  // r8\n      |                        ^\n/tmp/tmp5052fh34/adler32.c:146:34: error: use of undeclared identifier 'node'; did you mean 'nice'?\n  146 |                         iter1 += node;\n      |                                  ^~~~\n      |                                  nice\n/usr/include/unistd.h:619:12: note: 'nice' declared here\n  619 | extern int nice (int __inc) __THROW __wur;\n      |            ^\n/tmp/tmp5052fh34/adler32.c:163:47: error: use of undeclared identifier 'node'; did you mean 'nice'?\n  163 |                             v14 = iter[v13] + node;\n      |                                               ^~~~\n      |                                               nice\n/usr/include/unistd.h:619:12: note: 'nice' declared here\n  619 | extern int nice (int __inc) __THROW __wur;\n      |            ^\n/tmp/tmp5052fh34/adler32.c:166:29: error: use of undeclared identifier 'node'\n  166 |                             node = iter[3 + v13] + v16;\n      |                             ^\n/tmp/tmp5052fh34/adler32.c:167:29: error: use of undeclared identifier 'iter1'\n  167 |                             iter1 = iter1 + v14 + v15 + v16 + node;\n      |                             ^\n/tmp/tmp5052fh34/adler32.c:167:37: error: use of undeclared identifier 'iter1'\n  167 |                             iter1 = iter1 + v14 + v15 + v16 + node;\n      |                                     ^\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\n"
+ },
+ {
+  "name": "build_tree",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: |                    ^~~~~~~~\n/tmp/tmpm_tmtvyo/trees.c:949:28: error: operand of type 'void' where arithmetic or pointer type is required\n  949 |                 v46 = (int)a0[5300];\n      |                            ^~~~~~~~\n/tmp/tmpm_tmtvyo/trees.c:955:21: error: operand of type 'void' where arithmetic or pointer type is required\n  955 |         idx2 = (int)a0[3012];\n      |                     ^~~~~~~~\n/tmp/tmpm_tmtvyo/trees.c:956:20: error: operand of type 'void' where arithmetic or pointer type is required\n  956 |         v62 = (int)a0[5304];\n      |                    ^~~~~~~~\n/tmp/tmpm_tmtvyo/trees.c:959:20: error: operand of type 'void' where arithmetic or pointer type is required\n  959 |         v63 = (int)a0[5304];\n      |                    ^~~~~~~~\n/tmp/tmpm_tmtvyo/trees.c:970:20: error: operand of type 'void' where arithmetic or pointer type is required\n  970 |         v65 = (int)a0[5300];\n      |                    ^~~~~~~~\n/tmp/tmpm_tmtvyo/trees.c:1015:28: error: operand of type 'void' where arithmetic or pointer type is required\n 1015 |                 v65 = (int)a0[5300];\n      |                            ^~~~~~~~\n/tmp/tmpm_tmtvyo/trees.c:1021:18: error: operand of type 'void' where arithmetic or pointer type is required\n 1021 |         i = (int)a0[5300];\n      |                  ^~~~~~~~\n/tmp/tmpm_tmtvyo/trees.c:1023:16: error: operand of type 'void' where arithmetic or pointer type is required\n 1023 |     v73 = (int)a0[3012];\n      |                ^~~~~~~~\n/tmp/tmpm_tmtvyo/trees.c:1024:16: error: operand of type 'void' where arithmetic or pointer type is required\n 1024 |     v74 = (int)a0[5304];\n      |                ^~~~~~~~\n/tmp/tmpm_tmtvyo/trees.c:1033:8: error: incompatible integer to pointer conversion assigning to 'st_4126d0_2 *' (aka 'struct st_4126d0_2 *') from 'int' [-Wint-conversion]\n 1033 |     v0 = v78->field_10;\n      |        ^ ~~~~~~~~~~~~~\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\n"
+ },
+ {
+  "name": "compress",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpo2rrf_x_/compress.c:82:20: error: conflicting types for 'compress'\n   82 | unsigned long long compress(unsigned long a0, unsigned long long *a1)\n      |                    ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1275:21: note: previous declaration is here\n 1275 | ZEXTERN int ZEXPORT compress(Bytef *dest, uLongf *destLen,\n      |                     ^\n/tmp/tmpo2rrf_x_/compress.c:88:10: error: expected expression\n   88 |     v2 = ::0x403210::compress2_z();\n      |          ^\n2 errors generated.\n"
+ },
+ {
+  "name": "compress2_z",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp3oh59h26/compress.c:24:20: error: conflicting types for 'compress2_z'\n   24 | unsigned long long compress2_z(unsigned long long a0, unsigned long long *a1, unsigned long a2, unsigned long long a3, unsigned int a4)\n      |                    ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1295:21: note: previous declaration is here\n 1295 | ZEXTERN int ZEXPORT compress2_z(Bytef *dest, z_size_t *destLen,\n      |                     ^\n/tmp/tmp3oh59h26/compress.c:33:14: error: expected ';' after expression\n   33 |     uint128_t v3;  // [bp-0x60]\n      |              ^\n      |              ;\n/tmp/tmp3oh59h26/compress.c:33:5: error: use of undeclared identifier 'uint128_t'\n   33 |     uint128_t v3;  // [bp-0x60]\n      |     ^\n/tmp/tmp3oh59h26/compress.c:33:15: error: use of undeclared identifier 'v3'\n   33 |     uint128_t v3;  // [bp-0x60]\n      |               ^\n/tmp/tmp3oh59h26/compress.c:47:9: error: use of undeclared identifier 'v3'\n   47 |         v3 = 0;\n      |         ^\n/tmp/tmp3oh59h26/compress.c:49:14: error: expected expression\n   49 |         v8 = ::0x4031a0::deflateInit_(&v0, a4, \"1.4.0.1-motley\", 112);\n      |              ^\n6 errors generated.\n"
+ },
+ {
+  "name": "compressBound",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpqn5090ga/compress.c:96:20: error: conflicting types for 'compressBound'\n   96 | unsigned long long compressBound(unsigned long long a0)\n      |                    ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1311:23: note: previous declaration is here\n 1311 | ZEXTERN uLong ZEXPORT compressBound(uLong sourceLen);\n      |                       ^\n1 error generated.\n"
+ },
+ {
+  "name": "compress_block",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpb6m51w1_/trees.c:1020:23: error: call to undeclared function '_INSERT'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 1020 |                 v12 = _INSERT(v11, 0, (unsigned short)v11 | a0->field_1730);\n      |                       ^\n/tmp/tmpb6m51w1_/trees.c:1299:9: error: call to undeclared function 'compress_block'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 1299 |         compress_block(s, (const ct_data *)static_ltree,\n      |         ^\n/tmp/tmpb6m51w1_/trees.c:1308:9: error: call to undeclared function 'compress_block'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 1308 |         compress_block(s, (const ct_data *)s->dyn_ltree,\n      |         ^\n3 errors generated.\n"
+ },
+ {
+  "name": "compress_z",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp56kfl2nn/compress.c:77:20: error: conflicting types for 'compress_z'\n   77 | unsigned long long compress_z(unsigned long long a0, unsigned long long *a1, unsigned int a2, unsigned long long a3)\n      |                    ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1277:21: note: previous declaration is here\n 1277 | ZEXTERN int ZEXPORT compress_z(Bytef *dest, z_size_t *destLen,\n      |                     ^\n/tmp/tmp56kfl2nn/compress.c:79:12: error: expected expression\n   79 |     return ::0x403210::compress2_z(a0, a1, a2, a3, 0xffffffff);\n      |            ^\n2 errors generated.\n"
+ },
+ {
+  "name": "crc32",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp83pxdwwv/crc32.c:1879:6: error: conflicting types for 'crc32'\n 1879 | void crc32(unsigned long a0, unsigned long a1, unsigned long a2)\n      |      ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1858:23: note: previous declaration is here\n 1858 | ZEXTERN uLong ZEXPORT crc32(uLong crc, const Bytef *buf, uInt len);\n      |                       ^\n/tmp/tmp83pxdwwv/crc32.c:1881:5: error: call to undeclared function 'sub_4043e2'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 1881 |     sub_4043e2();\n      |     ^\n2 errors generated.\n"
+ },
+ {
+  "name": "crc32_combine",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpdrlam21p/crc32.c:1916:20: error: conflicting types for 'crc32_combine'\n 1916 | unsigned long long crc32_combine(unsigned int a0, unsigned int a1, unsigned long long a2)\n      |                    ^\n/home/claude/decompbench/third_party/zlib/zlib.h:2031:26: note: previous declaration is here\n 2031 |    ZEXTERN uLong ZEXPORT crc32_combine(uLong, uLong, z_off_t);\n      |                          ^\n1 error generated.\n"
+ },
+ {
+  "name": "crc32_combine_gen",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpgex2mdoa/crc32.c:1899:20: error: conflicting types for 'crc32_combine_gen'\n 1899 | unsigned long long crc32_combine_gen(unsigned long long a0)\n      |                    ^\n/home/claude/decompbench/third_party/zlib/zlib.h:2032:26: note: previous declaration is here\n 2032 |    ZEXTERN uLong ZEXPORT crc32_combine_gen(z_off_t);\n      |                          ^\n1 error generated.\n"
+ },
+ {
+  "name": "crc32_z",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: 32.c:1710:38: error: operand of type 'void' where arithmetic or pointer type is required\n 1710 |                     v30 = v26 ^ (int)iter[8];\n      |                                      ^~~~~~~\n/tmp/tmp01q7pwjl/crc32.c:1711:38: error: operand of type 'void' where arithmetic or pointer type is required\n 1711 |                     v31 = v24 ^ (int)iter[12];\n      |                                      ^~~~~~~~\n/tmp/tmp01q7pwjl/crc32.c:1712:38: error: operand of type 'void' where arithmetic or pointer type is required\n 1712 |                     v32 = v23 ^ (int)iter[16];\n      |                                      ^~~~~~~~\n/tmp/tmp01q7pwjl/crc32.c:1713:25: error: incompatible integer to pointer conversion assigning to 'unsigned int *' from 'unsigned int' [-Wint-conversion]\n 1713 |                     v15 = g_4147b0[0x100 + *(char *)((void*)&v28 + 1)] ^ g_4147b0[v28 & 0xff] ^ *(int *)&(&g_414fb0)[v28 >> 14 & 0x3fc] ^ g_4147b0[0x300 + (v28 >> 24)];\n      |                         ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmp01q7pwjl/crc32.c:1735:53: error: operand of type 'void' where arithmetic or pointer type is required\n 1735 |             v38 = v25 ^ g_4143b0[v37 & 0xff] ^ (int)iter[4] ^ v37 >> 8;\n      |                                                     ^~~~~~~\n/tmp/tmp01q7pwjl/crc32.c:1739:53: error: operand of type 'void' where arithmetic or pointer type is required\n 1739 |             v42 = v26 ^ g_4143b0[v41 & 0xff] ^ (int)iter[8] ^ v41 >> 8;\n      |                                                     ^~~~~~~\n/tmp/tmp01q7pwjl/crc32.c:1743:53: error: operand of type 'void' where arithmetic or pointer type is required\n 1743 |             v46 = v24 ^ g_4143b0[v45 & 0xff] ^ (int)iter[12] ^ v45 >> 8;\n      |                                                     ^~~~~~~~\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\n"
+ },
+ {
+  "name": "deflate",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile:           *(unsigned long *)&v8[40] = (long long)v8[40] + n;\n      |                                                                    ^~~~~~\n/tmp/tmp2ab8c6tq/deflate.c:1331:40: error: operand of type 'void' where arithmetic or pointer type is required\n 1331 |                             v10 = (int)v8[32] - v11;\n      |                                        ^~~~~~\n/tmp/tmp2ab8c6tq/deflate.c:1373:42: error: operand of type 'void' where arithmetic or pointer type is required\n 1373 |                                 if ((int)v6[8])\n      |                                          ^~~~~\n/tmp/tmp2ab8c6tq/deflate.c:1408:48: error: operand of type 'void' where arithmetic or pointer type is required\n 1408 |                                     v22 = (int)v8[96];\n      |                                                ^~~~~~\n/tmp/tmp2ab8c6tq/deflate.c:1417:54: error: operand of type 'void' where arithmetic or pointer type is required\n 1417 |                                     v27 = (long long)v8[96];\n      |                                                      ^~~~~~\n/tmp/tmp2ab8c6tq/deflate.c:1428:87: error: expected expression\n 1428 |                                 *(unsigned long long *)&v32[96] = (unsigned long long)::0x4031e0::adler32(0, 0, 0);\n      |                                                                                       ^\n/tmp/tmp2ab8c6tq/deflate.c:1430:33: error: call to undeclared function 'sub_406d30'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 1430 |                                 sub_406d30(v32);\n      |                                 ^\n/tmp/tmp2ab8c6tq/deflate.c:1448:82: error: expected expression\n 1448 |                             *(unsigned long long *)&v8[96] = (unsigned long long)::0x4030c0::crc32(0, 0, 0);\n      |                                                                                  ^\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\n"
+ },
+ {
+  "name": "deflateBound",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpg3hn5u6d/deflate.c:948:6: error: conflicting types for 'deflateBound'\n  948 | void deflateBound(void)\n      |      ^\n/home/claude/decompbench/third_party/zlib/zlib.h:770:23: note: previous declaration is here\n  770 | ZEXTERN uLong ZEXPORT deflateBound(z_streamp strm, uLong sourceLen);\n      |                       ^\n/tmp/tmpg3hn5u6d/deflate.c:950:5: error: expected expression\n  950 |     ::0x4031b0::deflateBound_z();\n      |     ^\n2 errors generated.\n"
+ },
+ {
+  "name": "deflateBound_z",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpj75xjzli/deflate.c:915:20: error: conflicting types for 'deflateBound_z'\n  915 | unsigned long long deflateBound_z(st_406b60_3 *a0, unsigned long long a1)\n      |                    ^\n/home/claude/decompbench/third_party/zlib/zlib.h:771:26: note: previous declaration is here\n  771 | ZEXTERN z_size_t ZEXPORT deflateBound_z(z_streamp strm, z_size_t sourceLen);\n      |                          ^\n/tmp/tmpj75xjzli/deflate.c:1003:24: error: call to undeclared function '__CFADD__'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 1003 |                 v17 = !__CFADD__(v2, iter);\n      |                        ^\n/tmp/tmpj75xjzli/deflate.c:1012:11: error: call to undeclared function '__CFADD__'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 1012 |     if (!(__CFADD__(v3, 18) & 1))\n      |           ^\n3 errors generated.\n"
+ },
+ {
+  "name": "deflateCopy",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile:     |     ^\n/tmp/tmp1w3w244k/deflate.c:1348:5: error: unknown type name 'uint128_t'\n 1348 |     uint128_t field_0;\n      |     ^\n/tmp/tmp1w3w244k/deflate.c:1349:5: error: unknown type name 'uint128_t'\n 1349 |     uint128_t field_10;\n      |     ^\n/tmp/tmp1w3w244k/deflate.c:1350:5: error: unknown type name 'uint128_t'\n 1350 |     uint128_t field_20;\n      |     ^\n/tmp/tmp1w3w244k/deflate.c:1353:5: error: unknown type name 'uint128_t'\n 1353 |     uint128_t field_40;\n      |     ^\n/tmp/tmp1w3w244k/deflate.c:1354:5: error: unknown type name 'uint128_t'\n 1354 |     uint128_t field_50;\n      |     ^\n/tmp/tmp1w3w244k/deflate.c:1355:5: error: unknown type name 'uint128_t'\n 1355 |     uint128_t field_60;\n      |     ^\n/tmp/tmp1w3w244k/deflate.c:1448:14: error: conflicting types for 'deflateCopy'\n 1448 | unsigned int deflateCopy(st_407c10_1 *a0, void* a1)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:684:21: note: previous declaration is here\n  684 | ZEXTERN int ZEXPORT deflateCopy(z_streamp dest,\n      |                     ^\n/tmp/tmp1w3w244k/deflate.c:1453:14: error: expected ';' after expression\n 1453 |     uint128_t v19;  // xmm0\n      |              ^\n      |              ;\n/tmp/tmp1w3w244k/deflate.c:1453:5: error: use of undeclared identifier 'uint128_t'\n 1453 |     uint128_t v19;  // xmm0\n      |     ^\n/tmp/tmp1w3w244k/deflate.c:1453:15: error: use of undeclared identifier 'v19'\n 1453 |     uint128_t v19;  // xmm0\n      |               ^\n/tmp/tmp1w3w244k/deflate.c:1454:14: error: expected ';' after expression\n 1454 |     uint128_t v20;  // xmm1\n      |              ^\n      |              ;\n/tmp/tmp1w3w244k/deflate.c:1454:5: error: use of undeclared identifier 'uint128_t'\n 1454 |     uint128_t v20;  // xmm1\n      |     ^\n/tmp/tmp1w3w244k/deflate.c:1454:15: error: use of undeclared identifier 'v20'\n 1454 |     uint128_t v20;  // xmm1\n      |               ^\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\n"
+ },
+ {
+  "name": "deflateEnd",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp2b8z08rm/deflate.c:1336:14: error: conflicting types for 'deflateEnd'\n 1336 | unsigned int deflateEnd(st_404ad0_1 *a0)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:367:21: note: previous declaration is here\n  367 | ZEXTERN int ZEXPORT deflateEnd(z_streamp strm);\n      |                     ^\n/tmp/tmp2b8z08rm/deflate.c:1376:23: error: called object type 'unsigned long long *' is not a function or function pointer\n 1376 |                     v6(a0->field_50, v7->field_10);\n      |                     ~~^\n/tmp/tmp2b8z08rm/deflate.c:1383:23: error: called object type 'unsigned long long *' is not a function or function pointer\n 1383 |                     v6(a0->field_50, v7->field_78);\n      |                     ~~^\n/tmp/tmp2b8z08rm/deflate.c:1390:23: error: called object type 'unsigned long long *' is not a function or function pointer\n 1390 |                     v6(a0->field_50, v7->field_70);\n      |                     ~~^\n/tmp/tmp2b8z08rm/deflate.c:1397:23: error: called object type 'unsigned long long *' is not a function or function pointer\n 1397 |                     v6(a0->field_50, v7->field_60);\n      |                     ~~^\n/tmp/tmp2b8z08rm/deflate.c:1401:19: error: called object type 'unsigned long long *' is not a function or function pointer\n 1401 |                 v6(a0->field_50);\n      |                 ~~^\n6 errors generated.\n"
+ },
+ {
+  "name": "deflateGetDictionary",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp0hy1wh6y/deflate.c:645:14: error: conflicting types for 'deflateGetDictionary'\n  645 | unsigned int deflateGetDictionary(st_4053c0_1 *a0, void* a1, unsigned int *a2)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:662:21: note: previous declaration is here\n  662 | ZEXTERN int ZEXPORT deflateGetDictionary(z_streamp strm,\n      |                     ^\n/tmp/tmp0hy1wh6y/deflate.c:692:32: error: incompatible integer to pointer conversion passing 'unsigned long long' to parameter of type 'const void *' [-Wint-conversion]\n  692 |                     memcpy(a1, v12 + v6->field_60 + v13 - v11, v11);\n      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/usr/include/string.h:43:70: note: passing argument to parameter '__src' here\n   43 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,\n      |                                                                      ^\n2 errors generated.\n"
+ },
+ {
+  "name": "deflateInit2_",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: 8:18: error: use of undeclared identifier 'sub_413bf0'\n  498 |             v0 = sub_413bf0;\n      |                  ^\n/tmp/tmpmqf53n2t/deflate.c:499:28: error: use of undeclared identifier 'sub_413bf0'\n  499 |             a0->field_40 = sub_413bf0;\n      |                            ^\n/tmp/tmpmqf53n2t/deflate.c:504:32: error: use of undeclared identifier 'sub_413c00'\n  504 |                 a0->field_48 = sub_413c00;\n      |                                ^\n/tmp/tmpmqf53n2t/deflate.c:553:24: error: called object type 'unsigned long long *' is not a function or function pointer\n  553 |                 v5 = v0(a0->field_50, 1, 5968);\n      |                      ~~^\n/tmp/tmpmqf53n2t/deflate.c:574:44: error: called object type 'unsigned long long' is not a function or function pointer\n  574 |                 v5->field_60 = v6->field_40(v6->field_50, v7, 2, v8);\n      |                                ~~~~~~~~~~~~^\n/tmp/tmpmqf53n2t/deflate.c:575:44: error: called object type 'unsigned long long' is not a function or function pointer\n  575 |                 v5->field_70 = v6->field_40(v6->field_50, v5->field_50, 2);\n      |                                ~~~~~~~~~~~~^\n/tmp/tmpmqf53n2t/deflate.c:578:44: error: called object type 'unsigned long long' is not a function or function pointer\n  578 |                 v5->field_78 = v6->field_40(v6->field_50, v5->field_84, 2);\n      |                                ~~~~~~~~~~~~^\n/tmp/tmpmqf53n2t/deflate.c:581:35: error: called object type 'unsigned long long' is not a function or function pointer\n  581 |                 v13 = v6->field_40(v6->field_50, v12, 4, v11);\n      |                       ~~~~~~~~~~~~^\n/tmp/tmpmqf53n2t/deflate.c:592:28: error: expected expression\n  592 |                     return ::0x403110::deflateReset(a0);\n      |                            ^\n/tmp/tmpmqf53n2t/deflate.c:597:17: error: expected expression\n  597 |                 ::0x403220::deflateEnd(v15);\n      |                 ^\n12 errors generated.\n"
+ },
+ {
+  "name": "deflateInit_",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpvabrgwn_/deflate.c:403:6: error: conflicting types for 'deflateInit_'\n  403 | void deflateInit_(st_404ad0_1 *a0, unsigned int a1, char *a2, unsigned int a3)\n      |      ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1913:21: note: previous declaration is here\n 1913 | ZEXTERN int ZEXPORT deflateInit_(z_streamp strm, int level,\n      |                     ^\n/tmp/tmpvabrgwn_/deflate.c:409:5: error: expected expression\n  409 |     ::0x403160::deflateInit2_(a0, a1, 8, 15, 8, 0, a2, a3);\n      |     ^\n2 errors generated.\n"
+ },
+ {
+  "name": "deflateParams",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpwbrjx8ak/deflate.c:836:14: error: conflicting types for 'deflateParams'\n  836 | unsigned int deflateParams(st_405990_1 *a0, int a1, unsigned int a2)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:715:21: note: previous declaration is here\n  715 | ZEXTERN int ZEXPORT deflateParams(z_streamp strm,\n      |                     ^\n/tmp/tmpwbrjx8ak/deflate.c:878:181: error: expected expression\n  878 |                 if (a2 <= 4 && (unsigned int)a1 <= 9 && (v10->field_c8 == a2 && g_41ac88[2 * v10->field_c4] == g_41ac88[2 * a1] || v10->field_4c == 0xfffffffe || (v6 = 0xfffffffe, ::0x403120::deflate(a0, 5) != 0xfffffffe && !(v6 = 0xfffffffb, a0->field_8 || v10->field_b4 + v10->field_ac - v10->field_98))))\n      |                                                                                                                                                                                     ^\n/tmp/tmpwbrjx8ak/deflate.c:886:33: error: call to undeclared function 'sub_406910'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  886 |                                 sub_406910(v10);\n      |                                 ^\n3 errors generated.\n"
+ },
+ {
+  "name": "deflatePending",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpp53b_n96/deflate.c:752:20: error: conflicting types for 'deflatePending'\n  752 | unsigned long long deflatePending(st_405630_1 *a0, unsigned int *a1, unsigned int *a2)\n      |                    ^\n/home/claude/decompbench/third_party/zlib/zlib.h:788:21: note: previous declaration is here\n  788 | ZEXTERN int ZEXPORT deflatePending(z_streamp strm,\n      |                     ^\n1 error generated.\n"
+ },
+ {
+  "name": "deflatePrime",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: mp/tmpo4ct9k1r/deflate.c:924:49: error: expected expression\n  924 |                                     *(int128_t *)((char *)v15 + v19) = *(int128_t *)((char *)v16 + v19);\n      |                                                 ^\n/tmp/tmpo4ct9k1r/deflate.c:924:39: error: use of undeclared identifier 'int128_t'\n  924 |                                     *(int128_t *)((char *)v15 + v19) = *(int128_t *)((char *)v16 + v19);\n      |                                       ^\n/tmp/tmpo4ct9k1r/deflate.c:924:84: error: expected expression\n  924 |                                     *(int128_t *)((char *)v15 + v19) = *(int128_t *)((char *)v16 + v19);\n      |                                                                                    ^\n/tmp/tmpo4ct9k1r/deflate.c:924:74: error: use of undeclared identifier 'int128_t'\n  924 |                                     *(int128_t *)((char *)v15 + v19) = *(int128_t *)((char *)v16 + v19);\n      |                                                                          ^\n/tmp/tmpo4ct9k1r/deflate.c:925:50: error: expected expression\n  925 |                                     *(uint128_t *)((char *)v15 + v19 + 16) = v20;\n      |                                                  ^\n/tmp/tmpo4ct9k1r/deflate.c:925:39: error: use of undeclared identifier 'uint128_t'\n  925 |                                     *(uint128_t *)((char *)v15 + v19 + 16) = v20;\n      |                                       ^\n/tmp/tmpo4ct9k1r/deflate.c:925:78: error: use of undeclared identifier 'v20'\n  925 |                                     *(uint128_t *)((char *)v15 + v19 + 16) = v20;\n      |                                                                              ^\n/tmp/tmpo4ct9k1r/deflate.c:952:29: error: call to undeclared function 'sub_411ca0'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  952 |                             sub_411ca0(v10);\n      |                             ^\n16 errors generated.\n"
+ },
+ {
+  "name": "deflateReset",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmptbltlcbs/deflate.c:756:5: error: conflicting types for 'deflateReset'\n  756 | int deflateReset(st_404bf0_1 *a0)\n      |     ^\n/home/claude/decompbench/third_party/zlib/zlib.h:704:21: note: previous declaration is here\n  704 | ZEXTERN int ZEXPORT deflateReset(z_streamp strm);\n      |                     ^\n/tmp/tmptbltlcbs/deflate.c:767:10: error: expected expression\n  767 |     v3 = ::0x4032a0::deflateResetKeep();\n      |          ^\n2 errors generated.\n"
+ },
+ {
+  "name": "deflateResetKeep",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile:                   ^\n/tmp/tmpcn2jf4m6/deflate.c:758:12: error: incompatible integer to pointer conversion assigning to 'ustruct_3 *' (aka 'struct ustruct_3 *') from 'long long' [-Wint-conversion]\n  758 |         v7 = *(long long *)((char *)&a0->field_28 + 8);\n      |            ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmpcn2jf4m6/deflate.c:766:30: error: expected expression\n  766 |                 *(uint128_t *)(a0->padding_18)[1] = 0;\n      |                              ^\n/tmp/tmpcn2jf4m6/deflate.c:766:19: error: use of undeclared identifier 'uint128_t'\n  766 |                 *(uint128_t *)(a0->padding_18)[1] = 0;\n      |                   ^\n/tmp/tmpcn2jf4m6/deflate.c:777:88: error: expected expression\n  777 |                 *(unsigned long long *)&a0->field_58 = (v10 == 2 ? (unsigned long long)::0x4030c0::crc32(0, 0, 0) : (unsigned long long)::0x4031e0::adler32(0, 0, 0));\n      |                                                                                        ^\n/tmp/tmpcn2jf4m6/deflate.c:777:90: error: expected ':'\n  777 |                 *(unsigned long long *)&a0->field_58 = (v10 == 2 ? (unsigned long long)::0x4030c0::crc32(0, 0, 0) : (unsigned long long)::0x4031e0::adler32(0, 0, 0));\n      |                                                                                          ^\n      |                                                                                          : \n/tmp/tmpcn2jf4m6/deflate.c:777:66: note: to match this '?'\n  777 |                 *(unsigned long long *)&a0->field_58 = (v10 == 2 ? (unsigned long long)::0x4030c0::crc32(0, 0, 0) : (unsigned long long)::0x4031e0::adler32(0, 0, 0));\n      |                                                                  ^\n/tmp/tmpcn2jf4m6/deflate.c:783:17: error: call to undeclared function 'sub_411890'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  783 |                 sub_411890(v7);\n      |                 ^\n8 errors generated.\n"
+ },
+ {
+  "name": "deflateSetDictionary",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile:             ptr = (long long)v15[120];\n      |                                          ^~~~~~~~\n/tmp/tmp2ca3qxhq/deflate.c:651:38: error: operand of type 'void' where arithmetic or pointer type is required\n  651 |                         index = (int)v15[132] - 1;\n      |                                      ^~~~~~~~\n/tmp/tmp2ca3qxhq/deflate.c:658:36: error: operand of type 'void' where arithmetic or pointer type is required\n  658 |                         v22 = (int)v15[80];\n      |                                    ^~~~~~~\n/tmp/tmp2ca3qxhq/deflate.c:669:21: error: call to undeclared function 'sub_404f50'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  669 |                     sub_404f50(v15);\n      |                     ^\n/tmp/tmp2ca3qxhq/deflate.c:670:32: error: operand of type 'void' where arithmetic or pointer type is required\n  670 |                     v27 = (int)v15[180];\n      |                                ^~~~~~~~\n/tmp/tmp2ca3qxhq/deflate.c:675:40: error: operand of type 'void' where arithmetic or pointer type is required\n  675 |                             v28 = (int)v15[172];\n      |                                        ^~~~~~~~\n/tmp/tmp2ca3qxhq/deflate.c:677:46: error: operand of type 'void' where arithmetic or pointer type is required\n  677 |                             v30 = (long long)v15[120];\n      |                                              ^~~~~~~~\n/tmp/tmp2ca3qxhq/deflate.c:678:46: error: operand of type 'void' where arithmetic or pointer type is required\n  678 |                             v31 = (long long)v15[112];\n      |                                              ^~~~~~~~\n/tmp/tmp2ca3qxhq/deflate.c:679:40: error: operand of type 'void' where arithmetic or pointer type is required\n  679 |                             v32 = (int)v15[88];\n      |                                        ^~~~~~~\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\n"
+ },
+ {
+  "name": "deflateSetHeader",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpyz2mbg3_/deflate.c:744:14: error: conflicting types for 'deflateSetHeader'\n  744 | unsigned int deflateSetHeader(st_4055d0_1 *a0, unsigned long a1)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:835:21: note: previous declaration is here\n  835 | ZEXTERN int ZEXPORT deflateSetHeader(z_streamp strm,\n      |                     ^\n1 error generated.\n"
+ },
+ {
+  "name": "deflateTune",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpb8hhokww/deflate.c:856:14: error: conflicting types for 'deflateTune'\n  856 | unsigned int deflateTune(st_406ae0_1 *a0, unsigned int a1, unsigned int a2, unsigned int a3, unsigned int a4)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:753:21: note: previous declaration is here\n  753 | ZEXTERN int ZEXPORT deflateTune(z_streamp strm,\n      |                     ^\n1 error generated.\n"
+ },
+ {
+  "name": "deflateUsed",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp9wsycin8/deflate.c:765:14: error: conflicting types for 'deflateUsed'\n  765 | unsigned int deflateUsed(st_4056c0_1 *a0, unsigned int *a1)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:806:21: note: previous declaration is here\n  806 | ZEXTERN int ZEXPORT deflateUsed(z_streamp strm,\n      |                     ^\n1 error generated.\n"
+ },
+ {
+  "name": "deflate_fast",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: ])\n      |                                        ^~~~~~\n/tmp/tmpe1zvx4c3/deflate.c:2040:39: error: operand of type 'void' where arithmetic or pointer type is required\n 2040 |                         else if ((int)a0[48])\n      |                                       ^~~~~~\n/tmp/tmpe1zvx4c3/deflate.c:2049:31: error: operand of type 'void' where arithmetic or pointer type is required\n 2049 |                     if (!(int)a0[5900])\n      |                               ^~~~~~~~\n/tmp/tmpe1zvx4c3/deflate.c:2051:38: error: operand of type 'void' where arithmetic or pointer type is required\n 2051 |                     v64 = (long long)a0[152];\n      |                                      ^~~~~~~\n/tmp/tmpe1zvx4c3/deflate.c:2052:21: error: call to undeclared function 'sub_411e70'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 2052 |                     sub_411e70(a0, (v64 >> 63 & 1 ? 0 : (v64 & 0xffffffff) + (long long)a0[96]), v56 - v64, 0);\n      |                     ^\n/tmp/tmpe1zvx4c3/deflate.c:2052:89: error: operand of type 'void' where arithmetic or pointer type is required\n 2052 |                     sub_411e70(a0, (v64 >> 63 & 1 ? 0 : (v64 & 0xffffffff) + (long long)a0[96]), v56 - v64, 0);\n      |                                                                                         ^~~~~~\n/tmp/tmpe1zvx4c3/deflate.c:2053:60: error: operand of type 'void' where arithmetic or pointer type is required\n 2053 |                     *(unsigned long long *)&a0[152] = (int)a0[172];\n      |                                                            ^~~~~~~\n/tmp/tmpe1zvx4c3/deflate.c:2054:25: error: incompatible integer to pointer conversion assigning to 'st_407ef0_0 *' (aka 'struct st_407ef0_0 *') from 'long long' [-Wint-conversion]\n 2054 |                     v65 = *(long long *)a0;\n      |                         ^ ~~~~~~~~~~~~~~~~\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\n"
+ },
+ {
+  "name": "deflate_huff",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: onversion passing 'long long' to parameter of type 'const void *' [-Wint-conversion]\n 2417 |             memcpy(v21->field_18, *(long long *)&v22->padding_18[8], n1);\n      |                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/usr/include/string.h:43:70: note: passing argument to parameter '__src' here\n   43 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,\n      |                                                                      ^\n/tmp/tmpey9hvp0u/deflate.c:2427:18: error: operand of type 'void' where arithmetic or pointer type is required\n 2427 |         if ((int)a0->field_0[32])\n      |                  ^~~~~~~~~~~~~~~\n/tmp/tmpey9hvp0u/deflate.c:2444:9: error: call to undeclared function 'sub_411e70'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 2444 |         sub_411e70(a0, (v27 >> 63 & 1 ? 0 : (v27 & 0xffffffff) + a0->field_60), a0->field_ac - v27, 0);\n      |         ^\n/tmp/tmpey9hvp0u/deflate.c:2448:9: error: call to undeclared function 'sub_411ca0'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 2448 |         sub_411ca0(v29);\n      |         ^\n/tmp/tmpey9hvp0u/deflate.c:2454:35: error: incompatible integer to pointer conversion passing 'long long' to parameter of type 'const void *' [-Wint-conversion]\n 2454 |             memcpy(v28->field_18, *(long long *)&v29->padding_18[8], n2);\n      |                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/usr/include/string.h:43:70: note: passing argument to parameter '__src' here\n   43 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,\n      |                                                                      ^\n/tmp/tmpey9hvp0u/deflate.c:2464:19: error: operand of type 'void' where arithmetic or pointer type is required\n 2464 |         if (!(int)a0->field_0[32])\n      |                   ^~~~~~~~~~~~~~~\n14 errors generated.\n"
+ },
+ {
+  "name": "deflate_rle",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: e: passing argument to parameter '__src' here\n   43 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,\n      |                                                                      ^\n/tmp/tmp9vpg0q1o/deflate.c:2372:31: error: operand of type 'void' where arithmetic or pointer type is required\n 2372 |                     if (!(int)a0->field_0[32])\n      |                               ^~~~~~~~~~~~~~~\n/tmp/tmp9vpg0q1o/deflate.c:2439:38: error: invalid operands to binary expression ('unsigned int' and 'char *')\n 2439 |             v13 = (unsigned int)(v12 - v8 - 258) + 258;\n      |                                  ~~~ ^ ~~\n/tmp/tmp9vpg0q1o/deflate.c:2470:13: error: call to undeclared function 'sub_411e70'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 2470 |             sub_411e70(a0, (v34 >> 63 & 1 ? 0 : (v34 & 0xffffffff) + a0->field_60), v24 - v34, 0);\n      |             ^\n/tmp/tmp9vpg0q1o/deflate.c:2474:13: error: call to undeclared function 'sub_411ca0'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 2474 |             sub_411ca0(v36);\n      |             ^\n/tmp/tmp9vpg0q1o/deflate.c:2480:39: error: incompatible integer to pointer conversion passing 'long long' to parameter of type 'const void *' [-Wint-conversion]\n 2480 |                 memcpy(v35->field_18, *(long long *)&v36->padding_18[8], n);\n      |                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/usr/include/string.h:43:70: note: passing argument to parameter '__src' here\n   43 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,\n      |                                                                      ^\n/tmp/tmp9vpg0q1o/deflate.c:2490:23: error: operand of type 'void' where arithmetic or pointer type is required\n 2490 |             if (!(int)a0->field_0[32])\n      |                       ^~~~~~~~~~~~~~~\n14 errors generated.\n"
+ },
+ {
+  "name": "deflate_slow",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: ointer conversion passing 'long long' to parameter of type 'const void *' [-Wint-conversion]\n 2439 |             memcpy(v68->field_18, *(long long *)&v69->padding_18[8], n2);\n      |                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/usr/include/string.h:43:70: note: passing argument to parameter '__src' here\n   43 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,\n      |                                                                      ^\n/tmp/tmpm51ncxgs/deflate.c:2449:18: error: operand of type 'void' where arithmetic or pointer type is required\n 2449 |         if ((int)a0->field_0[32])\n      |                  ^~~~~~~~~~~~~~~\n/tmp/tmpm51ncxgs/deflate.c:2466:9: error: call to undeclared function 'sub_411e70'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 2466 |         sub_411e70(a0, (v74 >> 63 & 1 ? 0 : (v74 & 0xffffffff) + a0->field_60), v66 - v74, 0);\n      |         ^\n/tmp/tmpm51ncxgs/deflate.c:2470:9: error: call to undeclared function 'sub_411ca0'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 2470 |         sub_411ca0(v76);\n      |         ^\n/tmp/tmpm51ncxgs/deflate.c:2476:35: error: incompatible integer to pointer conversion passing 'long long' to parameter of type 'const void *' [-Wint-conversion]\n 2476 |             memcpy(v75->field_18, *(long long *)&v76->padding_18[8], v79);\n      |                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/usr/include/string.h:43:70: note: passing argument to parameter '__src' here\n   43 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,\n      |                                                                      ^\n/tmp/tmpm51ncxgs/deflate.c:2486:19: error: operand of type 'void' where arithmetic or pointer type is required\n 2486 |         if (!(int)a0->field_0[32])\n      |                   ^~~~~~~~~~~~~~~\n19 errors generated.\n"
+ },
+ {
+  "name": "deflate_stored",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile:           ^\n/tmp/tmpt5lwmj_a/deflate.c:1929:43: error: expected expression\n 1929 |                 v32 = (unsigned long long)::0x4030c0::crc32(v27->field_60, v28, v30);\n      |                                           ^\n/tmp/tmpt5lwmj_a/deflate.c:1936:21: error: incompatible integer to pointer conversion assigning to 'st_406da0_1 *' (aka 'struct st_406da0_1 *') from 'long long' [-Wint-conversion]\n 1936 |                 v27 = *(long long *)&v5->padding_0[0];\n      |                     ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmpt5lwmj_a/deflate.c:1942:43: error: expected expression\n 1942 |                 v32 = (unsigned long long)::0x4031e0::adler32(v27->field_60, v28, v30);\n      |                                           ^\n/tmp/tmpt5lwmj_a/deflate.c:1967:24: error: incompatible integer to pointer conversion passing 'long long' to parameter of type 'void *' [-Wint-conversion]\n 1967 |                 memcpy(*(long long *)&v5->padding_30[48], v37 + *(long long *)&v5->padding_30[48], v40);\n      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/usr/include/string.h:43:39: note: passing argument to parameter '__dest' here\n   43 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,\n      |                                       ^\n/tmp/tmpt5lwmj_a/deflate.c:1967:59: error: incompatible integer to pointer conversion passing 'unsigned long long' to parameter of type 'const void *' [-Wint-conversion]\n 1967 |                 memcpy(*(long long *)&v5->padding_30[48], v37 + *(long long *)&v5->padding_30[48], v40);\n      |                                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/usr/include/string.h:43:70: note: passing argument to parameter '__src' here\n   43 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,\n      |                                                                      ^\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\n"
+ },
+ {
+  "name": "fill_window",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: ifier '__m128i'\n  328 |     __m128i v2;  // [bp-0x48]\n      |     ^\n/tmp/tmpz45i24ul/deflate.c:330:15: error: operand of type 'void' where arithmetic or pointer type is required\n  330 |     v4 = (int)a0[80];\n      |               ^~~~~~\n/tmp/tmpz45i24ul/deflate.c:331:15: error: operand of type 'void' where arithmetic or pointer type is required\n  331 |     v5 = (int)a0[180];\n      |               ^~~~~~~\n/tmp/tmpz45i24ul/deflate.c:334:5: error: use of undeclared identifier 'v6'\n  334 |     v6 = (__m128i)(CONCAT(CONCAT((unsigned int)((v4 & 0xffffffff) >> 32), (unsigned int)((v4 & 0xffffffff) >> 32)), CONCAT((unsigned int)v4, (unsigned int)v4)));\n      |     ^\n/tmp/tmpz45i24ul/deflate.c:334:11: error: use of undeclared identifier '__m128i'\n  334 |     v6 = (__m128i)(CONCAT(CONCAT((unsigned int)((v4 & 0xffffffff) >> 32), (unsigned int)((v4 & 0xffffffff) >> 32)), CONCAT((unsigned int)v4, (unsigned int)v4)));\n      |           ^\n/tmp/tmpz45i24ul/deflate.c:334:20: error: call to undeclared function 'CONCAT'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  334 |     v6 = (__m128i)(CONCAT(CONCAT((unsigned int)((v4 & 0xffffffff) >> 32), (unsigned int)((v4 & 0xffffffff) >> 32)), CONCAT((unsigned int)v4, (unsigned int)v4)));\n      |                    ^\n/tmp/tmpz45i24ul/deflate.c:335:5: error: use of undeclared identifier 'v2'\n  335 |     v2 = v6;\n      |     ^\n/tmp/tmpz45i24ul/deflate.c:335:10: error: use of undeclared identifier 'v6'\n  335 |     v2 = v6;\n      |          ^\n/tmp/tmpz45i24ul/deflate.c:338:19: error: operand of type 'void' where arithmetic or pointer type is required\n  338 |         v7 = (int)a0[172];\n      |                   ^~~~~~~\n/tmp/tmpz45i24ul/deflate.c:339:19: error: operand of type 'void' where arithmetic or pointer type is required\n  339 |         v8 = (int)a0[104] - (v5 + v7);\n      |                   ^~~~~~~\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\n"
+ },
+ {
+  "name": "get_crc_table",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp11wzlx9d/crc32.c:797:5: error: conflicting types for 'get_crc_table'\n  797 | int get_crc_table(void)\n      |     ^\n/home/claude/decompbench/third_party/zlib/zlib.h:2046:37: note: previous declaration is here\n 2046 | ZEXTERN const z_crc_t FAR * ZEXPORT get_crc_table(void);\n      |                                     ^\n/tmp/tmp11wzlx9d/crc32.c:799:12: error: incompatible pointer to integer conversion returning 'char *' from a function with result type 'int' [-Wint-conversion]\n  799 |     return &g_4143b0;\n      |            ^~~~~~~~~\n2 errors generated.\n"
+ },
+ {
+  "name": "gz_avail",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: er conversion assigning to 'unsigned long long' from 'void *' [-Wint-conversion]\n  194 |     v18 = v5 + a0->field_30;\n      |         ^ ~~~~~~~~~~~~~~~~~\n/tmp/tmpnb4ly946/gzread.c:202:36: error: incompatible integer to pointer conversion passing 'unsigned long long' to parameter of type 'void *' [-Wint-conversion]\n  202 |         count = read(a0->field_1c, (v4 & 0xffffffff) + v18, (v21 > 0x3fffffff ? 0x40000000 : v21));\n      |                                    ^~~~~~~~~~~~~~~~~~~~~~~\n/usr/include/unistd.h:371:38: note: passing argument to parameter '__buf' here\n  371 | extern ssize_t read (int __fd, void *__buf, size_t __nbytes) __wur\n      |                                      ^\n/tmp/tmpnb4ly946/gzread.c:225:13: error: call to undeclared function 'sub_409490'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  225 |             sub_409490(a0, 0xffffffff, strerror(errno));\n      |             ^\n/tmp/tmpnb4ly946/gzread.c:225:13: note: did you mean 'sub_40a580'?\n/tmp/tmpnb4ly946/gzread.c:74:14: note: 'sub_40a580' declared here\n   74 | unsigned int sub_40a580(st_40a580_0 *a0)\n      |              ^\n/tmp/tmpnb4ly946/gzread.c:234:9: error: call to undeclared function 'sub_409490'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  234 |         sub_409490(a0, 0xffffffff, strerror(errno));\n      |         ^\n/tmp/tmpnb4ly946/gzread.c:286:17: error: call to undeclared function 'gz_avail'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  286 |             if (gz_avail(state) == -1)\n      |                 ^\n/tmp/tmpnb4ly946/gzread.c:304:9: error: call to undeclared function 'gz_avail'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  304 |     if (gz_avail(state) == -1)\n      |         ^\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\n"
+ },
+ {
+  "name": "gz_comp",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: larations [-Wimplicit-function-declaration]\n  222 |     sub_409490(a0, 0xffffffff, strerror(v16));\n      |     ^\n/tmp/tmpdfdt4br7/gzwrite.c:242:27: error: call to undeclared function 'gz_comp'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  242 |     if (strm->avail_in && gz_comp(state, Z_NO_FLUSH) == -1)\n      |                           ^\n/tmp/tmpdfdt4br7/gzwrite.c:312:17: error: call to undeclared function 'gz_comp'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  312 |             if (gz_comp(state, Z_NO_FLUSH) == -1)\n      |                 ^\n/tmp/tmpdfdt4br7/gzwrite.c:318:37: error: call to undeclared function 'gz_comp'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  318 |         if (state->strm.avail_in && gz_comp(state, Z_NO_FLUSH) == -1)\n      |                                     ^\n/tmp/tmpdfdt4br7/gzwrite.c:482:11: error: call to undeclared function 'gz_comp'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  482 |     (void)gz_comp(state, Z_NO_FLUSH);\n      |           ^\n/tmp/tmpdfdt4br7/gzwrite.c:737:11: error: call to undeclared function 'gz_comp'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  737 |     (void)gz_comp(state, flush);\n      |           ^\n/tmp/tmpdfdt4br7/gzwrite.c:769:31: error: call to undeclared function 'gz_comp'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  769 |         if (strm->avail_in && gz_comp(state, Z_BLOCK) == -1)\n      |                               ^\n/tmp/tmpdfdt4br7/gzwrite.c:797:9: error: call to undeclared function 'gz_comp'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  797 |     if (gz_comp(state, Z_FINISH) == -1)\n      |         ^\n14 errors generated.\n"
+ },
+ {
+  "name": "gz_decomp",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: ]\n  244 |             v4 = \"unexpected end of file\";\n      |                ^ ~~~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmpe2k0ulgw/gzread.c:252:18: error: expected expression\n  252 |             v2 = ::0x403080::inflate(&a0->field_88, 0);\n      |                  ^\n/tmp/tmpe2k0ulgw/gzread.c:260:16: error: incompatible pointer to integer conversion assigning to 'long long' from 'char[14]' [-Wint-conversion]\n  260 |             v4 = \"out of memory\";\n      |                ^ ~~~~~~~~~~~~~~~\n/tmp/tmpe2k0ulgw/gzread.c:265:13: error: call to undeclared function 'sub_409490'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  265 |             sub_409490(v5, v6, v4);\n      |             ^\n/tmp/tmpe2k0ulgw/gzread.c:265:13: note: did you mean 'sub_40a410'?\n/tmp/tmpe2k0ulgw/gzread.c:219:20: note: 'sub_40a410' declared here\n  219 | unsigned long long sub_40a410(ustruct_10 *a0)\n      |                    ^\n/tmp/tmpe2k0ulgw/gzread.c:278:20: error: incompatible pointer to integer conversion assigning to 'long long' from 'char[22]' [-Wint-conversion]\n  278 |                 v4 = \"compressed data error\";\n      |                    ^ ~~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmpe2k0ulgw/gzread.c:287:16: error: incompatible pointer to integer conversion assigning to 'long long' from 'char[39]' [-Wint-conversion]\n  287 |             v4 = \"internal error: inflate stream corrupt\";\n      |                ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmpe2k0ulgw/gzread.c:339:17: error: call to undeclared function 'gz_decomp'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  339 |             if (gz_decomp(state) == -1)\n      |                 ^\n/tmp/tmpe2k0ulgw/gzread.c:463:19: error: call to undeclared function 'gz_decomp'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  463 |             err = gz_decomp(state);\n      |                   ^\n9 errors generated.\n"
+ },
+ {
+  "name": "gz_fetch",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: d you mean 'sub_40a180'?\n/tmp/tmpk9rmtsf9/gzread.c:286:14: note: 'sub_40a180' declared here\n  286 | unsigned int sub_40a180(ustruct_10 *a0)\n      |              ^\n/tmp/tmpk9rmtsf9/gzread.c:323:9: error: call to undeclared function 'sub_409490'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  323 |         sub_409490(a0, 0xfffffffe, \"state corrupt\");\n      |         ^\n/tmp/tmpk9rmtsf9/gzread.c:323:9: note: did you mean 'sub_40a180'?\n/tmp/tmpk9rmtsf9/gzread.c:286:14: note: 'sub_40a180' declared here\n  286 | unsigned int sub_40a180(ustruct_10 *a0)\n      |              ^\n/tmp/tmpk9rmtsf9/gzread.c:326:14: error: call to undeclared function 'sub_40a350'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  326 |     else if (sub_40a350(a0, *(long long *)&a0->padding_38[0], a0->field_28 * 2, a0) != 0xffffffff)\n      |              ^\n/tmp/tmpk9rmtsf9/gzread.c:326:14: note: did you mean 'sub_40a180'?\n/tmp/tmpk9rmtsf9/gzread.c:286:14: note: 'sub_40a180' declared here\n  286 | unsigned int sub_40a180(ustruct_10 *a0)\n      |              ^\n/tmp/tmpk9rmtsf9/gzread.c:377:17: error: call to undeclared function 'gz_fetch'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  377 |             if (gz_fetch(state) == -1 && state->x.have == 0)\n      |                 ^\n/tmp/tmpk9rmtsf9/gzread.c:435:17: error: call to undeclared function 'gz_fetch'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  435 |             if (gz_fetch(state) == -1 && state->x.have == 0)\n      |                 ^\n/tmp/tmpk9rmtsf9/gzread.c:698:35: error: call to undeclared function 'gz_fetch'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  698 |         if (state->x.have == 0 && gz_fetch(state) == -1 &&\n      |                                   ^\n7 errors generated.\n"
+ },
+ {
+  "name": "gz_init",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: [1] = 0;\n      |                          ^\n/tmp/tmpi8x_aak6/gzwrite.c:57:15: error: use of undeclared identifier 'uint128_t'\n   57 |             *(uint128_t *)&(a0->padding_ac)[1] = 0;\n      |               ^\n/tmp/tmpi8x_aak6/gzwrite.c:59:17: error: expected expression\n   59 |             if (::0x403160::deflateInit2_(&a0->field_88, a0->field_60, 8, 31, 8, a0->field_64, \"1.4.0.1-motley\", 112))\n      |                 ^\n/tmp/tmpi8x_aak6/gzwrite.c:84:5: error: call to undeclared function 'sub_409490'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n   84 |     sub_409490(a0, 0xfffffffc, \"out of memory\");\n      |     ^\n/tmp/tmpi8x_aak6/gzwrite.c:84:5: note: did you mean 'sub_40aee0'?\n/tmp/tmpi8x_aak6/gzwrite.c:33:14: note: 'sub_40aee0' declared here\n   33 | unsigned int sub_40aee0(st_40aee0_0 *a0)\n      |              ^\n/tmp/tmpi8x_aak6/gzwrite.c:101:29: error: call to undeclared function 'gz_init'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  101 |     if (state->size == 0 && gz_init(state) == -1)\n      |                             ^\n/tmp/tmpi8x_aak6/gzwrite.c:191:29: error: call to undeclared function 'gz_init'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  191 |     if (state->size == 0 && gz_init(state) == -1)\n      |                             ^\n/tmp/tmpi8x_aak6/gzwrite.c:238:29: error: call to undeclared function 'gz_init'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  238 |     if (state->size == 0 && gz_init(state) == -1)\n      |                             ^\n/tmp/tmpi8x_aak6/gzwrite.c:475:29: error: call to undeclared function 'gz_init'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  475 |     if (state->size == 0 && gz_init(state) == -1)\n      |                             ^\n9 errors generated.\n"
+ },
+ {
+  "name": "gz_intmax",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "gz_look",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: expected expression\n  221 |             if (!::0x403270::inflateInit2_(v3, 31, \"1.4.0.1-motley\", 112))\n      |                  ^\n/tmp/tmp2tfotyzj/gzread.c:223:18: error: incompatible integer to pointer conversion passing 'long long' to parameter of type 'void *' [-Wint-conversion]\n  223 |             free(*(long long *)&a0->padding_38[0]);\n      |                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/usr/include/stdlib.h:687:25: note: passing argument to parameter '__ptr' here\n  687 | extern void free (void *__ptr) __THROW;\n      |                         ^\n/tmp/tmp2tfotyzj/gzread.c:232:9: error: call to undeclared function 'sub_409490'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  232 |         sub_409490(a0, 0xfffffffc, \"out of memory\");\n      |         ^\n/tmp/tmp2tfotyzj/gzread.c:232:9: note: did you mean 'sub_409d30'?\n/tmp/tmp2tfotyzj/gzread.c:139:14: note: 'sub_409d30' declared here\n  139 | unsigned int sub_409d30(ustruct_10 *a0)\n      |              ^\n/tmp/tmp2tfotyzj/gzread.c:325:17: error: call to undeclared function 'gz_look'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  325 |             if (gz_look(state) == -1)\n      |                 ^\n/tmp/tmp2tfotyzj/gzread.c:325:17: note: did you mean 'gz_load'?\n/tmp/tmp2tfotyzj/gzread.c:18:11: note: 'gz_load' declared here\n   18 | local int gz_load(gz_statep state, unsigned char *buf, unsigned len,\n      |           ^\n/tmp/tmp2tfotyzj/gzread.c:622:15: error: call to undeclared function 'gz_look'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  622 |         (void)gz_look(state);\n      |               ^\n/tmp/tmp2tfotyzj/gzread.c:754:15: error: call to undeclared function 'gz_look'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  754 |         (void)gz_look(state);\n      |               ^\n15 errors generated.\n"
+ },
+ {
+  "name": "gz_open",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp1wk1zmq7/gzlib.c:303:12: error: call to undeclared function 'gz_open'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  303 |     return gz_open(path, -1, mode);\n      |            ^\n/tmp/tmp1wk1zmq7/gzlib.c:303:12: error: incompatible integer to pointer conversion returning 'int' from a function with result type 'gzFile' (aka 'struct gzFile_s *') [-Wint-conversion]\n  303 |     return gz_open(path, -1, mode);\n      |            ^~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmp1wk1zmq7/gzlib.c:308:12: error: call to undeclared function 'gz_open'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  308 |     return gz_open(path, -1, mode);\n      |            ^\n/tmp/tmp1wk1zmq7/gzlib.c:308:12: error: incompatible integer to pointer conversion returning 'int' from a function with result type 'gzFile' (aka 'struct gzFile_s *') [-Wint-conversion]\n  308 |     return gz_open(path, -1, mode);\n      |            ^~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmp1wk1zmq7/gzlib.c:323:10: error: call to undeclared function 'gz_open'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  323 |     gz = gz_open(path, fd, mode);\n      |          ^\n/tmp/tmp1wk1zmq7/gzlib.c:323:8: error: incompatible integer to pointer conversion assigning to 'gzFile' (aka 'struct gzFile_s *') from 'int' [-Wint-conversion]\n  323 |     gz = gz_open(path, fd, mode);\n      |        ^ ~~~~~~~~~~~~~~~~~~~~~~~\n6 errors generated.\n"
+ },
+ {
+  "name": "gz_read",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile:                   if (sub_40a180(a0) == 0xffffffff)\n      |                         ^\n/tmp/tmpp_5mhaj4/gzread.c:468:29: error: call to undeclared function 'sub_409490'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  468 |                             sub_409490(a0, 0xffffffff, strerror(v14));\n      |                             ^\n/tmp/tmpp_5mhaj4/gzread.c:476:34: error: incompatible pointer to integer conversion assigning to 'unsigned long long' from 'void *' [-Wint-conversion]\n  476 |                     a0->field_a0 = iter;\n      |                                  ^ ~~~~\n/tmp/tmpp_5mhaj4/gzread.c:477:26: error: call to undeclared function 'sub_40a410'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  477 |                     v9 = sub_40a410(a0);\n      |                          ^\n/tmp/tmpp_5mhaj4/gzread.c:486:21: error: call to undeclared function 'sub_409490'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  486 |                     sub_409490(a0, 0xfffffffb, \"unexpected end of file\");\n      |                     ^\n/tmp/tmpp_5mhaj4/gzread.c:540:21: error: call to undeclared function 'gz_read'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  540 |     len = (unsigned)gz_read(state, buf, len);\n      |                     ^\n/tmp/tmpp_5mhaj4/gzread.c:592:18: error: call to undeclared function 'gz_read'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  592 |     return len ? gz_read(state, buf, len) / size : 0;\n      |                  ^\n/tmp/tmpp_5mhaj4/gzread.c:629:12: error: call to undeclared function 'gz_read'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  629 |     return gz_read(state, buf, 1) < 1 ? -1 : buf[0];\n      |            ^\n11 errors generated.\n"
+ },
+ {
+  "name": "gz_skip",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpdi_mlwb1/gzread.c:366:13: error: call to undeclared function 'sub_40a180'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  366 |         if (sub_40a180(a0) == 0xffffffff && !a0->field_0)\n      |             ^\n/tmp/tmpdi_mlwb1/gzread.c:366:13: note: did you mean 'sub_409f30'?\n/tmp/tmpdi_mlwb1/gzread.c:340:14: note: 'sub_409f30' declared here\n  340 | unsigned int sub_409f30(ustruct_11 *a0)\n      |              ^\n/tmp/tmpdi_mlwb1/gzread.c:372:9: error: call to undeclared function 'sub_409490'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  372 |         sub_409490(a0, 0xfffffffb, \"unexpected end of file\");\n      |         ^\n/tmp/tmpdi_mlwb1/gzread.c:372:9: note: did you mean 'sub_409f30'?\n/tmp/tmpdi_mlwb1/gzread.c:340:14: note: 'sub_409f30' declared here\n  340 | unsigned int sub_409f30(ustruct_11 *a0)\n      |              ^\n/tmp/tmpdi_mlwb1/gzread.c:395:24: error: call to undeclared function 'gz_skip'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  395 |     if (state->skip && gz_skip(state) == -1)\n      |                        ^\n/tmp/tmpdi_mlwb1/gzread.c:618:24: error: call to undeclared function 'gz_skip'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  618 |     if (state->skip && gz_skip(state) == -1)\n      |                        ^\n/tmp/tmpdi_mlwb1/gzread.c:684:24: error: call to undeclared function 'gz_skip'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  684 |     if (state->skip && gz_skip(state) == -1)\n      |                        ^\n5 errors generated.\n"
+ },
+ {
+  "name": "gz_write",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: nversion passing 'unsigned long long' to parameter of type 'void *' [-Wint-conversion]\n  272 |             memcpy((v6 & 0xffffffff) + v4, iter, n);\n      |                    ^~~~~~~~~~~~~~~~~~~~~~\n/usr/include/string.h:43:39: note: passing argument to parameter '__dest' here\n   43 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,\n      |                                       ^\n/tmp/tmppdg71og0/gzwrite.c:280:18: error: call to undeclared function 'sub_40b170'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  280 |         } while (sub_40b170(a0, 0) != 0xffffffff);\n      |                  ^\n/tmp/tmppdg71og0/gzwrite.c:285:29: error: call to undeclared function 'sub_40b170'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  285 |         if (a0->field_90 && sub_40b170(a0, 0) == 0xffffffff)\n      |                             ^\n/tmp/tmppdg71og0/gzwrite.c:339:17: error: call to undeclared function 'gz_write'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  339 |     return (int)gz_write(state, buf, len);\n      |                 ^\n/tmp/tmppdg71og0/gzwrite.c:366:18: error: call to undeclared function 'gz_write'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  366 |     return len ? gz_write(state, buf, len) / size : 0;\n      |                  ^\n/tmp/tmppdg71og0/gzwrite.c:407:9: error: call to undeclared function 'gz_write'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  407 |     if (gz_write(state, buf, 1) != 1)\n      |         ^\n/tmp/tmppdg71og0/gzwrite.c:433:11: error: call to undeclared function 'gz_write'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  433 |     put = gz_write(state, s, len);\n      |           ^\n15 errors generated.\n"
+ },
+ {
+  "name": "gz_zero",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: ing to 'unsigned long' from 'void *' [-Wint-conversion]\n  222 |                     v9 = a0->field_30;\n      |                        ^ ~~~~~~~~~~~~\n/tmp/tmphfkm3zom/gzwrite.c:226:34: error: incompatible integer to pointer conversion assigning to 'void *' from 'unsigned long' [-Wint-conversion]\n  226 |                     a0->field_88 = v9;\n      |                                  ^ ~~\n/tmp/tmphfkm3zom/gzwrite.c:268:24: error: call to undeclared function 'gz_zero'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  268 |     if (state->skip && gz_zero(state) == -1)\n      |                        ^\n/tmp/tmphfkm3zom/gzwrite.c:396:24: error: call to undeclared function 'gz_zero'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  396 |     if (state->skip && gz_zero(state) == -1)\n      |                        ^\n/tmp/tmphfkm3zom/gzwrite.c:505:24: error: call to undeclared function 'gz_zero'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  505 |     if (state->skip && gz_zero(state) == -1)\n      |                        ^\n/tmp/tmphfkm3zom/gzwrite.c:712:24: error: call to undeclared function 'gz_zero'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  712 |     if (state->skip && gz_zero(state) == -1)\n      |                        ^\n/tmp/tmphfkm3zom/gzwrite.c:742:24: error: call to undeclared function 'gz_zero'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  742 |     if (state->skip && gz_zero(state) == -1)\n      |                        ^\n/tmp/tmphfkm3zom/gzwrite.c:772:24: error: call to undeclared function 'gz_zero'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  772 |     if (state->skip && gz_zero(state) == -1)\n      |                        ^\n11 errors generated.\n"
+ },
+ {
+  "name": "gzbuffer",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp4zqbik0t/gzlib.c:335:14: error: conflicting types for 'gzbuffer'\n  335 | unsigned int gzbuffer(st_4091d0_0 *a0, int a1)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1433:21: note: previous declaration is here\n 1433 | ZEXTERN int ZEXPORT gzbuffer(gzFile file, unsigned size);\n      |                     ^\n1 error generated.\n"
+ },
+ {
+  "name": "gzclearerr",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpnl8mrnvq/gzlib.c:546:11: error: conflicting types for 'gzclearerr'\n  546 | long long gzclearerr(st_409720_0 *a0)\n      |           ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1802:22: note: previous declaration is here\n 1802 | ZEXTERN void ZEXPORT gzclearerr(gzFile file);\n      |                      ^\n/tmp/tmpnl8mrnvq/gzlib.c:570:38: error: operand of type 'void' where arithmetic or pointer type is required\n  570 |             v3 = (unsigned long long)free(v3);\n      |                                      ^~~~~~~~\n/tmp/tmpnl8mrnvq/gzlib.c:576:12: error: incompatible pointer to integer conversion returning 'void *' from a function with result type 'long long' [-Wint-conversion]\n  576 |     return v3;\n      |            ^~\n3 errors generated.\n"
+ },
+ {
+  "name": "gzclose",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp085sr8ln/gzclose.c:16:14: error: conflicting types for 'gzclose'\n   16 | unsigned int gzclose(st_408dc0_0 *a0)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1759:21: note: previous declaration is here\n 1759 | ZEXTERN int ZEXPORT gzclose(gzFile file);\n      |                     ^\n/tmp/tmp085sr8ln/gzclose.c:24:16: error: expected expression\n   24 |         return ::0x403200::gzclose_w();\n      |                ^\n/tmp/tmp085sr8ln/gzclose.c:28:16: error: expected expression\n   28 |         return ::0x403090::gzclose_r();\n      |                ^\n3 errors generated.\n"
+ },
+ {
+  "name": "gzclose_r",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpx7xwb5_w/gzread.c:717:14: error: conflicting types for 'gzclose_r'\n  717 | unsigned int gzclose_r(st_40a2b0_0 *a0)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1772:21: note: previous declaration is here\n 1772 | ZEXTERN int ZEXPORT gzclose_r(gzFile file);\n      |                     ^\n/tmp/tmpx7xwb5_w/gzread.c:735:13: error: expected expression\n  735 |             ::0x4031d0::inflateEnd(&a0[1].padding_0[12]);\n      |             ^\n/tmp/tmpx7xwb5_w/gzread.c:741:9: error: call to undeclared function 'sub_409490'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  741 |         sub_409490();\n      |         ^\n3 errors generated.\n"
+ },
+ {
+  "name": "gzclose_w",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpsh12edrr/gzwrite.c:730:5: error: unknown type name 'uint128_t'\n  730 |     uint128_t field_d0;\n      |     ^\n/tmp/tmpsh12edrr/gzwrite.c:749:14: error: conflicting types for 'gzclose_w'\n  749 | unsigned int gzclose_w(ustruct_13 *ptr)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1773:21: note: previous declaration is here\n 1773 | ZEXTERN int ZEXPORT gzclose_w(gzFile file);\n      |                     ^\n/tmp/tmpsh12edrr/gzwrite.c:764:30: error: call to undeclared function 'sub_40ab70'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  764 |         if (ptr->field_70 && sub_40ab70(ptr) == 0xffffffff)\n      |                              ^\n/tmp/tmpsh12edrr/gzwrite.c:766:13: error: call to undeclared function 'sub_40b170'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  766 |         if (sub_40b170(ptr, 4) == 0xffffffff)\n      |             ^\n/tmp/tmpsh12edrr/gzwrite.c:772:17: error: expected expression\n  772 |                 ::0x403220::deflateEnd(&ptr->field_88);\n      |                 ^\n/tmp/tmpsh12edrr/gzwrite.c:777:9: error: call to undeclared function 'sub_409490'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  777 |         sub_409490(ptr, 0, 0);\n      |         ^\n6 errors generated.\n"
+ },
+ {
+  "name": "gzdirect",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp2iaa0gz5/gzread.c:749:14: error: conflicting types for 'gzdirect'\n  749 | unsigned int gzdirect(ustruct_14 *a0)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1735:21: note: previous declaration is here\n 1735 | ZEXTERN int ZEXPORT gzdirect(gzFile file);\n      |                     ^\n/tmp/tmp2iaa0gz5/gzread.c:763:9: error: call to undeclared function 'sub_409d30'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  763 |         sub_409d30(a0);\n      |         ^\n2 errors generated.\n"
+ },
+ {
+  "name": "gzdopen",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpif2fdght/gzlib.c:303:7: error: conflicting types for 'gzdopen'\n  303 | void* gzdopen(int a0, char *a1)\n      |       ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1408:24: note: previous declaration is here\n 1408 | ZEXTERN gzFile ZEXPORT gzdopen(int fd, const char *mode);\n      |                        ^\n/tmp/tmpif2fdght/gzlib.c:316:18: error: call to undeclared function 'sub_408df0'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  316 |             v3 = sub_408df0(v2, a0, a1);\n      |                  ^\n/tmp/tmpif2fdght/gzlib.c:316:16: error: incompatible integer to pointer conversion assigning to 'void *' from 'int' [-Wint-conversion]\n  316 |             v3 = sub_408df0(v2, a0, a1);\n      |                ^ ~~~~~~~~~~~~~~~~~~~~~~\n3 errors generated.\n"
+ },
+ {
+  "name": "gzeof",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmprydrdel9/gzlib.c:502:14: error: conflicting types for 'gzeof'\n  502 | unsigned int gzeof(unsigned int *a0)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1720:21: note: previous declaration is here\n 1720 | ZEXTERN int ZEXPORT gzeof(gzFile file);\n      |                     ^\n1 error generated.\n"
+ },
+ {
+  "name": "gzerror",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpq1xxpwnu/gzlib.c:528:20: error: conflicting types for 'gzerror'\n  528 | unsigned long long gzerror(st_4096d0_0 *a0, unsigned int *a1)\n      |                    ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1784:30: note: previous declaration is here\n 1784 | ZEXTERN const char * ZEXPORT gzerror(gzFile file, int *errnum);\n      |                              ^\n/tmp/tmpq1xxpwnu/gzlib.c:541:16: error: incompatible pointer to integer conversion returning 'char[14]' from a function with result type 'unsigned long long' [-Wint-conversion]\n  541 |         return \"out of memory\";\n      |                ^~~~~~~~~~~~~~~\n/tmp/tmpq1xxpwnu/gzlib.c:549:16: error: incompatible pointer to integer conversion returning 'unsigned long long *' from a function with result type 'unsigned long long'; remove & [-Wint-conversion]\n  549 |         return &g_41402e;\n      |                ^~~~~~~~~\n3 errors generated.\n"
+ },
+ {
+  "name": "gzflush",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpixv1mfcr/gzwrite.c:666:5: error: unknown type name 'uint128_t'\n  666 |     uint128_t field_d0;\n      |     ^\n/tmp/tmpixv1mfcr/gzwrite.c:670:14: error: conflicting types for 'gzflush'\n  670 | unsigned int gzflush(ustruct_13 *a0, unsigned int a1)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1654:21: note: previous declaration is here\n 1654 | ZEXTERN int ZEXPORT gzflush(gzFile file, int flush);\n      |                     ^\n/tmp/tmpixv1mfcr/gzwrite.c:691:9: error: call to undeclared function 'sub_409490'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  691 |         sub_409490();\n      |         ^\n/tmp/tmpixv1mfcr/gzwrite.c:695:34: error: call to undeclared function 'sub_40ab70'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  695 |             if (!v4->field_70 || sub_40ab70(v4) != 0xffffffff)\n      |                                  ^\n/tmp/tmpixv1mfcr/gzwrite.c:696:17: error: call to undeclared function 'sub_40b170'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  696 |                 sub_40b170(v4, v5);\n      |                 ^\n5 errors generated.\n"
+ },
+ {
+  "name": "gzfread",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile:   575 |             sub_409490(a3, 0, 0);\n      |             ^\n/tmp/tmpk5ln6i1_/gzread.c:576:9: error: use of undeclared identifier 'v11'\n  576 |         v11 = a1;\n      |         ^\n/tmp/tmpk5ln6i1_/gzread.c:577:15: error: use of undeclared identifier 'v11'\n  577 |         v12 = v11 * a2;\n      |               ^\n/tmp/tmpk5ln6i1_/gzread.c:578:15: error: call to undeclared function '__OFUMUL__'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  578 |         v13 = __OFUMUL__(v11, a2);\n      |               ^\n/tmp/tmpk5ln6i1_/gzread.c:578:26: error: use of undeclared identifier 'v11'\n  578 |         v13 = __OFUMUL__(v11, a2);\n      |                          ^\n/tmp/tmpk5ln6i1_/gzread.c:588:23: error: call to undeclared function 'sub_409870'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  588 |                 v14 = sub_409870(a3, a0, v12);\n      |                       ^\n/tmp/tmpk5ln6i1_/gzread.c:589:17: error: use of undeclared identifier 'v15'\n  589 |                 v15 = a1;\n      |                 ^\n/tmp/tmpk5ln6i1_/gzread.c:590:32: error: use of undeclared identifier 'v15'\n  590 |                 return ((v14 | v15) <= 0xffffffff ? (v14 & 0xffffffff) / (v15 & 0xffffffff) & 0xffffffff : v14 / v15);\n      |                                ^\n/tmp/tmpk5ln6i1_/gzread.c:590:75: error: use of undeclared identifier 'v15'\n  590 |                 return ((v14 | v15) <= 0xffffffff ? (v14 & 0xffffffff) / (v15 & 0xffffffff) & 0xffffffff : v14 / v15);\n      |                                                                           ^\n/tmp/tmpk5ln6i1_/gzread.c:590:114: error: use of undeclared identifier 'v15'\n  590 |                 return ((v14 | v15) <= 0xffffffff ? (v14 & 0xffffffff) / (v15 & 0xffffffff) & 0xffffffff : v14 / v15);\n      |                                                                                                                  ^\n17 errors generated.\n"
+ },
+ {
+  "name": "gzfwrite",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp3aqoy421/gzwrite.c:322:5: error: unknown type name 'uint128_t'\n  322 |     uint128_t field_d0;\n      |     ^\n/tmp/tmp3aqoy421/gzwrite.c:326:39: error: unknown type name 'uint128_t'\n  326 | unsigned long long gzfwrite(void* a0, uint128_t a1, unsigned long long a2, ustruct_12 *a3)\n      |                                       ^\n/tmp/tmp3aqoy421/gzwrite.c:355:9: error: call to undeclared function 'sub_409490'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  355 |         sub_409490(a3, 0, 0);\n      |         ^\n/tmp/tmp3aqoy421/gzwrite.c:357:15: error: call to undeclared function '__OFUMUL__'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  357 |         v12 = __OFUMUL__(a1, a2);\n      |               ^\n/tmp/tmp3aqoy421/gzwrite.c:365:15: error: call to undeclared function 'sub_40a850'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  365 |         v13 = sub_40a850(a3, a0, v11);\n      |               ^\n5 errors generated.\n"
+ },
+ {
+  "name": "gzgetc",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpzmhxfgda/gzread.c:550:20: error: conflicting types for 'gzgetc'\n  550 | unsigned long long gzgetc(ustruct_15 *a0)\n      |                    ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1620:21: note: previous declaration is here\n 1620 | ZEXTERN int ZEXPORT gzgetc(gzFile file);\n      |                     ^\n/tmp/tmpzmhxfgda/gzread.c:568:13: error: call to undeclared function 'sub_409490'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  568 |             sub_409490();\n      |             ^\n/tmp/tmpzmhxfgda/gzread.c:573:16: error: incompatible integer to pointer conversion assigning to 'char *' from 'unsigned long long' [-Wint-conversion]\n  573 |             v4 = a0->field_8;\n      |                ^ ~~~~~~~~~~~\n/tmp/tmpzmhxfgda/gzread.c:574:25: error: incompatible pointer to integer conversion assigning to 'unsigned long long' from 'char *' [-Wint-conversion]\n  574 |             a0->field_8 = v4 + 1;\n      |                         ^ ~~~~~~\n/tmp/tmpzmhxfgda/gzread.c:579:20: error: call to undeclared function 'sub_409870'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  579 |             v5 = -(sub_409870(a0, &v0, 1) < 1) | v0;\n      |                    ^\n5 errors generated.\n"
+ },
+ {
+  "name": "gzgetc_",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpmcdg1pja/gzread.c:581:20: error: conflicting types for 'gzgetc_'\n  581 | unsigned long long gzgetc_(ustruct_15 *a0)\n      |                    ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1971:21: note: previous declaration is here\n 1971 | ZEXTERN int ZEXPORT gzgetc_(gzFile file);       /* backward compatibility */\n      |                     ^\n/tmp/tmpmcdg1pja/gzread.c:583:12: error: expected expression\n  583 |     return ::0x4030a0::gzgetc(a0);\n      |            ^\n2 errors generated.\n"
+ },
+ {
+  "name": "gzgets",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: plicit-function-declaration]\n  737 |                 sub_409490(v14, 0, 0);\n      |                 ^\n/tmp/tmpsbwehw1l/gzread.c:741:66: error: call to undeclared function 'sub_409f30'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  741 |             if (*(long long *)&v15->padding_60[16] && (v15 = v0, sub_409f30(v14) == 0xffffffff))\n      |                                                                  ^\n/tmp/tmpsbwehw1l/gzread.c:760:34: error: incompatible integer to pointer conversion passing 'unsigned long' to parameter of type 'const void *' [-Wint-conversion]\n  760 |                     ptr = memchr(v23, 10, v22);\n      |                                  ^~~\n/usr/include/string.h:107:34: note: passing argument to parameter '__s' here\n  107 | extern void *memchr (const void *__s, int __c, size_t __n)\n      |                                  ^\n/tmp/tmpsbwehw1l/gzread.c:761:72: error: invalid operands to binary expression ('void *' and 'unsigned int')\n  761 |                     n = (!ptr ? v22 & 0xffffffff : (unsigned int)((ptr & 0xffffffff) - v23) + 1);\n      |                                                                    ~~~ ^ ~~~~~~~~~~\n/tmp/tmpsbwehw1l/gzread.c:763:34: error: incompatible integer to pointer conversion passing 'unsigned long' to parameter of type 'const void *' [-Wint-conversion]\n  763 |                     memcpy(iter, v23, n);\n      |                                  ^~~\n/usr/include/string.h:43:70: note: passing argument to parameter '__src' here\n   43 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,\n      |                                                                      ^\n/tmp/tmpsbwehw1l/gzread.c:778:23: error: call to undeclared function 'sub_40a180'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  778 |                 v21 = sub_40a180(v15);\n      |                       ^\n7 errors generated.\n"
+ },
+ {
+  "name": "gzoffset",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpku5bjqb4/gzlib.c:502:11: error: conflicting types for 'gzoffset'\n  502 | long long gzoffset(st_409650_0 *a0)\n      |           ^\n/home/claude/decompbench/third_party/zlib/zlib.h:2029:28: note: previous declaration is here\n 2029 |    ZEXTERN z_off_t ZEXPORT gzoffset(gzFile);\n      |                            ^\n1 error generated.\n"
+ },
+ {
+  "name": "gzopen",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpis924rym/gzlib.c:293:7: error: conflicting types for 'gzopen'\n  293 | void* gzopen(char *a0, char *a1)\n      |       ^\n/home/claude/decompbench/third_party/zlib/zlib.h:2026:27: note: previous declaration is here\n 2026 |    ZEXTERN gzFile ZEXPORT gzopen(const char *, const char *);\n      |                           ^\n/tmp/tmpis924rym/gzlib.c:295:12: error: call to undeclared function 'sub_408df0'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  295 |     return sub_408df0(a0, -0x1, a1);\n      |            ^\n/tmp/tmpis924rym/gzlib.c:295:12: error: incompatible integer to pointer conversion returning 'int' from a function with result type 'void *' [-Wint-conversion]\n  295 |     return sub_408df0(a0, -0x1, a1);\n      |            ^~~~~~~~~~~~~~~~~~~~~~~~\n3 errors generated.\n"
+ },
+ {
+  "name": "gzopen64",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp0n_hbhks/gzlib.c:298:7: error: conflicting types for 'gzopen64'\n  298 | void* gzopen64(char *a0, char *a1)\n      |       ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1989:27: note: previous declaration is here\n 1989 |    ZEXTERN gzFile ZEXPORT gzopen64(const char *, const char *);\n      |                           ^\n/tmp/tmp0n_hbhks/gzlib.c:300:12: error: call to undeclared function 'sub_408df0'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  300 |     return sub_408df0(a0, -0x1, a1);\n      |            ^\n/tmp/tmp0n_hbhks/gzlib.c:300:12: error: incompatible integer to pointer conversion returning 'int' from a function with result type 'void *' [-Wint-conversion]\n  300 |     return sub_408df0(a0, -0x1, a1);\n      |            ^~~~~~~~~~~~~~~~~~~~~~~~\n3 errors generated.\n"
+ },
+ {
+  "name": "gzprintf",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmps80xx15b/gzwrite.c:513:11: error: conflicting types for 'gzprintf'\n  513 | long long gzprintf(unsigned long a0, unsigned long a1, ...)\n      |           ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1556:23: note: previous declaration is here\n 1556 | ZEXTERN int ZEXPORTVA gzprintf(gzFile file, const char *format, ...);\n      |                       ^\n/tmp/tmps80xx15b/gzwrite.c:536:12: error: expected expression\n  536 |     return ::0x403040::gzvprintf();\n      |            ^\n2 errors generated.\n"
+ },
+ {
+  "name": "gzputc",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp16kzmtm1/gzwrite.c:368:5: error: unknown type name 'uint128_t'\n  368 |     uint128_t field_d0;\n      |     ^\n/tmp/tmp16kzmtm1/gzwrite.c:376:14: error: conflicting types for 'gzputc'\n  376 | unsigned int gzputc(ustruct_17 *a0, char a1)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1614:21: note: previous declaration is here\n 1614 | ZEXTERN int ZEXPORT gzputc(gzFile file, int c);\n      |                     ^\n/tmp/tmp16kzmtm1/gzwrite.c:394:9: error: call to undeclared function 'sub_409490'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  394 |         sub_409490();\n      |         ^\n/tmp/tmp16kzmtm1/gzwrite.c:395:29: error: call to undeclared function 'sub_40ab70'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  395 |         if (v1->field_70 && sub_40ab70(v1) == 0xffffffff)\n      |                             ^\n/tmp/tmp16kzmtm1/gzwrite.c:399:21: error: call to undeclared function 'sub_40a850'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  399 |             return (sub_40a850(v1, &a1, 1) == 1 ? a1 : 0xffffffff);\n      |                     ^\n5 errors generated.\n"
+ },
+ {
+  "name": "gzputs",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpgpguzlk6/gzwrite.c:393:5: error: unknown type name 'uint128_t'\n  393 |     uint128_t field_d0;\n      |     ^\n/tmp/tmpgpguzlk6/gzwrite.c:397:20: error: conflicting types for 'gzputs'\n  397 | unsigned long long gzputs(ustruct_18 *a0, void* a1)\n      |                    ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1582:21: note: previous declaration is here\n 1582 | ZEXTERN int ZEXPORT gzputs(gzFile file, const char *s);\n      |                     ^\n/tmp/tmpgpguzlk6/gzwrite.c:425:9: error: call to undeclared function 'sub_409490'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  425 |         sub_409490();\n      |         ^\n/tmp/tmpgpguzlk6/gzwrite.c:429:19: error: call to undeclared function 'sub_40a850'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  429 |             v11 = sub_40a850(a0, a1, len);\n      |                   ^\n4 errors generated.\n"
+ },
+ {
+  "name": "gzread",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp_r40vkl6/gzread.c:460:14: error: conflicting types for 'gzread'\n  460 | unsigned int gzread(ustruct_15 *a0, void* a1, int a2)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1460:21: note: previous declaration is here\n 1460 | ZEXTERN int ZEXPORT gzread(gzFile file, voidp buf, unsigned len);\n      |                     ^\n/tmp/tmp_r40vkl6/gzread.c:477:13: error: call to undeclared function 'sub_409490'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  477 |             sub_409490();\n      |             ^\n/tmp/tmp_r40vkl6/gzread.c:481:18: error: call to undeclared function 'sub_409870'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  481 |             v4 = sub_409870(a0, a1, a2);\n      |                  ^\n3 errors generated.\n"
+ },
+ {
+  "name": "gzrewind",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpl__xbmlm/gzlib.c:374:14: error: conflicting types for 'gzrewind'\n  374 | unsigned int gzrewind(st_409210_0 *a0)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1692:21: note: previous declaration is here\n 1692 | ZEXTERN int ZEXPORT gzrewind(gzFile file);\n      |                     ^\n/tmp/tmpl__xbmlm/gzlib.c:411:26: error: incompatible integer to pointer conversion passing 'long long' to parameter of type 'void *' [-Wint-conversion]\n  411 |                     free(*(long long *)&v4->field_78);\n      |                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~\n/usr/include/stdlib.h:687:25: note: passing argument to parameter '__ptr' here\n  687 | extern void free (void *__ptr) __THROW;\n      |                         ^\n2 errors generated.\n"
+ },
+ {
+  "name": "gzseek",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpwkpxpnqi/gzlib.c:442:6: error: conflicting types for 'gzseek'\n  442 | void gzseek(void)\n      |      ^\n/home/claude/decompbench/third_party/zlib/zlib.h:2027:28: note: previous declaration is here\n 2027 |    ZEXTERN z_off_t ZEXPORT gzseek(gzFile, z_off_t, int);\n      |                            ^\n/tmp/tmpwkpxpnqi/gzlib.c:444:5: error: expected expression\n  444 |     ::0x403050::gzseek64();\n      |     ^\n2 errors generated.\n"
+ },
+ {
+  "name": "gzseek64",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpruewakec/gzlib.c:395:11: error: conflicting types for 'gzseek64'\n  395 | long long gzseek64(st_409210_0 *a0, unsigned long long a1, unsigned int a2)\n      |           ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1990:30: note: previous declaration is here\n 1990 |    ZEXTERN z_off64_t ZEXPORT gzseek64(gzFile, z_off64_t, int);\n      |                              ^\n/tmp/tmpruewakec/gzlib.c:449:34: error: incompatible integer to pointer conversion passing 'long long' to parameter of type 'void *' [-Wint-conversion]\n  449 |                             free(*(long long *)&a0->field_78);\n      |                                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~\n/usr/include/stdlib.h:687:25: note: passing argument to parameter '__ptr' here\n  687 | extern void free (void *__ptr) __THROW;\n      |                         ^\n/tmp/tmpruewakec/gzlib.c:471:21: error: expected expression\n  471 |                 if (::0x403230::gzrewind(a0) != 0xffffffff)\n      |                     ^\n3 errors generated.\n"
+ },
+ {
+  "name": "gzsetparams",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpotnme16f/gzwrite.c:693:5: error: unknown type name 'uint128_t'\n  693 |     uint128_t field_d0;\n      |     ^\n/tmp/tmpotnme16f/gzwrite.c:697:14: error: conflicting types for 'gzsetparams'\n  697 | unsigned int gzsetparams(ustruct_13 *a0, int a1, unsigned int a2)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1449:21: note: previous declaration is here\n 1449 | ZEXTERN int ZEXPORT gzsetparams(gzFile file, int level, int strategy);\n      |                     ^\n/tmp/tmpotnme16f/gzwrite.c:722:9: error: call to undeclared function 'sub_409490'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  722 |         sub_409490();\n      |         ^\n/tmp/tmpotnme16f/gzwrite.c:728:57: error: call to undeclared function 'sub_40ab70'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  728 |         if (v7->field_70 && (v7 = v3, v8 = v4, v6 = v5, sub_40ab70(v3) == 0xffffffff))\n      |                                                         ^\n/tmp/tmpotnme16f/gzwrite.c:735:44: error: call to undeclared function 'sub_40b170'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  735 |             if (v7->field_90 && !(v7 = v3, sub_40b170(v3, 5) != 0xffffffff))\n      |                                            ^\n/tmp/tmpotnme16f/gzwrite.c:737:13: error: expected expression\n  737 |             ::0x403190::deflateParams(&v7->field_88, v4, v5);\n      |             ^\n6 errors generated.\n"
+ },
+ {
+  "name": "gztell",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpg4_2li0c/gzlib.c:475:20: error: conflicting types for 'gztell'\n  475 | unsigned long long gztell(st_4095b0_0 *a0)\n      |                    ^\n/home/claude/decompbench/third_party/zlib/zlib.h:2028:28: note: previous declaration is here\n 2028 |    ZEXTERN z_off_t ZEXPORT gztell(gzFile);\n      |                            ^\n1 error generated.\n"
+ },
+ {
+  "name": "gzungetc",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpc9xan3jt/gzread.c:608:14: error: conflicting types for 'gzungetc'\n  608 | unsigned int gzungetc(unsigned int a0, ustruct_19 *a1)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1637:21: note: previous declaration is here\n 1637 | ZEXTERN int ZEXPORT gzungetc(int c, gzFile file);\n      |                     ^\n/tmp/tmpc9xan3jt/gzread.c:627:13: error: call to undeclared function 'sub_409d30'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  627 |             sub_409d30(a1);\n      |             ^\n/tmp/tmpc9xan3jt/gzread.c:631:13: error: call to undeclared function 'sub_409490'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  631 |             sub_409490(a1, 0, 0);\n      |             ^\n/tmp/tmpc9xan3jt/gzread.c:634:18: error: call to undeclared function 'sub_409f30'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  634 |             v1 = sub_409f30(a1);\n      |                  ^\n/tmp/tmpc9xan3jt/gzread.c:662:24: error: incompatible pointer to integer conversion assigning to 'unsigned long' from 'char *' [-Wint-conversion]\n  662 |                     v7 = i - 1;\n      |                        ^ ~~~~~\n/tmp/tmpc9xan3jt/gzread.c:665:23: error: incompatible integer to pointer conversion assigning to 'char *' from 'unsigned long' [-Wint-conversion]\n  665 |                     i = v7;\n      |                       ^ ~~\n6 errors generated.\n"
+ },
+ {
+  "name": "gzvprintf",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: 16:34: error: incompatible integer to pointer conversion assigning to 'void *' from 'unsigned long' [-Wint-conversion]\n  516 |                     a0->field_88 = v10;\n      |                                  ^ ~~~\n/tmp/tmp7lhfvnzc/gzwrite.c:521:34: error: incompatible integer to pointer conversion assigning to 'void *' from 'unsigned long' [-Wint-conversion]\n  521 |                     a0->field_88 = v10;\n      |                                  ^ ~~~\n/tmp/tmp7lhfvnzc/gzwrite.c:531:25: error: incompatible pointer to integer conversion assigning to 'unsigned long' from 'void *' [-Wint-conversion]\n  531 |                     v10 = a0->field_30;\n      |                         ^ ~~~~~~~~~~~~\n/tmp/tmp7lhfvnzc/gzwrite.c:532:34: error: incompatible integer to pointer conversion assigning to 'void *' from 'unsigned long' [-Wint-conversion]\n  532 |                     a0->field_88 = v10;\n      |                                  ^ ~~~\n/tmp/tmp7lhfvnzc/gzwrite.c:534:21: error: incompatible integer to pointer conversion assigning to 'char *' from 'unsigned long' [-Wint-conversion]\n  534 |                 v14 = v10 + v13;\n      |                     ^ ~~~~~~~~~\n/tmp/tmp7lhfvnzc/gzwrite.c:536:56: error: incompatible integer to pointer conversion passing 'long long' to parameter of type 'struct __va_list_tag *' [-Wint-conversion]\n  536 |                 v15 = vsnprintf(v14, a0->field_28, a1, a2);\n      |                                                        ^~\n/usr/include/stdio.h:390:57: note: passing argument to parameter '__arg' here\n  390 |                       const char *__restrict __format, __gnuc_va_list __arg)\n      |                                                                       ^\n/tmp/tmp7lhfvnzc/gzwrite.c:543:25: error: call to undeclared function 'sub_40aff0'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  543 |                     if (sub_40aff0(a0))\n      |                         ^\n17 errors generated.\n"
+ },
+ {
+  "name": "gzwrite",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp3vnf5agy/gzwrite.c:298:5: error: unknown type name 'uint128_t'\n  298 |     uint128_t field_d0;\n      |     ^\n/tmp/tmp3vnf5agy/gzwrite.c:302:14: error: conflicting types for 'gzwrite'\n  302 | unsigned int gzwrite(ustruct_18 *a0, void* a1, int a2)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1526:21: note: previous declaration is here\n 1526 | ZEXTERN int ZEXPORT gzwrite(gzFile file, voidpc buf, unsigned len);\n      |                     ^\n/tmp/tmp3vnf5agy/gzwrite.c:316:9: error: call to undeclared function 'sub_409490'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  316 |         sub_409490();\n      |         ^\n/tmp/tmp3vnf5agy/gzwrite.c:322:16: error: call to undeclared function 'sub_40a850'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  322 |         return sub_40a850(a0, a1, a2);\n      |                ^\n4 errors generated.\n"
+ },
+ {
+  "name": "inflate",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: tmp/tmptb75_tzb/inflate.c:943:51: error: operand of type 'void' where arithmetic or pointer type is required\n  943 |                                         if (!(int)v28[0x44])\n      |                                                   ^~~~~~~~~\n/tmp/tmptb75_tzb/inflate.c:946:67: error: expected expression\n  946 |                                         v45 = (unsigned long long)::0x4030c0::crc32(0, 0, 0);\n      |                                                                   ^\n/tmp/tmptb75_tzb/inflate.c:949:95: error: expected expression\n  949 |                                         *(unsigned long long *)&v28[40] = (unsigned long long)::0x4030c0::crc32(v45, &v6, 2);\n      |                                                                                               ^\n/tmp/tmptb75_tzb/inflate.c:954:52: error: operand of type 'void' where arithmetic or pointer type is required\n  954 |                                         v29 = (int)v28[8];\n      |                                                    ^~~~~~\n/tmp/tmptb75_tzb/inflate.c:959:56: error: operand of type 'void' where arithmetic or pointer type is required\n  959 |                                         if ((long long)v28[56])\n      |                                                        ^~~~~~~\n/tmp/tmptb75_tzb/inflate.c:960:74: error: operand of type 'void' where arithmetic or pointer type is required\n  960 |                                             *(unsigned int *)((long long)v28[56] + 72) = 0xffffffff;\n      |                                                                          ^~~~~~~\n/tmp/tmptb75_tzb/inflate.c:963:49: error: incompatible pointer to integer conversion assigning to 'unsigned long long' from 'char[23]' [-Wint-conversion]\n  963 |                                             v51 = \"incorrect header check\";\n      |                                                 ^ ~~~~~~~~~~~~~~~~~~~~~~~~\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\n"
+ },
+ {
+  "name": "inflateBack",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp0ee2721p/infback.c:209:20: error: conflicting types for 'inflateBack'\n  209 | unsigned long long inflateBack(st_40b640_1 *a0, unsigned long long a1, unsigned long long a2, unsigned long long *a3, unsigned long a4)\n      |                    ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1142:21: note: previous declaration is here\n 1142 | ZEXTERN int ZEXPORT inflateBack(z_streamp strm,\n      |                     ^\n/tmp/tmp0ee2721p/infback.c:241:8: error: incompatible pointer to integer conversion assigning to 'unsigned long' from 'char *' [-Wint-conversion]\n  241 |     v9 = &v12[14].padding_10[24];\n      |        ^ ~~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmp0ee2721p/infback.c:242:8: error: incompatible pointer to integer conversion assigning to 'unsigned long' from 'char *' [-Wint-conversion]\n  242 |     v6 = &v12[1].padding_10[48];\n      |        ^ ~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmp0ee2721p/infback.c:243:8: error: incompatible pointer to integer conversion assigning to 'unsigned long' from 'char *' [-Wint-conversion]\n  243 |     v8 = &v12[1].padding_10[24];\n      |        ^ ~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmp0ee2721p/infback.c:244:8: error: incompatible pointer to integer conversion assigning to 'unsigned long' from 'char *' [-Wint-conversion]\n  244 |     v7 = &v12[8].padding_10[24];\n      |        ^ ~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmp0ee2721p/infback.c:245:9: error: incompatible pointer to integer conversion assigning to 'unsigned long' from 'char *' [-Wint-conversion]\n  245 |     v10 = &v12[1].padding_10[28];\n      |         ^ ~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmp0ee2721p/infback.c:246:8: error: incompatible pointer to integer conversion assigning to 'unsigned long' from 'unsigned int *' [-Wint-conversion]\n  246 |     v4 = &v12[1].field_48;\n      |        ^ ~~~~~~~~~~~~~~~~\n7 errors generated.\n"
+ },
+ {
+  "name": "inflateBackEnd",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpl5_trywm/infback.c:582:14: error: conflicting types for 'inflateBackEnd'\n  582 | unsigned int inflateBackEnd(st_40c9d0_0 *a0)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1212:21: note: previous declaration is here\n 1212 | ZEXTERN int ZEXPORT inflateBackEnd(z_streamp strm);\n      |                     ^\n/tmp/tmpl5_trywm/infback.c:598:21: error: called object type 'struct st_40c9d0_1 *' is not a function or function pointer\n  598 |         a0->field_48(a0->field_50);\n      |         ~~~~~~~~~~~~^\n2 errors generated.\n"
+ },
+ {
+  "name": "inflateBackInit_",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp3agujy6q/infback.c:51:14: error: conflicting types for 'inflateBackInit_'\n   51 | unsigned int inflateBackInit_(st_40b550_1 *a0, unsigned int a1, unsigned long long a2, char *a3, unsigned int a4)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1923:21: note: previous declaration is here\n 1923 | ZEXTERN int ZEXPORT inflateBackInit_(z_streamp strm, int windowBits,\n      |                     ^\n/tmp/tmp3agujy6q/infback.c:85:22: error: use of undeclared identifier 'sub_413bf0'\n   85 |                 v9 = sub_413bf0;\n      |                      ^\n/tmp/tmp3agujy6q/infback.c:86:32: error: use of undeclared identifier 'sub_413bf0'\n   86 |                 a0->field_40 = sub_413bf0;\n      |                                ^\n/tmp/tmp3agujy6q/infback.c:90:32: error: use of undeclared identifier 'sub_413c00'\n   90 |                 a0->field_48 = sub_413c00;\n      |                                ^\n/tmp/tmp3agujy6q/infback.c:91:21: error: called object type 'unsigned long long *' is not a function or function pointer\n   91 |             v10 = v9(a0->field_50, 1, 8328);\n      |                   ~~^\n5 errors generated.\n"
+ },
+ {
+  "name": "inflateCodesUsed",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp27ycj41m/inflate.c:1449:11: error: conflicting types for 'inflateCodesUsed'\n 1449 | long long inflateCodesUsed(st_411000_1 *a0)\n      |           ^\n/home/claude/decompbench/third_party/zlib/zlib.h:2049:32: note: previous declaration is here\n 2049 | ZEXTERN unsigned long  ZEXPORT inflateCodesUsed(z_streamp);\n      |                                ^\n/tmp/tmp27ycj41m/inflate.c:1478:33: error: invalid operands to binary expression ('unsigned long long' and 'char *')\n 1478 |             return v1->field_a0 - (char *)v1 - 1384 >> 2;\n      |                    ~~~~~~~~~~~~ ^ ~~~~~~~~~~\n2 errors generated.\n"
+ },
+ {
+  "name": "inflateCopy",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: 28_t v19;  // xmm1\n      |              ^\n      |              ;\n/tmp/tmpw70szksx/inflate.c:1381:5: error: use of undeclared identifier 'uint128_t'\n 1381 |     uint128_t v19;  // xmm1\n      |     ^\n/tmp/tmpw70szksx/inflate.c:1381:15: error: use of undeclared identifier 'v19'; did you mean 'v17'?\n 1381 |     uint128_t v19;  // xmm1\n      |               ^~~\n      |               v17\n/tmp/tmpw70szksx/inflate.c:1379:19: note: 'v17' declared here\n 1379 |     unsigned long v17;  // rcx\n      |                   ^\n/tmp/tmpw70szksx/inflate.c:1382:14: error: expected ';' after expression\n 1382 |     uint128_t v20;  // xmm2\n      |              ^\n      |              ;\n/tmp/tmpw70szksx/inflate.c:1382:5: error: use of undeclared identifier 'uint128_t'\n 1382 |     uint128_t v20;  // xmm2\n      |     ^\n/tmp/tmpw70szksx/inflate.c:1382:15: error: use of undeclared identifier 'v20'\n 1382 |     uint128_t v20;  // xmm2\n      |               ^\n/tmp/tmpw70szksx/inflate.c:1410:26: error: operand of type 'void' where arithmetic or pointer type is required\n 1410 |     if (a1 && (long long)a1[64] && (long long)a1[72] && !(ptr = (long long)a1[56], !ptr || ptr->field_0 != a1 || ptr->field_8 - 16180 > 31))\n      |                          ^~~~~~\n/tmp/tmpw70szksx/inflate.c:1410:47: error: operand of type 'void' where arithmetic or pointer type is required\n 1410 |     if (a1 && (long long)a1[64] && (long long)a1[72] && !(ptr = (long long)a1[56], !ptr || ptr->field_0 != a1 || ptr->field_8 - 16180 > 31))\n      |                                               ^~~~~~\n/tmp/tmpw70szksx/inflate.c:1410:76: error: operand of type 'void' where arithmetic or pointer type is required\n 1410 |     if (a1 && (long long)a1[64] && (long long)a1[72] && !(ptr = (long long)a1[56], !ptr || ptr->field_0 != a1 || ptr->field_8 - 16180 > 31))\n      |                                                                            ^~~~~~\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\n"
+ },
+ {
+  "name": "inflateEnd",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmppwq09nfv/inflate.c:1182:14: error: conflicting types for 'inflateEnd'\n 1182 | unsigned int inflateEnd(st_410820_1 *a0)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:525:21: note: previous declaration is here\n  525 | ZEXTERN int ZEXPORT inflateEnd(z_streamp strm);\n      |                     ^\n/tmp/tmppwq09nfv/inflate.c:1218:19: error: called object type 'unsigned long long *' is not a function or function pointer\n 1218 |                 v2(a0->field_50, v3->field_58);\n      |                 ~~^\n/tmp/tmppwq09nfv/inflate.c:1222:15: error: called object type 'unsigned long long *' is not a function or function pointer\n 1222 |             v2(a0->field_50);\n      |             ~~^\n3 errors generated.\n"
+ },
+ {
+  "name": "inflateGetDictionary",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpixzu1ftl/inflate.c:1192:14: error: conflicting types for 'inflateGetDictionary'\n 1192 | unsigned int inflateGetDictionary(st_4108a0_1 *a0, void* a1, unsigned int *a2)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:937:21: note: previous declaration is here\n  937 | ZEXTERN int ZEXPORT inflateGetDictionary(z_streamp strm,\n      |                     ^\n1 error generated.\n"
+ },
+ {
+  "name": "inflateGetHeader",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpn6oaw112/inflate.c:1249:14: error: conflicting types for 'inflateGetHeader'\n 1249 | unsigned int inflateGetHeader(st_410a00_2 *a0, st_410a00_0 *a1)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1073:21: note: previous declaration is here\n 1073 | ZEXTERN int ZEXPORT inflateGetHeader(z_streamp strm,\n      |                     ^\n1 error generated.\n"
+ },
+ {
+  "name": "inflateInit2_",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp_fewjko_/inflate.c:206:14: error: conflicting types for 'inflateInit2_'\n  206 | unsigned int inflateInit2_(st_40df70_1 *a0, unsigned int a1, char *a2, unsigned int a3)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1921:21: note: previous declaration is here\n 1921 | ZEXTERN int ZEXPORT inflateInit2_(z_streamp strm, int  windowBits,\n      |                     ^\n/tmp/tmp_fewjko_/inflate.c:244:18: error: use of undeclared identifier 'sub_413bf0'\n  244 |             v7 = sub_413bf0;\n      |                  ^\n/tmp/tmp_fewjko_/inflate.c:245:28: error: use of undeclared identifier 'sub_413bf0'\n  245 |             a0->field_40 = sub_413bf0;\n      |                            ^\n/tmp/tmp_fewjko_/inflate.c:250:32: error: use of undeclared identifier 'sub_413c00'\n  250 |                 a0->field_48 = sub_413c00;\n      |                                ^\n/tmp/tmp_fewjko_/inflate.c:257:16: error: called object type 'unsigned long long *' is not a function or function pointer\n  257 |         v8 = v7(a0->field_50, 1, 8328);\n      |              ~~^\n/tmp/tmp_fewjko_/inflate.c:287:27: error: expected expression\n  287 |                     v12 = ::0x403280::inflateReset(v10);\n      |                           ^\n/tmp/tmp_fewjko_/inflate.c:295:12: error: called object type 'unsigned long long *' is not a function or function pointer\n  295 |         v11(v10->field_50, v9);\n      |         ~~~^\n7 errors generated.\n"
+ },
+ {
+  "name": "inflateInit_",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp6ha293bb/inflate.c:246:14: error: conflicting types for 'inflateInit_'\n  246 | unsigned int inflateInit_(st_40df70_1 *a0, char *a1, unsigned int a2)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1915:21: note: previous declaration is here\n 1915 | ZEXTERN int ZEXPORT inflateInit_(z_streamp strm,\n      |                     ^\n/tmp/tmp6ha293bb/inflate.c:248:12: error: expected expression\n  248 |     return ::0x403270::inflateInit2_(a0, 15, a1, a2);\n      |            ^\n2 errors generated.\n"
+ },
+ {
+  "name": "inflateMark",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmper7rv0hy/inflate.c:1442:20: error: conflicting types for 'inflateMark'\n 1442 | unsigned long long inflateMark(st_410f90_1 *a0)\n      |                    ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1045:22: note: previous declaration is here\n 1045 | ZEXTERN long ZEXPORT inflateMark(z_streamp strm);\n      |                      ^\n1 error generated.\n"
+ },
+ {
+  "name": "inflatePrime",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmphuf3wfyo/inflate.c:243:14: error: conflicting types for 'inflatePrime'\n  243 | unsigned int inflatePrime(st_40e0e0_1 *a0, unsigned int a1, unsigned int a2)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1014:21: note: previous declaration is here\n 1014 | ZEXTERN int ZEXPORT inflatePrime(z_streamp strm,\n      |                     ^\n1 error generated.\n"
+ },
+ {
+  "name": "inflateReset",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile:              ^~~~~~\n/tmp/tmp5jkelnh5/inflate.c:189:21: error: incompatible pointer to integer conversion assigning to 'unsigned long long' from 'void *' [-Wint-conversion]\n  189 |                 v10 = a0->field_38;\n      |                     ^ ~~~~~~~~~~~~\n/tmp/tmp5jkelnh5/inflate.c:190:42: error: operand of type 'void' where arithmetic or pointer type is required\n  190 |                 *(int *)&v7[0x44] = (int)v7[64];\n      |                                          ^~~~~~\n/tmp/tmp5jkelnh5/inflate.c:200:42: error: operand of type 'void' where arithmetic or pointer type is required\n  200 |                 *(int *)&v7[0x44] = (int)v7[64];\n      |                                          ^~~~~~\n/tmp/tmp5jkelnh5/inflate.c:203:32: error: operand of type 'void' where arithmetic or pointer type is required\n  203 |         *(int *)&v7[16] = (int)v7[20];\n      |                                ^~~~~~\n/tmp/tmp5jkelnh5/inflate.c:209:13: error: incompatible integer to pointer conversion assigning to 'void *' from 'long long' [-Wint-conversion]\n  209 |         v11 = *(long long *)((char *)&a0->field_28 + 8);\n      |             ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmp5jkelnh5/inflate.c:210:67: error: operand of type 'void' where arithmetic or pointer type is required\n  210 |         if (v11 && *(long long *)v11 == a0 && (unsigned int)((int)v11[8] - 16180) <= 31)\n      |                                                                   ^~~~~~\n/tmp/tmp5jkelnh5/inflate.c:215:26: error: expected expression\n  215 |             *(uint128_t *)(a0->padding_18)[1] = 0;\n      |                          ^\n/tmp/tmp5jkelnh5/inflate.c:215:15: error: use of undeclared identifier 'uint128_t'\n  215 |             *(uint128_t *)(a0->padding_18)[1] = 0;\n      |               ^\n/tmp/tmp5jkelnh5/inflate.c:216:24: error: operand of type 'void' where arithmetic or pointer type is required\n  216 |             v12 = (int)v11[16];\n      |                        ^~~~~~~\n18 errors generated.\n"
+ },
+ {
+  "name": "inflateSetDictionary",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpznvszihh/inflate.c:1213:14: error: conflicting types for 'inflateSetDictionary'\n 1213 | unsigned int inflateSetDictionary(st_410930_1 *a0, unsigned long long a1, unsigned int a2)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:914:21: note: previous declaration is here\n  914 | ZEXTERN int ZEXPORT inflateSetDictionary(z_streamp strm,\n      |                     ^\n/tmp/tmpznvszihh/inflate.c:1255:39: error: expected expression\n 1255 |             v11 = (unsigned long long)::0x4031e0::adler32((unsigned long long)::0x4031e0::adler32(0, 0, 0), a1, a2);\n      |                                       ^\n/tmp/tmpznvszihh/inflate.c:1260:21: error: call to undeclared function 'sub_410700'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 1260 |                 if (sub_410700())\n      |                     ^\n3 errors generated.\n"
+ },
+ {
+  "name": "inflateSync",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: 4_t'\n 1356 |     uint104_t v0;  // [bp-0x2d]\n      |     ^\n/tmp/tmpn45zmdgx/inflate.c:1356:15: error: use of undeclared identifier 'v0'\n 1356 |     uint104_t v0;  // [bp-0x2d]\n      |               ^\n/tmp/tmpn45zmdgx/inflate.c:1375:37: error: use of undeclared identifier 'v0'\n 1375 |         *(unsigned long *)((char *)&v0 + 5) = v9;\n      |                                     ^\n/tmp/tmpn45zmdgx/inflate.c:1376:13: error: incompatible integer to pointer conversion assigning to 'st_410a50_2 *' (aka 'struct st_410a50_2 *') from 'long long' [-Wint-conversion]\n 1376 |         v10 = *(long long *)((char *)&a0->field_28 + 8);\n      |             ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmpn45zmdgx/inflate.c:1412:60: error: use of undeclared identifier 'v0'\n 1412 |                                 *(unsigned int *)((char *)&v0 + iter + 1) = v14;\n      |                                                            ^\n/tmp/tmpn45zmdgx/inflate.c:1422:44: error: use of undeclared identifier 'v0'\n 1422 |                                 *((char *)&v0 + iter + 1) = v14;\n      |                                            ^\n/tmp/tmpn45zmdgx/inflate.c:1436:46: error: use of undeclared identifier 'v0'\n 1436 |                             v22 = *((char *)&v0 + v21);\n      |                                              ^\n/tmp/tmpn45zmdgx/inflate.c:1446:21: error: incompatible integer to pointer conversion assigning to 'char *' from 'long long' [-Wint-conversion]\n 1446 |                 v23 = *(long long *)&a0->padding_0[0];\n      |                     ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmpn45zmdgx/inflate.c:1469:21: error: expected expression\n 1469 |                     ::0x403280::inflateReset(a0);\n      |                     ^\n/tmp/tmpn45zmdgx/inflate.c:1478:41: error: called object type 'unsigned long long' is not a function or function pointer\n 1478 |                             a0->field_40(a0->field_48);\n      |                             ~~~~~~~~~~~~^\n13 errors generated.\n"
+ },
+ {
+  "name": "inflateSyncPoint",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp_jnfy91w/inflate.c:1351:14: error: conflicting types for 'inflateSyncPoint'\n 1351 | unsigned int inflateSyncPoint(st_410ca0_1 *a0)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:2045:32: note: previous declaration is here\n 2045 | ZEXTERN int            ZEXPORT inflateSyncPoint(z_streamp);\n      |                                ^\n1 error generated.\n"
+ },
+ {
+  "name": "inflateUndermine",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpwquoy5c0/inflate.c:1408:14: error: conflicting types for 'inflateUndermine'\n 1408 | unsigned int inflateUndermine(st_410ed0_1 *a0)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:2047:32: note: previous declaration is here\n 2047 | ZEXTERN int            ZEXPORT inflateUndermine(z_streamp, int);\n      |                                ^\n1 error generated.\n"
+ },
+ {
+  "name": "inflateValidate",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpxd3cq31s/inflate.c:1424:14: error: conflicting types for 'inflateValidate'\n 1424 | unsigned int inflateValidate(st_410f20_1 *a0, unsigned int a1)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:2048:32: note: previous declaration is here\n 2048 | ZEXTERN int            ZEXPORT inflateValidate(z_streamp, int);\n      |                                ^\n1 error generated.\n"
+ },
+ {
+  "name": "inflate_fast",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: 8_t'\n  303 |     uint128_t v151;  // xmm1\n      |     ^\n/tmp/tmp71i5oy9_/inffast.c:303:15: error: use of undeclared identifier 'v151'\n  303 |     uint128_t v151;  // xmm1\n      |               ^\n/tmp/tmp71i5oy9_/inffast.c:313:5: error: use of undeclared identifier 'uint128_t'\n  313 |     uint128_t *v160;  // r15\n      |     ^\n/tmp/tmp71i5oy9_/inffast.c:313:16: error: use of undeclared identifier 'v160'\n  313 |     uint128_t *v160;  // r15\n      |                ^\n/tmp/tmp71i5oy9_/inffast.c:315:14: error: expected ';' after expression\n  315 |     uint128_t v162;  // xmm1\n      |              ^\n      |              ;\n/tmp/tmp71i5oy9_/inffast.c:315:5: error: use of undeclared identifier 'uint128_t'\n  315 |     uint128_t v162;  // xmm1\n      |     ^\n/tmp/tmp71i5oy9_/inffast.c:315:15: error: use of undeclared identifier 'v162'\n  315 |     uint128_t v162;  // xmm1\n      |               ^\n/tmp/tmp71i5oy9_/inffast.c:326:5: error: use of undeclared identifier 'uint128_t'\n  326 |     uint128_t *v172;  // r15\n      |     ^\n/tmp/tmp71i5oy9_/inffast.c:326:16: error: use of undeclared identifier 'v172'\n  326 |     uint128_t *v172;  // r15\n      |                ^\n/tmp/tmp71i5oy9_/inffast.c:328:14: error: expected ';' after expression\n  328 |     uint128_t v174;  // xmm1\n      |              ^\n      |              ;\n/tmp/tmp71i5oy9_/inffast.c:328:5: error: use of undeclared identifier 'uint128_t'\n  328 |     uint128_t v174;  // xmm1\n      |     ^\n/tmp/tmp71i5oy9_/inffast.c:328:15: error: use of undeclared identifier 'v174'\n  328 |     uint128_t v174;  // xmm1\n      |               ^\n/tmp/tmp71i5oy9_/inffast.c:380:19: error: redefinition of 'n' with a different type: 'unsigned long' vs 'unsigned int'\n  380 |     unsigned long n;  // r12\n      |                   ^\n/tmp/tmp71i5oy9_/inffast.c:330:18: note: previous definition is here\n  330 |     unsigned int n;  // r8d\n      |                  ^\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\n"
+ },
+ {
+  "name": "inflate_fixed",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpjlsxphs8/inftrees.c:369:12: error: incompatible pointer to integer conversion assigning to 'unsigned long long' from 'char *' [-Wint-conversion]\n  369 |     a0[15] = &g_416d00;\n      |            ^ ~~~~~~~~~\n/tmp/tmpjlsxphs8/inftrees.c:371:12: error: incompatible pointer to integer conversion assigning to 'unsigned long long' from 'char *' [-Wint-conversion]\n  371 |     a0[16] = &g_417500;\n      |            ^ ~~~~~~~~~\n2 errors generated.\n"
+ },
+ {
+  "name": "inflate_table",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: *)((void*)&v2 + 6))\n      |                                          ^\n/tmp/tmpvzmclny8/inftrees.c:218:42: error: use of undeclared identifier 'v2'\n  218 |     else if (*(unsigned short *)((void*)&v2 + 4))\n      |                                          ^\n/tmp/tmpvzmclny8/inftrees.c:222:42: error: use of undeclared identifier 'v2'\n  222 |     else if (*(unsigned short *)((void*)&v2 + 2))\n      |                                          ^\n/tmp/tmpvzmclny8/inftrees.c:226:30: error: use of undeclared identifier 'v2'\n  226 |     else if ((unsigned short)v2)\n      |                              ^\n/tmp/tmpvzmclny8/inftrees.c:305:31: error: use of undeclared identifier 'v2'\n  305 |         v55 = (unsigned short)v2;\n      |                               ^\n/tmp/tmpvzmclny8/inftrees.c:309:14: error: incompatible integer to pointer conversion assigning to 'unsigned short *' from 'unsigned long' [-Wint-conversion]\n  309 |         node = v55;\n      |              ^ ~~~\n/tmp/tmpvzmclny8/inftrees.c:310:42: error: use of undeclared identifier 'v2'\n  310 |         v7 = *(unsigned short *)((void*)&v2 + 2);\n      |                                          ^\n/tmp/tmpvzmclny8/inftrees.c:314:43: error: use of undeclared identifier 'v2'\n  314 |         v58 = *(unsigned short *)((void*)&v2 + 4);\n      |                                           ^\n/tmp/tmpvzmclny8/inftrees.c:319:43: error: use of undeclared identifier 'v2'\n  319 |         v10 = *(unsigned short *)((void*)&v2 + 6);\n      |                                           ^\n/tmp/tmpvzmclny8/inftrees.c:323:43: error: use of undeclared identifier 'v2'\n  323 |         v61 = *(unsigned short *)((void*)&v2 + 8);\n      |                                           ^\n/tmp/tmpvzmclny8/inftrees.c:328:43: error: use of undeclared identifier 'v2'\n  328 |         v28 = *(unsigned short *)((void*)&v2 + 10);\n      |                                           ^\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\n"
+ },
+ {
+  "name": "init_block",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp0c8cciqm/trees.c:545:5: error: unknown type name 'uint128_t'\n  545 |     uint128_t field_1718;\n      |     ^\n/tmp/tmp0c8cciqm/trees.c:612:18: error: expected expression\n  612 |     *(uint128_t *)(a0->padding_1710)[1] = 0;\n      |                  ^\n/tmp/tmp0c8cciqm/trees.c:612:7: error: use of undeclared identifier 'uint128_t'\n  612 |     *(uint128_t *)(a0->padding_1710)[1] = 0;\n      |       ^\n/tmp/tmp0c8cciqm/trees.c:642:5: error: call to undeclared function 'init_block'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n  642 |     init_block(s);\n      |     ^\n/tmp/tmp0c8cciqm/trees.c:1244:5: error: call to undeclared function 'init_block'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 1244 |     init_block(s);\n      |     ^\n5 errors generated.\n"
+ },
+ {
+  "name": "longest_match",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpadmez0oz/deflate.c:1491:9: error: incompatible integer to pointer conversion assigning to 'char *' from 'unsigned long long' [-Wint-conversion]\n 1491 |     v17 = v15 + v16;\n      |         ^ ~~~~~~~~~\n/tmp/tmpadmez0oz/deflate.c:1512:13: error: incompatible integer to pointer conversion assigning to 'char *' from 'unsigned long long' [-Wint-conversion]\n 1512 |         v29 = v15 + v28;\n      |             ^ ~~~~~~~~~\n/tmp/tmpadmez0oz/deflate.c:1516:13: error: incompatible integer to pointer conversion assigning to 'char *' from 'unsigned long' [-Wint-conversion]\n 1516 |         v31 = v28 + v1;\n      |             ^ ~~~~~~~~\n/tmp/tmpadmez0oz/deflate.c:1951:31: error: call to undeclared function 'longest_match'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 1951 |             s->match_length = longest_match (s, hash_head);\n      |                               ^\n/tmp/tmpadmez0oz/deflate.c:2054:31: error: call to undeclared function 'longest_match'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 2054 |             s->match_length = longest_match (s, hash_head);\n      |                               ^\n5 errors generated.\n"
+ },
+ {
+  "name": "send_tree",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp8z9vspg8/trees.c:1196:5: error: call to undeclared function 'send_tree'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 1196 |     send_tree(s, (ct_data *)s->dyn_ltree, lcodes - 1);  /* literal tree */\n      |     ^\n/tmp/tmp8z9vspg8/trees.c:1196:5: note: did you mean 'scan_tree'?\n/tmp/tmp8z9vspg8/trees.c:713:12: note: 'scan_tree' declared here\n  713 | local void scan_tree(deflate_state *s, ct_data *tree, int max_code) {\n      |            ^\n1 error generated.\n"
+ },
+ {
+  "name": "uncompress",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp4uspunnh/uncompr.c:97:20: error: conflicting types for 'uncompress'\n   97 | unsigned long long uncompress(unsigned long a0, unsigned long long *a1, unsigned long a2, unsigned long long a3)\n      |                    ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1319:21: note: previous declaration is here\n 1319 | ZEXTERN int ZEXPORT uncompress(Bytef *dest, uLongf *destLen,\n      |                     ^\n/tmp/tmp4uspunnh/uncompr.c:105:10: error: expected expression\n  105 |     v3 = ::0x403140::uncompress2_z();\n      |          ^\n2 errors generated.\n"
+ },
+ {
+  "name": "uncompress2_z",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp7onf6r2o/uncompr.c:49:20: error: conflicting types for 'uncompress2_z'\n   49 | unsigned long long uncompress2_z(char *a0, unsigned long long *a1, unsigned long a2, unsigned long long *a3)\n      |                    ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1341:21: note: previous declaration is here\n 1341 | ZEXTERN int ZEXPORT uncompress2_z(Bytef *dest, z_size_t *destLen,\n      |                     ^\n/tmp/tmp7onf6r2o/uncompr.c:84:24: error: incompatible integer to pointer conversion assigning to 'char *' from 'unsigned long' [-Wint-conversion]\n   84 |             v0.field_0 = a2;\n      |                        ^ ~~\n/tmp/tmp7onf6r2o/uncompr.c:86:26: error: expected expression\n   86 |             *(uint128_t *)&v0.field_40 = 0;\n      |                          ^\n/tmp/tmp7onf6r2o/uncompr.c:86:15: error: use of undeclared identifier 'uint128_t'\n   86 |             *(uint128_t *)&v0.field_40 = 0;\n      |               ^\n/tmp/tmp7onf6r2o/uncompr.c:89:19: error: expected expression\n   89 |             v13 = ::0x403240::inflateInit_(&v0, \"1.4.0.1-motley\", 112);\n      |                   ^\n5 errors generated.\n"
+ },
+ {
+  "name": "uncompress_z",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmprqm5jbec/uncompr.c:92:20: error: conflicting types for 'uncompress_z'\n   92 | unsigned long long uncompress_z(char *a0, unsigned long long *a1, unsigned int a2, unsigned long long a3)\n      |                    ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1321:21: note: previous declaration is here\n 1321 | ZEXTERN int ZEXPORT uncompress_z(Bytef *dest, z_size_t *destLen,\n      |                     ^\n/tmp/tmprqm5jbec/uncompr.c:99:12: error: expected expression\n   99 |     return ::0x403140::uncompress2_z(a0, a1, a2, &v0);\n      |            ^\n2 errors generated.\n"
+ },
+ {
+  "name": "updatewindow",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: of type 'void *' [-Wint-conversion]\n  323 |             memcpy(*(long long *)&v2->padding_51[3], a1 - n1, n1);\n      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/usr/include/string.h:43:39: note: passing argument to parameter '__dest' here\n   43 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,\n      |                                       ^\n/tmp/tmplqgj1_kh/inflate.c:323:54: error: incompatible integer to pointer conversion passing 'unsigned long' to parameter of type 'const void *' [-Wint-conversion]\n  323 |             memcpy(*(long long *)&v2->padding_51[3], a1 - n1, n1);\n      |                                                      ^~~~~~~\n/usr/include/string.h:43:70: note: passing argument to parameter '__src' here\n   43 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,\n      |                                                                      ^\n/tmp/tmplqgj1_kh/inflate.c:348:20: error: incompatible integer to pointer conversion passing 'unsigned long' to parameter of type 'const void *' [-Wint-conversion]\n  348 |         memcpy(v3, a1 - v5, v5);\n      |                    ^~~~~~~\n/usr/include/string.h:43:70: note: passing argument to parameter '__src' here\n   43 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,\n      |                                                                      ^\n/tmp/tmplqgj1_kh/inflate.c:1192:13: error: call to undeclared function 'updatewindow'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 1192 |         if (updatewindow(strm, strm->next_out, out - strm->avail_out)) {\n      |             ^\n/tmp/tmplqgj1_kh/inflate.c:1267:11: error: call to undeclared function 'updatewindow'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n 1267 |     ret = updatewindow(strm, dictionary + dictLength, dictLength);\n      |           ^\n8 errors generated.\n"
+ },
+ {
+  "name": "zError",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpicwpgo4j/zutil.c:162:11: error: conflicting types for 'zError'\n  162 | long long zError(unsigned int a0)\n      |           ^\n/home/claude/decompbench/third_party/zlib/zlib.h:2044:32: note: previous declaration is here\n 2044 | ZEXTERN const char   * ZEXPORT zError(int);\n      |                                ^\n1 error generated.\n"
+ },
+ {
+  "name": "zcalloc",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link: /usr/bin/ld: /home/claude/decompbench/work/base-O2/deflate.o: in function `deflateInit2_':\n/home/claude/decompbench/third_party/zlib/deflate.c:405:(.text+0xb3): undefined reference to `zcalloc'\n/usr/bin/ld: /home/claude/decompbench/work/base-O2/deflate.o: relocation R_X86_64_PC32 against undefined hidden symbol `zcalloc' can not be used when making a shared object\n/usr/bin/ld: final link failed: bad value\nclang: error: linker command failed with exit code 1 (use -v to see invocation)\n"
+ },
+ {
+  "name": "zcfree",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link: /usr/bin/ld: /home/claude/decompbench/work/base-O2/deflate.o: in function `deflateInit2_':\n/home/claude/decompbench/third_party/zlib/deflate.c:413:(.text+0xcd): undefined reference to `zcfree'\n/usr/bin/ld: /home/claude/decompbench/work/base-O2/deflate.o: relocation R_X86_64_PC32 against undefined hidden symbol `zcfree' can not be used when making a shared object\n/usr/bin/ld: final link failed: bad value\nclang: error: linker command failed with exit code 1 (use -v to see invocation)\n"
+ },
+ {
+  "name": "zlibCompileFlags",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmpo2gawqy4/zutil.c:52:14: error: conflicting types for 'zlibCompileFlags'\n   52 | unsigned int zlibCompileFlags(void)\n      |              ^\n/home/claude/decompbench/third_party/zlib/zlib.h:1220:23: note: previous declaration is here\n 1220 | ZEXTERN uLong ZEXPORT zlibCompileFlags(void);\n      |                       ^\n1 error generated.\n"
+ },
+ {
+  "name": "zlibVersion",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: /tmp/tmp8p1uaogi/zutil.c:50:5: error: conflicting types for 'zlibVersion'\n   50 | int zlibVersion(void)\n      |     ^\n/home/claude/decompbench/third_party/zlib/zlib.h:224:30: note: previous declaration is here\n  224 | ZEXTERN const char * ZEXPORT zlibVersion(void);\n      |                              ^\n/tmp/tmp8p1uaogi/zutil.c:52:12: error: incompatible pointer to integer conversion returning 'char *' from a function with result type 'int' [-Wint-conversion]\n   52 |     return &g_414000;\n      |            ^~~~~~~~~\n2 errors generated.\n"
+ }
+]
