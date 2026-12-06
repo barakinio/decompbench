@@ -54,6 +54,30 @@ python3 scripts/swap_eval.py O0 work/funcmap-O0.json angr work/dec-angr-O0.json
 python3 scripts/structure.py O0 work/funcmap-O0.json angr work/dec-angr-O0.json
 ```
 
+## Model rewrite track
+
+Two ways to run the same models, kept as separate results:
+
+- **API runs** (`scripts/refine.py`): a fixed prompt, one function per call, optional
+  compiler feedback. Keys come only from `ANTHROPIC_API_KEY`, `OPENAI_API_KEY` and
+  `GEMINI_API_KEY`. Every prompt and reply is logged under `logs/`.
+- **Coding-agent runs** (Claude Code, Codex, Gemini CLI): each agent gets an identical
+  task folder with the decompiled functions, `TASK.md` and a `./check` command that
+  compiles a rewrite inside the project and prints only error lines (no source quoted, no
+  file names, no test results).
+
+```
+# make one task folder per agent, from the same decompiler output
+python3 scripts/make_agent_task.py O2 work/funcmap-O2.json work/dec-angr-O2.json agents/claude-O2
+# ... run the agent inside agents/claude-O2 ...
+python3 scripts/collect_agent.py agents/claude-O2 work/cand-claude-O2.json
+python3 scripts/swap_eval.py O2 work/funcmap-O2.json claude work/cand-claude-O2.json
+python3 scripts/structure.py O2 work/funcmap-O2.json claude work/cand-claude-O2.json
+```
+
+Agents can still read the source on disk if they ignore the rules, so run them where
+`third_party/` isn't readable from the task folder, and keep each agent's transcript.
+
 ## Not done yet
 
 - Windows port: MSVC and clang-cl builds, PDB answer key, Ghidra headless export, IDA via MCP.
