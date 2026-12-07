@@ -123,10 +123,18 @@ class Libxml2(Project):
         return [t for t in TESTS if include_disabled or t not in DISABLED]
 
     def prepare_run(self, tmp):
+        """A working directory of the run's own, with junctions to the shared test data:
+        runtest writes some .res files into its working directory (not --out), so
+        parallel runs must not share one."""
+        import _winapi
         err = self._check_testdata()
         if err:
             raise HarnessError(err)
-        return self.testdata
+        d = os.path.join(tmp, "data")
+        os.makedirs(d)
+        for sub in ("test", "result"):
+            _winapi.CreateJunction(os.path.join(self.testdata, sub), os.path.join(d, sub))
+        return d
 
     def check_run(self, shared):
         return self._check_testdata()
