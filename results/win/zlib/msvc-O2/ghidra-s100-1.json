@@ -1,0 +1,702 @@
+[
+ {
+  "name": "_tr_align",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ndeflate.obj : error LNK2019: unresolved external symbol _tr_align referenced in function deflate\n<work>\\zlib1.dll : fatal error LNK1120: 1 unresolved externals\n"
+ },
+ {
+  "name": "_tr_flush_bits",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: trees.c\n<work>\\trees.c(882): error C2084: function 'void bi_flush(deflate_state *)' already has a body\n<work>\\trees.c(166): note: see previous definition of 'bi_flush'\n"
+ },
+ {
+  "name": "_tr_flush_block",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: trees.c\n<work>\\trees.c(1057): error C2065: 'DAT_180015db0': undeclared identifier\n<work>\\trees.c(1105): error C2065: 'DAT_180015dc0': undeclared identifier\n<work>\\trees.c(1106): error C2065: 'DAT_180016240': undeclared identifier\n"
+ },
+ {
+  "name": "_tr_init",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: trees.c\n<work>\\trees.c(462): error C2065: 'PTR_DAT_1800163b8': undeclared identifier\n<work>\\trees.c(464): error C2065: 'PTR_DAT_1800163d8': undeclared identifier\n<work>\\trees.c(466): error C2065: 'DAT_1800163f8': undeclared identifier\n"
+ },
+ {
+  "name": "_tr_stored_block",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ndeflate.obj : error LNK2019: unresolved external symbol _tr_stored_block referenced in function deflate_stored\ntrees.obj : error LNK2001: unresolved external symbol _tr_stored_block\ntrees.obj : error LNK2019: unresolved external symbol FUN_18000d310 referenced in function FUN_18000d190\n<work>\\zlib1.dll : fatal error LNK1120: 2 unresolved externals\n"
+ },
+ {
+  "name": "adler32_combine64",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: adler32.c\n<work>\\adler32.c(179): error C2224: left of '._8_8_' must have struct/union type\n<work>\\adler32.c(180): error C2224: left of '._0_8_' must have struct/union type\n<work>\\adler32.c(181): error C2297: '*': not valid as right operand has type 'undefined1 [16]'\n"
+ },
+ {
+  "name": "bi_flush",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "bi_windup",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ntrees.obj : error LNK2019: unresolved external symbol bi_windup referenced in function _tr_flush_block\n<work>\\zlib1.dll : fatal error LNK1120: 1 unresolved externals\n"
+ },
+ {
+  "name": "build_tree",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ntrees.obj : error LNK2019: unresolved external symbol FUN_18000da00 referenced in function FUN_18000d380\ntrees.obj : error LNK2019: unresolved external symbol FUN_18000dc20 referenced in function FUN_18000d380\ntrees.obj : error LNK2019: unresolved external symbol build_tree referenced in function _tr_flush_block\n<work>\\zlib1.dll : fatal error LNK1120: 3 unresolved externals\n"
+ },
+ {
+  "name": "compress",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: compress.c\n<work>\\compress.c(83): error C2371: 'compress': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1275): note: see declaration of 'compress'\n"
+ },
+ {
+  "name": "compress2_z",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: compress.c\n<work>\\compress.c(25): error C2371: 'compress2_z': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1295): note: see declaration of 'compress2_z'\n"
+ },
+ {
+  "name": "compressBound",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: compress.c\n<work>\\compress.c(97): error C2371: 'compressBound': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1311): note: see declaration of 'compressBound'\n"
+ },
+ {
+  "name": "compress_z",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: compress.c\n<work>\\compress.c(78): error C2371: 'compress_z': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1277): note: see declaration of 'compress_z'\n"
+ },
+ {
+  "name": "copy_back",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ninffast.obj : error LNK2019: unresolved external symbol CONCAT11 referenced in function FUN_180009510\ninffast.obj : error LNK2019: unresolved external symbol CONCAT22 referenced in function FUN_180009510\ninffast.obj : error LNK2019: unresolved external symbol CONCAT44 referenced in function FUN_180009510\ninffast.obj : error LNK2019: unresolved external symbol copy_back referenced in function inflate_fast\n<work>\\zlib1.dll : fatal error LNK1120: 4 unresolved externals\n"
+ },
+ {
+  "name": "crc32_braid",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: crc32.c\n<work>\\crc32.c(1304): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1316): error C2065: 'DAT_180011210': undeclared identifier\n<work>\\crc32.c(1317): error C2065: 'DAT_180010e10': undeclared identifier\n<work>\\crc32.c(1318): error C2065: 'DAT_180011610': undeclared identifier\n<work>\\crc32.c(1319): error C2065: 'DAT_180010a10': undeclared identifier\n<work>\\crc32.c(1321): error C2065: 'DAT_180011210': undeclared identifier\n<work>\\crc32.c(1322): error C2065: 'DAT_180010e10': undeclared identifier\n<work>\\crc32.c(1323): error C2065: 'DAT_180011610': undeclared identifier\n<work>\\crc32.c(1324): error C2065: 'DAT_180010a10': undeclared identifier\n<work>\\crc32.c(1327): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1328): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1329): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1330): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1332): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1333): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1334): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1335): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1343): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1346): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1349): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1352): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1355): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1358): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1362): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1364): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1374): error C2065: 'DAT_180010210': undeclared identifier\n"
+ },
+ {
+  "name": "crc32_combine",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "crc32_combine64",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "crc32_combine_gen",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: crc32.c\n<work>\\crc32.c(1898): error C2371: 'crc32_combine_gen': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(2032): note: see declaration of 'crc32_combine_gen'\n"
+ },
+ {
+  "name": "crc32_combine_gen64",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: crc32.c\n<work>\\crc32.c(1909): error C2065: 'DAT_180014a10': undeclared identifier\n<work>\\crc32.c(1911): error C2065: 'DAT_180014a10': undeclared identifier\n"
+ },
+ {
+  "name": "crc32_combine_op",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "crc32_z",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: r\n<work>\\crc32.c(1631): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1632): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1634): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1635): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1636): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1637): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1639): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1640): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1641): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1642): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1644): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1645): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1646): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1647): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1649): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1650): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1651): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1652): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1659): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1661): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1664): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1667): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1670): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1673): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1677): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1679): error C2065: 'DAT_180010210': undeclared identifier\n<work>\\crc32.c(1687): error C2065: 'DAT_180010210': undeclared identifier\n"
+ },
+ {
+  "name": "deflate",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(1001): error C2371: 'deflate': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(254): note: see declaration of 'deflate'\n<work>\\deflate.c(1012): error C2065: 'undefined7': undeclared identifier\n<work>\\deflate.c(1012): error C2146: syntax error: missing ';' before identifier 'extraout_var'\n<work>\\deflate.c(1012): error C2065: 'extraout_var': undeclared identifier\n<work>\\deflate.c(1034): error C2065: 'PTR_s_stream_error_180016440': undeclared identifier\n<work>\\deflate.c(1057): error C2065: 'PTR_s_buffer_error_180016458': undeclared identifier\n<work>\\deflate.c(1349): error C2065: 'extraout_var': undeclared identifier\n<work>\\deflate.c(1360): error C2065: 'code': undeclared identifier\n<work>\\deflate.c(1360): error C2059: syntax error: ')'\n"
+ },
+ {
+  "name": "deflateBound",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(949): error C2371: 'deflateBound': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(770): note: see declaration of 'deflateBound'\n"
+ },
+ {
+  "name": "deflateBound_z",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "deflateGetDictionary",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(626): error C2371: 'deflateGetDictionary': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(662): note: see declaration of 'deflateGetDictionary'\n"
+ },
+ {
+  "name": "deflateInit_",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(380): error C2371: 'deflateInit_': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1913): note: see declaration of 'deflateInit_'\n"
+ },
+ {
+  "name": "deflateParams",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(794): error C2371: 'deflateParams': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(715): note: see declaration of 'deflateParams'\n<work>\\deflate.c(817): error C2065: 'PTR_FUN_180014ae8': undeclared identifier\n<work>\\deflate.c(818): error C2065: 'PTR_FUN_180014ae8': undeclared identifier\n<work>\\deflate.c(845): error C2065: 'DAT_180014ae2': undeclared identifier\n<work>\\deflate.c(846): error C2065: 'DAT_180014ae0': undeclared identifier\n<work>\\deflate.c(847): error C2065: 'DAT_180014ae4': undeclared identifier\n<work>\\deflate.c(848): error C2065: 'DAT_180014ae6': undeclared identifier\n"
+ },
+ {
+  "name": "deflatePending",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(737): error C2371: 'deflatePending': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(788): note: see declaration of 'deflatePending'\n"
+ },
+ {
+  "name": "deflatePrime",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(760): error C2371: 'deflatePrime': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(818): note: see declaration of 'deflatePrime'\n"
+ },
+ {
+  "name": "deflateReset",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(719): error C2371: 'deflateReset': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(704): note: see declaration of 'deflateReset'\n<work>\\deflate.c(784): error C2065: 'DAT_180014ae2': undeclared identifier\n<work>\\deflate.c(785): error C2065: 'DAT_180014ae0': undeclared identifier\n<work>\\deflate.c(786): error C2065: 'DAT_180014ae4': undeclared identifier\n<work>\\deflate.c(787): error C2065: 'DAT_180014ae6': undeclared identifier\n"
+ },
+ {
+  "name": "deflateResetKeep",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(645): error C2371: 'deflateResetKeep': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(2051): note: see declaration of 'deflateResetKeep'\n"
+ },
+ {
+  "name": "deflateSetDictionary",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(559): error C2371: 'deflateSetDictionary': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(618): note: see declaration of 'deflateSetDictionary'\n"
+ },
+ {
+  "name": "deflateTune",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(840): error C2371: 'deflateTune': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(753): note: see declaration of 'deflateTune'\n"
+ },
+ {
+  "name": "deflateUsed",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(752): error C2371: 'deflateUsed': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(806): note: see declaration of 'deflateUsed'\n"
+ },
+ {
+  "name": "deflate_fast",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(1910): error C2065: 'bool': undeclared identifier\n<work>\\deflate.c(1910): error C2146: syntax error: missing ';' before identifier 'bVar15'\n<work>\\deflate.c(1910): error C2065: 'bVar15': undeclared identifier\n<work>\\deflate.c(1989): error C2065: 'bVar15': undeclared identifier\n<work>\\deflate.c(2006): error C2065: 'DAT_180015950': undeclared identifier\n<work>\\deflate.c(2014): error C2065: 'DAT_180015a50': undeclared identifier\n<work>\\deflate.c(2016): error C2065: 'bVar15': undeclared identifier\n<work>\\deflate.c(2052): error C2065: 'bVar15': undeclared identifier\n<work>\\deflate.c(2085): error C2065: 'true': undeclared identifier\n"
+ },
+ {
+  "name": "deflate_huff",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(79): error C2129: static function 'block_state deflate_huff(deflate_state *,int)' declared but not defined\n<work>\\deflate.c(79): note: see declaration of 'deflate_huff'\n"
+ },
+ {
+  "name": "deflate_rle",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(2138): error C2065: 'bool': undeclared identifier\n<work>\\deflate.c(2138): error C2146: syntax error: missing ';' before identifier 'bVar15'\n<work>\\deflate.c(2138): error C2065: 'bVar15': undeclared identifier\n<work>\\deflate.c(2194): error C2065: 'bVar15': undeclared identifier\n<work>\\deflate.c(2205): error C2065: 'true': undeclared identifier\n<work>\\deflate.c(2232): error C2065: 'DAT_180015950': undeclared identifier\n<work>\\deflate.c(2234): error C2065: 'DAT_180015a50': undeclared identifier\n<work>\\deflate.c(2237): error C2065: 'bVar15': undeclared identifier\n<work>\\deflate.c(2243): error C2065: 'bVar15': undeclared identifier\n<work>\\deflate.c(2276): error C2065: 'true': undeclared identifier\n"
+ },
+ {
+  "name": "deflate_stored",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(1706): error C2065: 'bool': undeclared identifier\n<work>\\deflate.c(1706): error C2146: syntax error: missing ';' before identifier 'bVar3'\n<work>\\deflate.c(1706): error C2065: 'bVar3': undeclared identifier\n<work>\\deflate.c(1725): error C2065: 'true': undeclared identifier\n<work>\\deflate.c(1739): error C2065: 'bVar3': undeclared identifier\n<work>\\deflate.c(1739): error C2065: 'false': undeclared identifier\n<work>\\deflate.c(1742): error C2065: 'bVar3': undeclared identifier\n<work>\\deflate.c(1742): error C2065: 'true': undeclared identifier\n<work>\\deflate.c(1744): error C2065: 'bVar3': undeclared identifier\n<work>\\deflate.c(1746): error C2065: 'bVar3': undeclared identifier\n"
+ },
+ {
+  "name": "fill_window",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(273): error C2065: 'true': undeclared identifier\n"
+ },
+ {
+  "name": "flush_pending",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ndeflate.obj : error LNK2019: unresolved external symbol bi_flush referenced in function FUN_180005a40\ndeflate.obj : error LNK2019: unresolved external symbol flush_pending referenced in function deflate_stored\n<work>\\zlib1.dll : fatal error LNK1120: 2 unresolved externals\n"
+ },
+ {
+  "name": "gen_bitlen",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ntrees.obj : error LNK2019: unresolved external symbol gen_bitlen referenced in function build_tree\n<work>\\zlib1.dll : fatal error LNK1120: 1 unresolved externals\n"
+ },
+ {
+  "name": "gen_codes",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: trees.c\n<work>\\trees.c(232): error C2065: 'DAT_180019000': undeclared identifier\n"
+ },
+ {
+  "name": "gz_avail",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ngzread.obj : error LNK2019: unresolved external symbol FUN_180006b70 referenced in function FUN_1800068a0\ngzread.obj : error LNK2019: unresolved external symbol gz_avail referenced in function gz_decomp\n<work>\\zlib1.dll : fatal error LNK1120: 2 unresolved externals\n"
+ },
+ {
+  "name": "gz_decomp",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzread.c\n<work>\\gzread.c(261): error C2065: 'true': undeclared identifier\n"
+ },
+ {
+  "name": "gz_init",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ngzwrite.obj : error LNK2019: unresolved external symbol FUN_180005dd0 referenced in function FUN_180007970\ngzwrite.obj : error LNK2019: unresolved external symbol gz_init referenced in function gz_comp\n<work>\\zlib1.dll : fatal error LNK1120: 2 unresolved externals\n"
+ },
+ {
+  "name": "gz_look",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ngzread.obj : error LNK2019: unresolved external symbol FUN_180005dd0 referenced in function FUN_180006c50\ngzread.obj : error LNK2019: unresolved external symbol FUN_1800068a0 referenced in function FUN_180006c50\ngzread.obj : error LNK2019: unresolved external symbol gz_look referenced in function gz_fetch\n<work>\\zlib1.dll : fatal error LNK1120: 3 unresolved externals\n"
+ },
+ {
+  "name": "gz_open",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzlib.c\n<work>\\gzlib.c(93): error C2065: 'bool': undeclared identifier\n<work>\\gzlib.c(93): error C2146: syntax error: missing ';' before identifier 'bVar3'\n<work>\\gzlib.c(93): error C2065: 'bVar3': undeclared identifier\n<work>\\gzlib.c(102): error C2065: 'bVar3': undeclared identifier\n<work>\\gzlib.c(102): error C2065: 'false': undeclared identifier\n<work>\\gzlib.c(152): error C2065: 'bVar3': undeclared identifier\n<work>\\gzlib.c(152): error C2065: 'true': undeclared identifier\n<work>\\gzlib.c(187): error C2065: 'DAT_180014b90': undeclared identifier\n<work>\\gzlib.c(198): error C2065: 'bVar3': undeclared identifier\n"
+ },
+ {
+  "name": "gz_read",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ngzread.obj : error LNK2019: unresolved external symbol FUN_180006ff0 referenced in function FUN_180006e50\ngzread.obj : error LNK2019: unresolved external symbol FUN_180005dd0 referenced in function FUN_180006e50\ngzread.obj : error LNK2019: unresolved external symbol FUN_180006b70 referenced in function FUN_180006e50\ngzread.obj : error LNK2019: unresolved external symbol FUN_180006940 referenced in function FUN_180006e50\ngzread.obj : error LNK2019: unresolved external symbol FUN_180006a70 referenced in function FUN_180006e50\ngzread.obj : error LNK2019: unresolved external symbol gz_read referenced in function gzfread\n<work>\\zlib1.dll : fatal error LNK1120: 6 unresolved externals\n"
+ },
+ {
+  "name": "gz_skip",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzread.c\n<work>\\gzread.c(349): error C2065: 'true': undeclared identifier\n"
+ },
+ {
+  "name": "gz_vacate",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzwrite.c\n<work>\\gzwrite.c(399): error C2061: syntax error: identifier 'FUN_180007aa0'\n<work>\\gzwrite.c(399): error C2059: syntax error: ';'\n<work>\\gzwrite.c(399): error C2059: syntax error: '<parameter-list>'\n"
+ },
+ {
+  "name": "gz_write",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzwrite.c\n<work>\\gzwrite.c(217): error C2065: 'true': undeclared identifier\n"
+ },
+ {
+  "name": "gz_zero",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzwrite.c\n<work>\\gzwrite.c(158): error C2065: 'bool': undeclared identifier\n<work>\\gzwrite.c(158): error C2146: syntax error: missing ';' before identifier 'bVar1'\n<work>\\gzwrite.c(158): error C2065: 'bVar1': undeclared identifier\n<work>\\gzwrite.c(170): error C2065: 'bVar1': undeclared identifier\n<work>\\gzwrite.c(170): error C2065: 'true': undeclared identifier\n<work>\\gzwrite.c(171): error C2065: 'true': undeclared identifier\n<work>\\gzwrite.c(176): error C2065: 'bVar1': undeclared identifier\n<work>\\gzwrite.c(178): error C2065: 'bVar1': undeclared identifier\n<work>\\gzwrite.c(178): error C2065: 'false': undeclared identifier\n"
+ },
+ {
+  "name": "gzbuffer",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzlib.c\n<work>\\gzlib.c(328): error C2371: 'gzbuffer': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1433): note: see declaration of 'gzbuffer'\n"
+ },
+ {
+  "name": "gzclose_r",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ngzread.obj : error LNK2019: unresolved external symbol FUN_180005dd0 referenced in function gzclose_r\n<work>\\zlib1.dll : fatal error LNK1120: 1 unresolved externals\n"
+ },
+ {
+  "name": "gzclose_w",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ngzwrite.obj : error LNK2019: unresolved external symbol FUN_180007cc0 referenced in function gzclose_w\ngzwrite.obj : error LNK2019: unresolved external symbol FUN_180007750 referenced in function gzclose_w\ngzwrite.obj : error LNK2019: unresolved external symbol FUN_180005dd0 referenced in function gzclose_w\n<work>\\zlib1.dll : fatal error LNK1120: 3 unresolved externals\n"
+ },
+ {
+  "name": "gzeof",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "gzflush",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ngzwrite.obj : error LNK2019: unresolved external symbol FUN_180005dd0 referenced in function gzflush\ngzwrite.obj : error LNK2019: unresolved external symbol FUN_180007cc0 referenced in function gzflush\ngzwrite.obj : error LNK2019: unresolved external symbol FUN_180007750 referenced in function gzflush\n<work>\\zlib1.dll : fatal error LNK1120: 3 unresolved externals\n"
+ },
+ {
+  "name": "gzfread",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ngzread.obj : error LNK2019: unresolved external symbol FUN_180005dd0 referenced in function gzfread\ngzread.obj : error LNK2019: unresolved external symbol FUN_180006e50 referenced in function gzfread\n<work>\\zlib1.dll : fatal error LNK1120: 2 unresolved externals\n"
+ },
+ {
+  "name": "gzfwrite",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ngzwrite.obj : error LNK2019: unresolved external symbol FUN_180005dd0 referenced in function gzfwrite\ngzwrite.obj : error LNK2019: unresolved external symbol FUN_180007b30 referenced in function gzfwrite\n<work>\\zlib1.dll : fatal error LNK1120: 2 unresolved externals\n"
+ },
+ {
+  "name": "gzgetc",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzread.c\n<work>\\gzread.c(516): error C2371: 'gzgetc': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1620): note: see declaration of 'gzgetc'\n"
+ },
+ {
+  "name": "gzgets",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzread.c\n<work>\\gzread.c(660): error C2065: 'true': undeclared identifier\n"
+ },
+ {
+  "name": "gzoffset",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "gzoffset64",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "gzopen_w",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzlib.c\n<work>\\gzlib.c(322): error C2040: 'gzopen_w': 'void (wchar_t *,char *)' differs in levels of indirection from 'gzFile (const wchar_t *,const char *)'\n"
+ },
+ {
+  "name": "gzputc",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzwrite.c\n<work>\\gzwrite.c(323): error C2371: 'gzputc': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1614): note: see declaration of 'gzputc'\n"
+ },
+ {
+  "name": "gzseek",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzlib.c\n<work>\\gzlib.c(443): error C2371: 'gzseek': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(2027): note: see declaration of 'gzseek'\n"
+ },
+ {
+  "name": "gzseek64",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ngzlib.obj : error LNK2019: unresolved external symbol FUN_180006270 referenced in function gzseek64\ngzlib.obj : error LNK2019: unresolved external symbol FUN_180005dd0 referenced in function gzseek64\n<work>\\zlib1.dll : fatal error LNK1120: 2 unresolved externals\n"
+ },
+ {
+  "name": "gzsetparams",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ngzwrite.obj : error LNK2019: unresolved external symbol FUN_180005dd0 referenced in function gzsetparams\ngzwrite.obj : error LNK2019: unresolved external symbol FUN_180007cc0 referenced in function gzsetparams\ngzwrite.obj : error LNK2019: unresolved external symbol FUN_180007750 referenced in function gzsetparams\n<work>\\zlib1.dll : fatal error LNK1120: 3 unresolved externals\n"
+ },
+ {
+  "name": "gztell",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "gztell64",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "gzvprintf",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzwrite.c\n<work>\\gzwrite.c(425): error C2065: 'bool': undeclared identifier\n<work>\\gzwrite.c(425): error C2146: syntax error: missing ';' before identifier 'bVar2'\n<work>\\gzwrite.c(425): error C2065: 'bVar2': undeclared identifier\n<work>\\gzwrite.c(428): error C2065: 'undefined7': undeclared identifier\n<work>\\gzwrite.c(428): error C2146: syntax error: missing ';' before identifier 'extraout_var'\n<work>\\gzwrite.c(428): error C2065: 'extraout_var': undeclared identifier\n<work>\\gzwrite.c(430): error C2065: 'undefined7': undeclared identifier\n<work>\\gzwrite.c(430): error C2146: syntax error: missing ';' before identifier 'extraout_var_00'\n<work>\\gzwrite.c(430): error C2065: 'extraout_var_00': undeclared identifier\n<work>\\gzwrite.c(444): error C2065: 'bVar2': undeclared identifier\n<work>\\gzwrite.c(447): error C2065: 'extraout_var': undeclared identifier\n<work>\\gzwrite.c(447): error C2065: 'bVar2': undeclared identifier\n<work>\\gzwrite.c(476): error C2065: 'bVar2': undeclared identifier\n<work>\\gzwrite.c(477): error C2065: 'extraout_var_00': undeclared identifier\n<work>\\gzwrite.c(477): error C2065: 'bVar2': undeclared identifier\n"
+ },
+ {
+  "name": "inflateBack",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: 24: left of '._1_1_' must have struct/union type\n<work>\\infback.c(632): error C2224: left of '._1_1_' must have struct/union type\n<work>\\infback.c(633): error C2224: left of '._1_1_' must have struct/union type\n<work>\\infback.c(638): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\infback.c(649): error C2224: left of '._1_1_' must have struct/union type\n<work>\\infback.c(650): error C2224: left of '._1_1_' must have struct/union type\n<work>\\infback.c(652): error C2224: left of '._1_1_' must have struct/union type\n<work>\\infback.c(655): error C2224: left of '._1_1_' must have struct/union type\n<work>\\infback.c(656): error C2224: left of '._1_1_' must have struct/union type\n<work>\\infback.c(667): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\infback.c(694): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\infback.c(718): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\infback.c(735): error C2224: left of '._1_1_' must have struct/union type\n<work>\\infback.c(737): error C2224: left of '._1_1_' must have struct/union type\n<work>\\infback.c(738): error C2224: left of '._1_1_' must have struct/union type\n<work>\\infback.c(743): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\infback.c(753): error C2224: left of '._1_1_' must have struct/union type\n<work>\\infback.c(754): error C2224: left of '._1_1_' must have struct/union type\n<work>\\infback.c(755): error C2224: left of '._1_1_' must have struct/union type\n<work>\\infback.c(758): error C2224: left of '._1_1_' must have struct/union type\n<work>\\infback.c(759): error C2224: left of '._1_1_' must have struct/union type\n<work>\\infback.c(774): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\infback.c(811): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\infback.c(889): error C2064: term does not evaluate to a function taking 0 arguments\n"
+ },
+ {
+  "name": "inflateBackEnd",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: infback.c\n<work>\\infback.c(571): error C2371: 'inflateBackEnd': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1212): note: see declaration of 'inflateBackEnd'\n<work>\\infback.c(579): error C2064: term does not evaluate to a function taking 0 arguments\n"
+ },
+ {
+  "name": "inflateBackInit_",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: infback.c\n<work>\\infback.c(26): error C2371: 'inflateBackInit_': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1923): note: see declaration of 'inflateBackInit_'\n<work>\\infback.c(43): error C2065: 'FUN_18000eea0': undeclared identifier\n<work>\\infback.c(45): error C2065: 'FUN_18000eea0': undeclared identifier\n<work>\\infback.c(52): error C2065: 'FUN_18000eeb0': undeclared identifier\n<work>\\infback.c(54): error C2064: term does not evaluate to a function taking 0 arguments\n"
+ },
+ {
+  "name": "inflateCodesUsed",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(1436): error C2371: 'inflateCodesUsed': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(2049): note: see declaration of 'inflateCodesUsed'\n"
+ },
+ {
+  "name": "inflateCopy",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(1345): error C2371: 'inflateCopy': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(971): note: see declaration of 'inflateCopy'\n<work>\\inflate.c(1363): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\inflate.c(1372): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\inflate.c(1409): error C2064: term does not evaluate to a function taking 0 arguments\n"
+ },
+ {
+  "name": "inflateEnd",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(1163): error C2371: 'inflateEnd': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(525): note: see declaration of 'inflateEnd'\n<work>\\inflate.c(1176): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\inflate.c(1178): error C2064: term does not evaluate to a function taking 0 arguments\n"
+ },
+ {
+  "name": "inflateGetHeader",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(1228): error C2371: 'inflateGetHeader': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1073): note: see declaration of 'inflateGetHeader'\n"
+ },
+ {
+  "name": "inflateInit2_",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(182): error C2371: 'inflateInit2_': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1921): note: see declaration of 'inflateInit2_'\n<work>\\inflate.c(203): error C2065: 'FUN_18000eea0': undeclared identifier\n<work>\\inflate.c(205): error C2065: 'FUN_18000eea0': undeclared identifier\n<work>\\inflate.c(212): error C2065: 'FUN_18000eeb0': undeclared identifier\n<work>\\inflate.c(214): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\inflate.c(239): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\inflate.c(257): error C2064: term does not evaluate to a function taking 0 arguments\n"
+ },
+ {
+  "name": "inflateInit_",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(223): error C2371: 'inflateInit_': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1915): note: see declaration of 'inflateInit_'\n"
+ },
+ {
+  "name": "inflateMark",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "inflatePrime",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(228): error C2371: 'inflatePrime': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1014): note: see declaration of 'inflatePrime'\n"
+ },
+ {
+  "name": "inflateReset",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(126): error C2371: 'inflateReset': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(989): note: see declaration of 'inflateReset'\n<work>\\inflate.c(141): error C2064: term does not evaluate to a function taking 0 arguments\n"
+ },
+ {
+  "name": "inflateResetKeep",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(101): error C2371: 'inflateResetKeep': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(2050): note: see declaration of 'inflateResetKeep'\n"
+ },
+ {
+  "name": "inflateSetDictionary",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(1195): error C2371: 'inflateSetDictionary': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(914): note: see declaration of 'inflateSetDictionary'\n"
+ },
+ {
+  "name": "inflateSyncPoint",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(1337): error C2371: 'inflateSyncPoint': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(2045): note: see declaration of 'inflateSyncPoint'\n"
+ },
+ {
+  "name": "inflateUndermine",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(1394): error C2371: 'inflateUndermine': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(2047): note: see declaration of 'inflateUndermine'\n"
+ },
+ {
+  "name": "inflateValidate",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(1409): error C2371: 'inflateValidate': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(2048): note: see declaration of 'inflateValidate'\n"
+ },
+ {
+  "name": "inflate_fixed",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inftrees.c\n<work>\\inftrees.c(369): error C2065: 'DAT_1800150d0': undeclared identifier\n<work>\\inftrees.c(370): error C2065: 'DAT_1800158d0': undeclared identifier\n"
+ },
+ {
+  "name": "init_block",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ntrees.obj : error LNK2019: unresolved external symbol init_block referenced in function _tr_flush_block\n<work>\\zlib1.dll : fatal error LNK1120: 1 unresolved externals\n"
+ },
+ {
+  "name": "pqdownheap",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: trees.c\n<work>\\trees.c(528): error C2065: 'bool': undeclared identifier\n<work>\\trees.c(528): error C2146: syntax error: missing ';' before identifier 'bVar10'\n<work>\\trees.c(528): error C2065: 'bVar10': undeclared identifier\n<work>\\trees.c(534): error C2065: 'bVar10': undeclared identifier\n<work>\\trees.c(540): error C2065: 'true': undeclared identifier\n<work>\\trees.c(541): error C2065: 'bVar10': undeclared identifier\n<work>\\trees.c(564): error C2065: 'bVar10': undeclared identifier\n"
+ },
+ {
+  "name": "scan_tree",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ntrees.obj : error LNK2019: unresolved external symbol scan_tree referenced in function _tr_flush_block\n<work>\\zlib1.dll : fatal error LNK1120: 1 unresolved externals\n"
+ },
+ {
+  "name": "slide_hash",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ndeflate.obj : error LNK2019: unresolved external symbol slide_hash referenced in function deflateParams\n<work>\\zlib1.dll : fatal error LNK1120: 1 unresolved externals\n"
+ },
+ {
+  "name": "syncsearch",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "uncompress",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: uncompr.c\n<work>\\uncompr.c(98): error C2371: 'uncompress': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1319): note: see declaration of 'uncompress'\n"
+ },
+ {
+  "name": "uncompress2",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: uncompr.c\n<work>\\uncompr.c(84): error C2371: 'uncompress2': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1339): note: see declaration of 'uncompress2'\n"
+ },
+ {
+  "name": "uncompress_z",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: uncompr.c\n<work>\\uncompr.c(93): error C2371: 'uncompress_z': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1321): note: see declaration of 'uncompress_z'\n"
+ },
+ {
+  "name": "zError",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: zutil.c\n<work>\\zutil.c(161): error C2373: 'zError': redefinition; different type modifiers\n<repo>\\third_party\\zlib\\zlib.h(2044): note: see declaration of 'zError'\n<work>\\zutil.c(171): error C2065: 'PTR_s_need_dictionary_180016420': undeclared identifier\n"
+ },
+ {
+  "name": "zcalloc",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ndeflate.obj : error LNK2019: unresolved external symbol zcalloc referenced in function deflateInit2_\ninfback.obj : error LNK2001: unresolved external symbol zcalloc\ninflate.obj : error LNK2001: unresolved external symbol zcalloc\n<work>\\zlib1.dll : fatal error LNK1120: 1 unresolved externals\n"
+ },
+ {
+  "name": "zlibCompileFlags",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: zutil.c\n<work>\\zutil.c(53): error C2371: 'zlibCompileFlags': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1220): note: see declaration of 'zlibCompileFlags'\n"
+ }
+]
