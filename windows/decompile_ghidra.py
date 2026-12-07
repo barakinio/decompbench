@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Decompile the stripped zlib1.dll of one config with Ghidra headless.
+"""Decompile a project's stripped DLL for one config with Ghidra headless.
 
-Imports work/win/<config>/stripped/zlib1.dll (the only file in that directory) into a
+Imports work/win/<project>/<config>/stripped/<dll> (the only file there) into a
 throw-away project, turns off the PDB analyzers (ghidra/DisablePdb.java), runs Ghidra's
 default auto-analysis, and decompiles each function at the answer key's addresses
 (ghidra/ExportDecomp.java). Only addresses come from the answer key.
 
-Writes work/win/<config>/dec-ghidra.json (same format as the Linux dec-angr-*.json),
+Writes work/win/<project>/<config>/dec-ghidra.json (same format as the Linux dec-angr-*.json),
 dec-ghidra.meta.json (Ghidra version, every analysis option) and dec-ghidra.log; with
 --no-function-id (Function ID turned off too), dec-ghidra-nofid.* instead.
 
-Usage: decompile_ghidra.py <config> [--timeout 60] [--no-function-id]
+Usage: decompile_ghidra.py <project> <config> [--timeout 60] [--no-function-id]
 Environment: GHIDRA_HOME (default C:\\tools\\ghidra_12.2_PUBLIC), JAVA_HOME (default: the
 newest Temurin JDK 25+ under C:\\Program Files\\Eclipse Adoptium; Ghidra 12.2 needs Java 25).
 """
@@ -26,6 +26,7 @@ import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import projects  # noqa: E402
 import toolchain as tc  # noqa: E402
 
 GHIDRA = os.environ.get("GHIDRA_HOME", r"C:\tools\ghidra_12.2_PUBLIC")
@@ -43,16 +44,18 @@ def java_home():
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("project", choices=projects.NAMES)
     ap.add_argument("config", choices=tc.CONFIGS)
     ap.add_argument("--timeout", type=int, default=60, help="per-function decompile limit")
     ap.add_argument("--no-function-id", action="store_true",
                     help="also turn off Function ID; writes dec-ghidra-nofid.*")
     a = ap.parse_args()
     tag = "ghidra-nofid" if a.no_function_id else "ghidra"
-    bdir = os.path.join(tc.WORK, a.config)
+    project = projects.load(a.project)
+    bdir = project.work(a.config)
     sdir = os.path.join(bdir, "stripped")
-    if sorted(os.listdir(sdir)) != [tc.DLL]:
-        sys.exit(f"{sdir} must hold only {tc.DLL} (run strip_pe.py)")
+    if sorted(os.listdir(sdir)) != [project.dll]:
+        sys.exit(f"{sdir} must hold only {project.dll} (run strip_pe.py)")
     out = os.path.join(bdir, f"dec-{tag}.json")
     jh = java_home()
     t0 = time.time()
@@ -68,7 +71,7 @@ def main():
         os.makedirs(env["APPDATA"])
         os.makedirs(env["LOCALAPPDATA"])
         cmd = [os.path.join(GHIDRA, "support", "analyzeHeadless.bat"), proj, "p",
-               "-import", os.path.join(sdir, tc.DLL),
+               "-import", os.path.join(sdir, project.dll),
                "-scriptPath", os.path.join(HERE, "ghidra"),
                "-preScript", "DisablePdb.java",
                *(["-preScript", "DisableFunctionId.java"] if a.no_function_id else []),
@@ -108,7 +111,7 @@ def main():
         sys.exit(f"Ghidra ran on Java {meta['java_version']}, not the requested {jh}")
     ok = sum(1 for v in dec.values() if v["code"])
     created = sum(1 for v in dec.values() if v.get("created_by_harness"))
-    print(f"{tag} {a.config}: decompiled {ok}/{len(dec)} functions | "
+    print(f"{tag} {project.name} {a.config}: decompiled {ok}/{len(dec)} functions | "
           f"{created} functions created by the harness at answer-key addresses | "
           f"Ghidra {meta['ghidra_version']} on Java {meta['java_version']} | "
           f"{time.time() - t0:.0f}s")
