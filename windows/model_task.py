@@ -66,7 +66,7 @@ optimised ({config}) x86-64 Windows DLL with no debug information.
 How to work:
 - For every `input/<id>.c`, write `output/<id>.c` containing only that function. The
   first line of each input file gives the function's name.
-- You may check a rewrite with the check command, run from this folder: `.\check.cmd <id>`
+- You may check a rewrite with the check command, run from this folder: `.\\check.cmd <id>`
   in PowerShell, `./check.cmd <id>` in Git Bash. It compiles and links `output/<id>.c`
   inside the project and prints compiler errors, or OK. Use it at most 3 times per
   function. It never runs tests; do not run any tests.
