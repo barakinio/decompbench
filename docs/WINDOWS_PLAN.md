@@ -345,6 +345,11 @@ checksums, PDB = export table, PDB subset of AST, AST subset of PDB at Od, and n
 Running the whole suite after every swap does not scale: at about a minute per run,
 2,700 functions would take about 45 hours per config per candidate set.
 
+Measured (Windows, O2, 8 jobs): the whole suite takes ~4 s for Lua and ~6.5 s for
+libxml2, not a minute, and a full swap run cost ~1.1 s per function for Lua. So both
+projects run the full suite after every swap, and the coverage map and selection below
+are not built for now. They come back if a project's suite is slow.
+
 - **Units.** Lua: each file that `testes/all.lua` runs (28; not `heavy.lua`, which is
   outside the suite), run alone with `_port` set (the suite's switch for portable runs)
   and a fixed random seed. As built: `_soft` is left off, because the long tests add only
@@ -358,7 +363,10 @@ Running the whole suite after every swap does not scale: at about a minute per r
   groups (it takes a group name as an argument), plus `testchar`, `testdict`,
   `testparser`, `testrecurse`, `testcatalog` and `testapi` as whole units. `runsuite`
   and `runxmlconf` are used only if their data is in the repository; nothing is
-  downloaded at test time.
+  downloaded at test time. As built: the 7 programs are the units, `runtest` whole
+  (60 groups, 3,886 tests, ~4 s; it selects groups by substring, so group names
+  overlap). Their data (`test/`, `result/`) is copied once per test run into a temp
+  directory, never used in place.
 - **Stability.** Every unit runs 3 times on each base build. A unit that fails, times
   out or varies is dropped and listed, with the reason.
 - **Coverage map.** Once per project, an instrumented clang-cl build at Od
