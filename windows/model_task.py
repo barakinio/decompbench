@@ -233,6 +233,11 @@ def collect(a):
         if os.path.exists(lp):
             with open(lp, encoding="utf-8") as fh:
                 checks = [c for c in map(json.loads, fh) if c["task"] == tm["task"]]
+        # Early log lines carry only the task name, which repeats across projects and
+        # configs: those calls cannot be attributed, so the counts are left out.
+        legacy = [c for c in checks if "project" not in c]
+        checks = [c for c in checks
+                  if c.get("project") == proj.name and c.get("config") == a.config]
         usage = {"runs": []}
         if a.usage:
             with open(a.usage, encoding="utf-8") as fh:
@@ -242,9 +247,13 @@ def collect(a):
             "total_tokens": sum(r.get("total_tokens") or 0 for r in usage["runs"]),
             "tool_uses": sum(r.get("tool_uses") or 0 for r in usage["runs"]),
             "seconds": round(sum(r.get("duration_ms") or 0 for r in usage["runs"]) / 1000, 1),
-            "check_calls": len(checks), "check_ok": sum(c["ok"] for c in checks),
-            "check_calls_per_id": {i: sum(1 for c in checks if c["id"] == i)
-                                   for i in tm["ids"]}}
+            "check_calls": None if legacy else len(checks),
+            "check_ok": None if legacy else sum(c["ok"] for c in checks),
+            "check_calls_per_id": None if legacy else
+            {i: sum(1 for c in checks if c["id"] == i) for i in tm["ids"]}}
+        if legacy:
+            cost["agent"]["check_note"] = ("not attributable: the check log named only the "
+                                           "task, which repeats across projects and configs")
     else:
         ledger = {}
         lp = os.path.join(tdir, "ledger.csv")
