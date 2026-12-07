@@ -82,7 +82,7 @@ def _build_and_test(proj, config, rec, code, run_tests, w, out):
     for d in proj.drivers:
         rc, log = tc.run(tc.link_exe_cmd(
             tc.driver_objs(proj, d, base, objs, os.path.join(w, proj.implib)),
-            os.path.join(w, d.name + ".exe")))
+            os.path.join(w, d.name + ".exe"), d.link_flags))
         if rc != 0:
             what = "link driver" if d.link == "dll" else f"link {d.name}"
             out["error"] = f"{what}: " + scrub(log, w)[-2000:]

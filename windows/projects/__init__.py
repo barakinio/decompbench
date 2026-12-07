@@ -24,6 +24,7 @@ class Driver:
     sources: list             # paths relative to the project's source directory
     link: str                 # "dll": import library (+ dllcheck); "objs": library objects
     defines: list = field(default_factory=list)
+    link_flags: list = field(default_factory=list)  # e.g. /STACK for the test program
 
 
 @dataclass
