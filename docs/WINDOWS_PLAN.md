@@ -1,7 +1,8 @@
 # Windows port: plan
 
-Status: approved 2026-12-06; being built in the order of section 4. The Linux pilot (README.md, `scripts/`) stays
-the reference implementation and is not changed except where noted below.
+Status: sections 1–4 approved 2026-12-06 and built through Ghidra (step 7). Section 6
+(larger targets) is a draft for review. The Linux pilot (README.md, `scripts/`) stays the
+reference implementation and is not changed except where noted below.
 
 ## 0. Machine as found (2026-12-06, Windows 11 Pro 10.0.26300)
 
@@ -13,7 +14,7 @@ the reference implementation and is not changed except where noted below.
 | Git 2.x | installed (system `core.autocrlf=true`, see 1.2) | none |
 | Python 3.12.10 | installed | venv in `.venv/` (ignored): angr 10.0.8, tree-sitter 0.27.0, tree-sitter-c 0.24.2, rapidfuzz 3.14.7, pyelftools 0.33, pefile 2024.8.26 |
 | LLVM 23.1.7 (clang-cl, llvm-pdbutil, llvm-strip, lld-link) | installed with winget (`LLVM.LLVM`) | not on PATH; scripts use `C:\Program Files\LLVM\bin` |
-| Temurin JDK 21.0.13.1 | installed with winget (`EclipseAdoptium.Temurin.21.JDK`) | none |
+| Temurin JDK 25.0.5.1 | installed with winget (`EclipseAdoptium.Temurin.25.JDK`); JDK 21 removed (Ghidra 12.2 needs Java 25) | none |
 | Ghidra 12.2 | `C:\tools\ghidra_12.2_PUBLIC`, official release zip; SHA-256 `2c2cd776…a7be67` matches the release page | none |
 | gh | missing | not needed: git over HTTPS with Credential Manager works |
 | WSL Ubuntu | present | only to re-run the Linux pilot as a regression check, near the end |
@@ -188,7 +189,11 @@ All of them run on `work/win/<config>/stripped/zlib1.dll` only, and write
   `DecompInterface` under a per-function timeout. A `-preScript` turns off the PDB
   analyzers, so nothing can be loaded even by accident. All other analysis options stay at
   their defaults, including Function ID, as an end user would run them. The Ghidra
-  version and the option list are written into the output.
+  version and the option list are written into the output. As built: every run gets fresh
+  Ghidra settings and cache directories (`APPDATA`, `LOCALAPPDATA`), because Ghidra
+  otherwise reuses the JDK and preferences of any other install of the same version; the
+  JDK actually used is checked. `--no-function-id` gives the variant without Function ID,
+  which accounts for all correctly named internal functions (4, all at msvc-O2).
 - **angr stand-in**: `decompile_angr.py` uses `signal.SIGALRM`, which Windows lacks. Port the
   timeout to a worker process killed on expiry, in a Windows copy or behind a platform
   check that leaves Linux behaviour unchanged. PE loading in angr should otherwise work.
@@ -267,3 +272,126 @@ If one fails, I stop and find the cause before changing anything else.
 2. WSL only for the Linux regression check; the focus is Windows.
 3. DLL name `zlib1.dll`, as upstream.
 4. Tiers 1 and 2 reported raw and names-normalised (2.8).
+5. (2026-12-07) JDK 25 instead of 21; benchmark Ghidra runs use isolated settings and
+   leave every other Ghidra install and its data alone.
+6. (2026-12-07) Larger targets are next: section 6.
+
+## 6. Larger targets: Lua 5.5.1 and libxml2 2.15.4 (draft for review)
+
+zlib has 164 functions. Measured on 2026-12-07 (tree-sitter on unpreprocessed library
+sources, so approximate): Lua 5.5.1 about 1,160 functions, libxml2 2.15.4 about 2,690.
+mbedTLS 3.6.8 (about 2,530) is the candidate after these. SQLite is left out for now: its
+tests need Tcl and its single-file build makes every swap recompile about 170k lines.
+
+Why these two: both are plain C, MIT-licensed, have no required third-party
+dependencies on Windows, build as DLLs, and have test suites that can be split into small
+units. They also differ in style: Lua is an interpreter (a large bytecode-dispatch switch,
+the case Ghidra already fails on in zlib's `inflate`), libxml2 a large API library.
+
+Pins (exact commits recorded at fetch time, like zlib's):
+
+| Project | Tag | Commit | Source |
+| --- | --- | --- | --- |
+| Lua | v5.5.1 | 7579fc9 | github.com/lua/lua (includes `testes/`) |
+| libxml2 | v2.15.4 | 9649899 | github.com/GNOME/libxml2 |
+
+### 6.1 Generalise the harness to projects
+
+The zlib scripts hard-code zlib (source list, `zlib.def`, DLL name, drivers, tests).
+They become project-driven:
+
+- `windows/projects/<name>.py` describes one project: source pin; library sources;
+  defines and include directories; DLL, import library and how exports are declared
+  (zlib: `win32/zlib.def`; Lua: `LUA_BUILD_AS_DLL`; libxml2: its `XMLPUBFUN`
+  dllexport macros); test programs and whether each links to the DLL or to the
+  objects; and the list of test units (6.2).
+- `toolchain.py`, `zlib_build.py` (renamed `build.py`), `funcmap_pdb.py`, `strip_pe.py`,
+  `swap_eval_win.py` and `decompile_ghidra.py` take `<project> <config>`. Outputs move
+  to `work/win/<project>/<config>/` and `results/win/<project>/<config>/`.
+- `dllcheck.c` takes the DLL name as a define.
+- Function keys: candidates are keyed by name, which is unique in zlib but probably not
+  in Lua or libxml2 (static helpers with the same name in two files). The funcmap gains a
+  `key` field: the name if unique, otherwise `file.c:name`. Candidates, results and the
+  Ghidra export use `key`. Linux is unchanged (its names are unique).
+
+Check: after the change, zlib's five configs rebuild to the same DLL hashes, and the
+zlib controls and Ghidra results reproduce byte-identically (the committed result files
+show no diff).
+
+### 6.2 Builds
+
+- **Lua**: `lua55.dll` = core + auxiliary + standard library sources with
+  `LUA_BUILD_AS_DLL`; `lua.exe` = `lua.c` against the import library. `luac` is not
+  needed. No generated files.
+- **libxml2**: CMake (bundled with Build Tools) with Ninja runs once per config only to
+  generate `config.h` and `xmlversion.h` and to export `compile_commands.json`. The
+  build itself then goes through `toolchain.py` with our flags, as for zlib, so a swap
+  can recompile one object. Options: shared library, tests on; ICONV off (Windows has no
+  iconv; ISO-8859-x support stays on), ICU, HTTP, Python, readline, docs and
+  programs off; threads on. Every option value is recorded.
+
+Check: our build passes the project's full test suite in every config, and its export
+table equals that of CMake's own build of the same sources.
+
+### 6.3 Answer key
+
+`funcmap_pdb.py` as for zlib, with the project's modules and flags (for libxml2 the
+defines and includes come from `compile_commands.json`). The same checks: source
+checksums, PDB = export table, PDB subset of AST, AST subset of PDB at Od, and now the
+`key` uniqueness rule. Exclusions by line info (code from headers) are listed as before.
+
+### 6.4 Test units and selection by coverage
+
+Running the whole suite after every swap does not scale: at about a minute per run,
+2,700 functions would take about 45 hours per config per candidate set.
+
+- **Units.** Lua: each `testes/*.lua` file run alone with `_port` and `_soft` set (the
+  suite's own switches for portable, shorter runs). libxml2: each of `runtest`'s 63
+  groups (it takes a group name as an argument), plus `testchar`, `testdict`,
+  `testparser`, `testrecurse`, `testcatalog` and `testapi` as whole units. `runsuite`
+  and `runxmlconf` are used only if their data is in the repository; nothing is
+  downloaded at test time.
+- **Stability.** Every unit runs 3 times on each base build. A unit that fails, times
+  out or varies is dropped and listed, with the reason.
+- **Coverage map.** Once per project, an instrumented clang-cl build at Od
+  (`-fprofile-instr-generate -fcoverage-mapping`) runs each unit and records which
+  source functions executed. Coverage is by source function, so it doesn't depend on
+  optimisation or inlining; the preprocessor view is the same in all configs (checked in
+  6.3).
+- **Selection.** A swap runs only the units that execute the swapped function. This
+  is sound for a candidate that only replaces that function's body. A candidate that adds
+  anything else (preprocessor lines, extra functions, globals) can affect other code, so
+  it gets the full suite; this is detected by parsing the candidate and is logged.
+  Functions no unit executes are "not reached": tier 2 can't judge them, which is how
+  the trap control reports them today.
+
+Checks:
+1. Selection soundness: on one config per project, the trap control runs with the full
+   suite and with selected units. The two "reached" sets must be identical.
+2. The original control passes with selected units on all functions, and with the full
+   suite on a random sample of 100 (seeded).
+3. Every unit the coverage map lists as reaching a function fails when that function is
+   trapped (sampled: 100 functions).
+
+### 6.5 Decompilers and controls
+
+Stripped DLL, Ghidra (both Function ID variants) and structure work as for zlib, per
+project and config. Ghidra's analysis timeout is raised for the larger DLLs, and its
+runtime is recorded. The controls of section 3, plus the checks of 6.4, must pass
+before any result counts.
+
+### 6.6 Cost (to be measured before the full runs)
+
+Per project and config: base build time, a swap's recompile+relink time (libxml2's
+`parser.c` is large), each unit's runtime and the mean selected-units time per function.
+These numbers come back to you with an estimate for all configs and candidate sets
+before any multi-hour run.
+
+### 6.7 Order of work
+
+1. Generalise to projects; zlib reproduces exactly (6.1).
+2. Lua end to end: build, tests and units, answer key, coverage and selection,
+   controls, cost numbers, Ghidra.
+3. libxml2 the same way.
+4. Then the rest of section 4 (angr port, name normalisation, Linux check in WSL,
+   README).
