@@ -67,7 +67,7 @@ def main():
     ldir = os.path.join(tc.ROOT, "logs", "win")
     os.makedirs(ldir, exist_ok=True)
     with open(os.path.join(ldir, "agent-checks.jsonl"), "a", encoding="utf-8") as log:
-        log.write(json.dumps({"time": time.time(), "task": tm["task"], "id": ident,
+        log.write(json.dumps({"time": time.time(), "project": tm["project"], "config": tm["config"], "task": tm["task"], "id": ident,
                               "ok": res["links"]}) + "\n")
     if res["links"]:
         print("OK")
