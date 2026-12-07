@@ -1,26 +1,27 @@
 #!/usr/bin/env python3
-"""Answer key for a Windows build: map zlib1.dll's functions to their source definitions.
+"""Answer key for a Windows build: map a project's DLL functions to their source definitions.
 
-Binary side: the PDB, read with llvm-pdbutil. Every S_GPROC32/S_LPROC32 record in a zlib
-module (adler32.obj ... zutil.obj) gives a name, section:offset and code size; section
-headers turn that into an RVA. Source side: clang-cl's AST dump (scripts/srcfuncs.py)
-with the config's flags gives each definition's exact byte range.
+Binary side: the PDB, read with llvm-pdbutil. Every S_GPROC32/S_LPROC32 record in one of
+the project's library modules gives a name, section:offset and code size; section headers
+turn that into an RVA. Source side: clang-cl's AST dump (scripts/srcfuncs.py) with the
+config's flags gives each definition's exact byte range.
 
 Output: the Linux funcmap format (name, file, start, end, body_start, in_binary, and for
-functions in the binary: addr, size, external), where addr is an RVA in zlib1.dll and
-external means exported by the DLL.
+functions in the binary: addr, size, external), where addr is an RVA in the DLL and
+external means exported by the DLL, plus key: the name, or file:name when the same name
+is defined in more than one file. Candidates and results are keyed by key.
 
 Procedures whose code comes from another file (the UCRT's inline snprintf in stdio.h is
-compiled into gzlib.obj) are excluded, by the PDB's line info, and listed.
+compiled into zlib's gzlib.obj) are excluded, by the PDB's line info, and listed.
 
 Checks (any failure exits non-zero):
-  0. the checksum the PDB recorded for each zlib .c file (SHA-256 or MD5) matches the disk
-  1. names are unique (candidates are keyed by name)
-  2. every exported function's PDB address equals its export-table address
-  3. every PDB function in a zlib module is a source function the AST found
-  4. at Od only: every source function the AST found is in the PDB
+  0. the checksum the PDB recorded for each library .c file (SHA-256 or MD5) matches the disk
+  1. every export's address is the PDB address of a procedure with that name
+  2. every PDB procedure in a library module is a source function the AST found
+  3. at Od only: every source function the AST found is in the PDB
 
-Usage: funcmap_pdb.py <config> [--out FILE]      default: work/win/<config>/funcmap.json
+Usage: funcmap_pdb.py <project> <config> [--out FILE]
+       default output: work/win/<project>/<config>/funcmap.json
 """
 import argparse
 import hashlib
@@ -35,6 +36,7 @@ import pefile
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(os.path.dirname(HERE), "scripts"))
+import projects  # noqa: E402
 import toolchain as tc  # noqa: E402
 from srcfuncs import compiled_functions  # noqa: E402
 
@@ -78,19 +80,20 @@ def line_blocks(pdb, modi):
     return blocks, hashes
 
 
-def pdb_functions(pdb):
-    """Procedures in zlib's own modules, split by where their code comes from.
+def pdb_functions(pdb, proj):
+    """Procedures in the project's library modules, split by where their code comes from.
 
-    Returns ({(name, 'file.c'): {addr, size}} for code from zlib's own .c file,
+    Returns ({(name, 'rel/file.c'): {addr, size}} for code from the module's own .c file,
              [(name, module file, source path)] for code from elsewhere (e.g. the inline
-             snprintf in the SDK's stdio.h), {source path: sha256} from the PDB).
+             snprintf in the SDK's stdio.h), {source path: (algo, hex)} from the PDB).
     """
     sects = section_rvas(pdb)
+    by_obj = {proj.obj(s).lower(): s for s in proj.lib_sources}
     mods = {}
     for m in re.finditer(r"Mod (\d+) \| `([^`]*)`", pdbutil("--modules", pdb)):
         base = os.path.basename(m.group(2)).lower()
-        if base.endswith(".obj") and base[:-4] in tc.LIBSRC:
-            mods[int(m.group(1))] = base[:-4] + ".c"
+        if base in by_obj:
+            mods[int(m.group(1))] = by_obj[base]
     out, foreign, hashes = {}, [], {}
     for modi, cfile in sorted(mods.items()):
         blocks, h = line_blocks(pdb, modi)
@@ -102,7 +105,7 @@ def pdb_functions(pdb):
             src = blocks.get((seg, off))
             if src is None:
                 raise SystemExit(f"no line info at the start of {name} ({cfile})")
-            if os.path.normcase(src) != os.path.normcase(os.path.join(tc.SRC, cfile)):
+            if os.path.normcase(src) != os.path.normcase(proj.path(cfile)):
                 foreign.append((name, cfile, src))
                 continue
             key = (name, cfile)
@@ -113,77 +116,86 @@ def pdb_functions(pdb):
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("project", choices=projects.NAMES)
     ap.add_argument("config", choices=tc.CONFIGS)
     ap.add_argument("--out")
     a = ap.parse_args()
-    bdir = os.path.join(tc.WORK, a.config)
+    proj = projects.load(a.project)
+    bdir = proj.work(a.config)
     out_path = a.out or os.path.join(bdir, "funcmap.json")
-    bins, foreign, hashes = pdb_functions(os.path.join(bdir, tc.PDB))
-    pe = pefile.PE(os.path.join(bdir, tc.DLL), fast_load=False)
+    bins, foreign, hashes = pdb_functions(os.path.join(bdir, proj.pdb), proj)
+    pe = pefile.PE(os.path.join(bdir, proj.dll), fast_load=False)
     exports = {e.name.decode(): e.address for e in pe.DIRECTORY_ENTRY_EXPORT.symbols if e.name}
 
     srcs = {}
-    for f in tc.LIBSRC:
-        for s in compiled_functions(os.path.join(tc.SRC, f + ".c"), tc.ast_flags(a.config),
-                                    cc=CLANG_CL):
-            srcs[(s["name"], f + ".c")] = {"file": f + ".c", "start": s["start"],
-                                          "end": s["end"], "body_start": s.get("body_start")}
+    for f in proj.lib_sources:
+        for s in compiled_functions(proj.path(f), tc.ast_flags(a.config, proj), cc=CLANG_CL):
+            srcs[(s["name"], f)] = {"file": f, "start": s["start"], "end": s["end"],
+                                    "body_start": s.get("body_start")}
     problems = []
     # The PDB records a checksum of every source file it was built from.
     algos = {"SHA-256": hashlib.sha256, "MD5": hashlib.md5, "SHA1": hashlib.sha1}
-    for f in tc.LIBSRC:
-        path = os.path.join(tc.SRC, f + ".c")
+    for f in proj.lib_sources:
+        path = proj.path(f)
         rec = next((v for k, v in hashes.items()
                     if os.path.normcase(k) == os.path.normcase(path)), None)
         if rec is None:
-            problems.append(f"{f}.c: no checksum in the PDB")
+            problems.append(f"{f}: no checksum in the PDB")
             continue
         with open(path, "rb") as fh:
             disk = algos[rec[0]](fh.read()).hexdigest()
         if rec[1] != disk:
-            problems.append(f"{f}.c: {rec[0]} in PDB {rec[1]} != on disk {disk}")
+            problems.append(f"{f}: {rec[0]} in PDB {rec[1]} != on disk {disk}")
+
+    # Candidates are keyed by name; a name defined in more than one file (static helpers)
+    # is keyed as file:name instead.
     names = [k[0] for k in srcs]
-    dups = sorted({n for n in names if names.count(n) > 1})
-    if dups:
-        problems.append(f"duplicate function names across files: {dups}")
+    shared = {n for n in names if names.count(n) > 1}
 
     records = []
     for key, s in sorted(srcs.items()):
         b = bins.get(key)
-        rec = {"name": key[0], **s, "in_binary": b is not None}
+        rec = {"name": key[0], "key": f"{key[1]}:{key[0]}" if key[0] in shared else key[0],
+               **s, "in_binary": b is not None}
         if b:
             rec.update(b)
-            rec["external"] = key[0] in exports
-            if rec["external"] and exports[key[0]] != b["addr"]:
-                problems.append(f"{key[0]}: PDB rva {b['addr']:#x} != export rva "
-                                f"{exports[key[0]]:#x}")
+            rec["external"] = exports.get(key[0]) == b["addr"]
         records.append(rec)
+    for name, addr in sorted(exports.items()):
+        recs = [r for r in records if r["name"] == name and r["in_binary"]]
+        if recs and not any(r["addr"] == addr for r in recs):
+            problems.append(f"{name}: export rva {addr:#x} matches no PDB procedure of "
+                            f"that name ({[hex(r['addr']) for r in recs]})")
     not_in_src = sorted(f"{n} ({f})" for n, f in set(bins) - set(srcs))
     if not_in_src:
         problems.append(f"PDB functions the AST did not find: {not_in_src}")
     wrongly_excluded = sorted({n for n, _, _ in foreign} & {k[0] for k in srcs})
     if wrongly_excluded:
-        problems.append(f"excluded as foreign code but defined in zlib: {wrongly_excluded}")
+        problems.append(f"excluded as foreign code but defined in {proj.name}: "
+                        f"{wrongly_excluded}")
     exported_fns = sum(1 for r in records if r.get("external"))
     if a.config.endswith("-Od"):
-        missing = sorted(r["name"] for r in records if not r["in_binary"])
+        missing = sorted(r["key"] for r in records if not r["in_binary"])
         if missing:
             problems.append(f"at Od, source functions missing from the PDB: {missing}")
 
     with open(out_path, "w", encoding="utf-8", newline="\n") as fh:
         json.dump(records, fh, indent=1)
     kept = sum(r["in_binary"] for r in records)
-    print(f"{a.config}: {len(records)} source functions, {kept} present in the binary, "
-          f"{len(records) - kept} inlined away or not built")
-    print(f"  exported and matched to the export table: {exported_fns} of {len(exports)} exports")
+    print(f"{proj.name} {a.config}: {len(records)} source functions, {kept} present in the "
+          f"binary, {len(records) - kept} inlined away or not built")
+    print(f"  exported and matched to the export table: {exported_fns} of {len(exports)} "
+          f"exports")
+    if shared:
+        print(f"  names defined in more than one file (keyed file:name): {len(shared)}")
     if foreign:
-        print(f"  excluded, code not from zlib's source: "
+        print(f"  excluded, code not from {proj.name}'s source: "
               + ", ".join(f"{n} ({os.path.basename(s)}, in {m})" for n, m, s in sorted(foreign)))
     for p in problems:
         print("  CHECK FAILED: " + p)
     if problems:
         sys.exit(1)
-    print("  checks passed: source checksums = PDB, unique names, PDB = export table, "
+    print("  checks passed: source checksums = PDB, unique keys, PDB = export table, "
           "PDB subset of AST"
           + (", AST subset of PDB (Od)" if a.config.endswith("-Od") else ""))
 

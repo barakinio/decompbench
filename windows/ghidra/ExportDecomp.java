@@ -50,7 +50,8 @@ public class ExportDecomp extends GhidraScript {
             JsonObject rec = e.getAsJsonObject();
             if (!rec.get("in_binary").getAsBoolean()) continue;
             total++;
-            String name = rec.get("name").getAsString();
+            // Output is keyed like the funcmap: the name, or file:name if not unique.
+            String name = (rec.has("key") ? rec.get("key") : rec.get("name")).getAsString();
             long rva = rec.get("addr").getAsLong();
             Map<String, Object> o = new LinkedHashMap<>();
             o.put("addr", rva);

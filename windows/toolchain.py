@@ -1,7 +1,8 @@
-"""Windows toolchain: the one place that defines how zlib is compiled and linked.
+"""Windows toolchain: the one place that defines how a project is compiled and linked.
 
-zlib_build.py and swap_eval_win.py both build their commands here, so a function swapped
-in is compiled with exactly the flags of the base build.
+build.py and swap_eval_win.py both build their commands here, so a function swapped in is
+compiled with exactly the flags of the base build. What differs between projects (sources,
+defines, exports) comes from windows/projects/.
 
 Configs are <toolchain>-<opt>: msvc-Od, msvc-O1, msvc-O2, clangcl-Od, clangcl-O2.
 Both toolchains link with MSVC's link.exe, so only the compiler differs between them.
@@ -11,20 +12,13 @@ import os
 import re
 import subprocess
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = os.path.join(ROOT, "third_party", "zlib")
-WORK = os.path.join(ROOT, "work", "win")
+from projects import ROOT, WORK  # noqa: F401  (re-exported for the scripts)
+
 LLVM = r"C:\Program Files\LLVM\bin"
 VSWHERE = os.path.join(os.environ.get("ProgramFiles(x86)", r"C:\Program Files (x86)"),
                        "Microsoft Visual Studio", "Installer", "vswhere.exe")
-
 CONFIGS = ["msvc-Od", "msvc-O1", "msvc-O2", "clangcl-Od", "clangcl-O2"]
-LIBSRC = ("adler32 compress crc32 deflate gzclose gzlib gzread gzwrite infback inffast "
-          "inflate inftrees trees uncompr zutil").split()
-DLL = "zlib1.dll"      # upstream's name (win32/Makefile.msc)
-IMPLIB = "zdll.lib"    # upstream's name for the import library
-PDB = "zlib1.pdb"
-DEFINES = ["/D_CRT_SECURE_NO_DEPRECATE", "/D_CRT_NONSTDC_NO_DEPRECATE"]  # as Makefile.msc
+DLLCHECK = os.path.join(ROOT, "windows", "dllcheck.c")
 
 _env_cache = None
 
@@ -70,9 +64,8 @@ def cl_version():
 
 
 def split(config):
-    tc, opt = config.split("-")
     assert config in CONFIGS, f"unknown config {config}; one of {CONFIGS}"
-    return tc, opt
+    return tuple(config.split("-"))
 
 
 def compiler(config):
@@ -80,36 +73,47 @@ def compiler(config):
     return which("cl.exe") if tc == "msvc" else os.path.join(LLVM, "clang-cl.exe")
 
 
-def cflags(config):
-    """Compile flags for library, driver and swapped objects alike."""
+def _msc_compat():
+    major, minor, _ = cl_version()[1].split(".")
+    return f"-fms-compatibility-version={major}.{minor}"
+
+
+def cflags(config, proj, lib=True):
+    """Compile flags; lib=True for library objects (adds the project's lib_defines)."""
     tc, opt = split(config)
-    f = ["/nologo", "/c", f"/{opt}", "/Zi", "/MD", "/W0", "/Brepro", *DEFINES,
-         "/I" + SRC]
+    f = ["/nologo", "/c", f"/{opt}", "/Zi", "/MD", "/W0", "/Brepro", *proj.defines,
+         *(proj.lib_defines if lib else []), *proj.include_flags()]
     if opt != "Od":
         f.append("/Gy")
     if tc == "clangcl":
         # Same _MSC_VER as cl.exe, so both compilers take the same #if branches.
-        major, minor, _ = cl_version()[1].split(".")
-        f.append(f"-fms-compatibility-version={major}.{minor}")
+        f.append(_msc_compat())
     return f
 
 
-def ast_flags(config):
-    """Flags for clang-cl's AST dump (srcfuncs.py): the config's preprocessor view.
+def ast_flags(config, proj):
+    """Flags for clang-cl's AST dump (srcfuncs.py): the library's preprocessor view.
 
     The AST always comes from clang-cl, also for msvc configs; it gets cl.exe's _MSC_VER
     and the same defines, and funcmap_pdb.py checks the result against the PDB at Od.
     """
     _, opt = split(config)
-    major, minor, _ = cl_version()[1].split(".")
-    return [f"/{opt}", *DEFINES, "/I" + SRC, f"-fms-compatibility-version={major}.{minor}"]
+    return [f"/{opt}", *proj.defines, *proj.lib_defines, *proj.include_flags(),
+            _msc_compat()]
 
 
-def compile_cmd(config, c_file, obj, extra=()):
-    cmd = [compiler(config), *cflags(config), *extra, c_file, "/Fo" + obj]
+def compile_cmd(config, proj, c_file, obj, extra=(), lib=True):
+    cmd = [compiler(config), *cflags(config, proj, lib), *extra, c_file, "/Fo" + obj]
     if split(config)[0] == "msvc":
         cmd.append("/Fd" + obj[:-4] + ".pdb")  # one PDB per object: safe in parallel
     return cmd
+
+
+def dllcheck_cmd(config, proj, obj):
+    """The harness-only load-check object, told which DLL to report."""
+    name = os.path.splitext(proj.dll)[0]
+    return compile_cmd(config, proj, DLLCHECK, obj, lib=False,
+                       extra=[f"/DDLLCHECK_NAME={name}"])
 
 
 # /PDBALTPATH:%_PDB% stores only the PDB's file name in the binary, not the build path, so
@@ -118,16 +122,26 @@ LINK_COMMON = ["/nologo", "/DEBUG:FULL", "/INCREMENTAL:NO", "/OPT:REF", "/OPT:NO
                "/Brepro", "/PDBALTPATH:%_PDB%", "/MACHINE:X64"]
 
 
-def link_dll_cmd(objs, out_dir):
+def link_dll_cmd(proj, objs, out_dir):
     return [which("link.exe"), *LINK_COMMON, "/DLL",
-            "/DEF:" + os.path.join(SRC, "win32", "zlib.def"),
-            "/OUT:" + os.path.join(out_dir, DLL), "/IMPLIB:" + os.path.join(out_dir, IMPLIB),
-            "/PDB:" + os.path.join(out_dir, PDB), *objs]
+            *(["/DEF:" + proj.path(proj.def_file)] if proj.def_file else []),
+            "/OUT:" + os.path.join(out_dir, proj.dll),
+            "/IMPLIB:" + os.path.join(out_dir, proj.implib),
+            "/PDB:" + os.path.join(out_dir, proj.pdb), *objs]
 
 
 def link_exe_cmd(objs, exe):
     return [which("link.exe"), *LINK_COMMON, "/OUT:" + exe, "/PDB:" + exe[:-4] + ".pdb",
             *objs]
+
+
+def driver_objs(proj, drv, base, lib_objs, implib):
+    """Objects to link a driver: its own, plus the DLL's import library and the load
+    check, or the library objects themselves."""
+    own = [os.path.join(base, proj.obj(s)) for s in drv.sources]
+    if drv.link == "dll":
+        return own + [os.path.join(base, "dllcheck.obj"), implib]
+    return own + list(lib_objs)
 
 
 def run(cmd, timeout=300, cwd=None):

@@ -6,19 +6,20 @@ same result fields. Per function, in a fresh temp directory:
 
   1. the candidate replaces the original definition in a copy of its .c file, which is
      compiled with the config's exact flags (toolchain.py) plus /FI decomp_compat.h
-  2. zlib1.dll (+ zdll.lib) is relinked from the base objects and the new one;
-     example.exe and minigzip.exe are relinked against it, infcover.exe from the objects
-  3. the DLL sits next to the executables, and zlib_test.py runs with --expect-dll, so
-     every example/minigzip run must have loaded this directory's zlib1.dll
+  2. the project's DLL (+ import library) is relinked from the base objects and the new
+     one; the test programs are relinked against it, or against the objects
+  3. the DLL sits next to the executables, and the project's tests run with the run-time
+     load check, so every test program must have loaded this directory's DLL
 
 Candidate kinds:
   original   the developer's own code (every one must pass: checks the harness)
   trap       the original with __debugbreak() at entry (fails only if the tests reach it)
-  <label>    any decompiler or model output, from a JSON file {name: {"code": ...}}
+  <label>    any decompiler or model output, from a JSON file {key: {"code": ...}}
+             (key: the function's name, or file:name if the name is not unique)
 
-Usage: swap_eval_win.py <config> <label> [candidates.json] [--funcmap F] [--jobs N]
-                        [--only a,b]
-Writes results/win/<config>/<label>.json
+Usage: swap_eval_win.py <project> <config> <label> [candidates.json] [--funcmap F]
+                        [--jobs N] [--only key,key]
+Writes results/win/<project>/<config>/<label>.json
 """
 import argparse
 import json
@@ -31,10 +32,10 @@ from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import projects  # noqa: E402
 import toolchain as tc  # noqa: E402
 
 COMPAT = os.path.join(tc.ROOT, "scripts", "decomp_compat.h")
-TEST = os.path.join(tc.ROOT, "scripts", "zlib_test.py")
 TRAP = b" __debugbreak(); "
 
 
@@ -47,55 +48,50 @@ def scrub(text, w):
     return text
 
 
-def evaluate(config, rec, code, run_tests=True):
+def evaluate(proj, config, rec, code, run_tests=True):
     """Build with one function replaced; return the tier 1 and tier 2 outcome."""
-    out = {"name": rec["name"], "compiles": False, "links": False, "tests_pass": False,
+    out = {"name": rec["key"], "compiles": False, "links": False, "tests_pass": False,
            "error": None}
     if code is None:
         out["error"] = "no candidate code"
         return out
     with tempfile.TemporaryDirectory(prefix="swap-") as w:
-        _build_and_test(config, rec, code, run_tests, w, out)
+        _build_and_test(proj, config, rec, code, run_tests, w, out)
     return out
 
 
-def _build_and_test(config, rec, code, run_tests, w, out):
-    base = os.path.join(tc.WORK, config)
-    with open(os.path.join(tc.SRC, rec["file"]), "rb") as fh:
+def _build_and_test(proj, config, rec, code, run_tests, w, out):
+    base = proj.work(config)
+    with open(proj.path(rec["file"]), "rb") as fh:
         src = fh.read()
-    cfile = os.path.join(w, rec["file"])
+    cfile = os.path.join(w, os.path.basename(rec["file"]))
     with open(cfile, "wb") as fh:
         fh.write(src[:rec["start"]] + code.encode() + src[rec["end"]:])
-    obj = cfile[:-2] + ".obj"
-    rc, log = tc.run(tc.compile_cmd(config, cfile, obj, extra=["/FI" + COMPAT]))
+    obj = os.path.join(w, proj.obj(rec["file"]))
+    rc, log = tc.run(tc.compile_cmd(config, proj, cfile, obj, extra=["/FI" + COMPAT]))
     if rc != 0:
         out["error"] = "compile: " + scrub(log, w)[-2000:]
         return out
     out["compiles"] = True
-    objs = [obj if f + ".c" == rec["file"] else os.path.join(base, f + ".obj")
-            for f in tc.LIBSRC]
-    rc, log = tc.run(tc.link_dll_cmd(objs, w))
+    objs = [obj if s == rec["file"] else os.path.join(base, proj.obj(s))
+            for s in proj.lib_sources]
+    rc, log = tc.run(tc.link_dll_cmd(proj, objs, w))
     if rc != 0:
         out["error"] = "link: " + scrub(log, w)[-2000:]
         return out
-    for t in ("example", "minigzip"):
+    for d in proj.drivers:
         rc, log = tc.run(tc.link_exe_cmd(
-            [os.path.join(base, t + ".obj"), os.path.join(base, "dllcheck.obj"),
-             os.path.join(w, tc.IMPLIB)], os.path.join(w, t + ".exe")))
+            tc.driver_objs(proj, d, base, objs, os.path.join(w, proj.implib)),
+            os.path.join(w, d.name + ".exe")))
         if rc != 0:
-            out["error"] = "link driver: " + scrub(log, w)[-2000:]
+            what = "link driver" if d.link == "dll" else f"link {d.name}"
+            out["error"] = f"{what}: " + scrub(log, w)[-2000:]
             return out
-    rc, log = tc.run(tc.link_exe_cmd([os.path.join(base, "infcover.obj"), *objs],
-                                     os.path.join(w, "infcover.exe")))
-    if rc != 0:
-        out["error"] = "link infcover: " + scrub(log, w)[-2000:]
-        return out
     out["links"] = True
     if not run_tests:
         return out
     try:
-        p = subprocess.run([sys.executable, TEST, w, "--expect-dll",
-                            os.path.join(w, tc.DLL)], capture_output=True, text=True,
+        p = subprocess.run(proj.test_cmd(w, sys.executable), capture_output=True, text=True,
                            timeout=300)
         rc, log = p.returncode, p.stdout + p.stderr
     except subprocess.TimeoutExpired:
@@ -108,13 +104,14 @@ def _build_and_test(config, rec, code, run_tests, w, out):
     return out
 
 
-def evaluate_build_only(config, rec, code):
+def evaluate_build_only(proj, config, rec, code):
     """Compile and link only, without running tests (for compiler feedback)."""
-    return evaluate(config, rec, code, run_tests=False)
+    return evaluate(proj, config, rec, code, run_tests=False)
 
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("project", choices=projects.NAMES)
     ap.add_argument("config", choices=tc.CONFIGS)
     ap.add_argument("label")
     ap.add_argument("candidates", nargs="?")
@@ -122,31 +119,32 @@ def main():
     ap.add_argument("--jobs", type=int, default=4)
     ap.add_argument("--only")
     a = ap.parse_args()
-    fmap = a.funcmap or os.path.join(tc.WORK, a.config, "funcmap.json")
+    proj = projects.load(a.project)
+    fmap = a.funcmap or os.path.join(proj.work(a.config), "funcmap.json")
     with open(fmap, encoding="utf-8") as fh:
         recs = [r for r in json.load(fh) if r["in_binary"]]
     if a.only:
         keep = set(a.only.split(","))
-        recs = [r for r in recs if r["name"] in keep]
+        recs = [r for r in recs if r["key"] in keep]
     cands = {}
     if a.candidates:
         with open(a.candidates, encoding="utf-8") as fh:
             cands = json.load(fh)
 
     def code_for(r):
-        with open(os.path.join(tc.SRC, r["file"]), "rb") as fh:
+        with open(proj.path(r["file"]), "rb") as fh:
             text = fh.read()
         if a.label == "original":
             return text[r["start"]:r["end"]].decode()
         if a.label == "trap":
             b = r["body_start"] + 1
             return (text[r["start"]:b] + TRAP + text[b:r["end"]]).decode()
-        return (cands.get(r["name"]) or {}).get("code")
+        return (cands.get(r["key"]) or {}).get("code")
 
     t0 = time.time()
     with ThreadPoolExecutor(a.jobs) as ex:
-        results = list(ex.map(lambda r: evaluate(a.config, r, code_for(r)), recs))
-    rdir = os.path.join(tc.ROOT, "results", "win", a.config)
+        results = list(ex.map(lambda r: evaluate(proj, a.config, r, code_for(r)), recs))
+    rdir = proj.results(a.config)
     os.makedirs(rdir, exist_ok=True)
     path = os.path.join(rdir, f"{a.label}.json")
     with open(path, "w", encoding="utf-8", newline="\n") as fh:
@@ -156,8 +154,8 @@ def main():
     lk = sum(r["links"] for r in results)
     t = sum(r["tests_pass"] for r in results)
     h = sum(1 for r in results if (r["error"] or "").startswith("harness:"))
-    print(f"{a.label} {a.config}: {n} functions | compile {c} | compile+link {lk} | "
-          f"tests pass {t}" + (f" | HARNESS FAILURES {h}" if h else "")
+    print(f"{a.label} {proj.name} {a.config}: {n} functions | compile {c} | "
+          f"compile+link {lk} | tests pass {t}" + (f" | HARNESS FAILURES {h}" if h else "")
           + f"   ({time.time() - t0:.0f}s)")
 
 

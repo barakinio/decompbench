@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Make the decompilers' input: zlib1.dll with its debug directory removed.
+"""Make the decompilers' input: the project's DLL with its debug directory removed.
 
 The debug directory points to the PDB (CodeView RSDS record: GUID, age, file name) and holds
 the linker's other debug records (VC feature counts, POGO section names, the /Brepro hash).
@@ -14,9 +14,10 @@ Checks (any failure exits non-zero):
   2. no "RSDS" record, ".pdb" name or build-path string anywhere in the file
   3. every byte that differs from the original is inside the zeroed ranges or the header
      fields changed here (data-directory entry, checksum)
-  4. the stripped DLL still passes zlib_test.py in place of the original
+  4. the stripped DLL still passes the project's tests in place of the original
 
-Usage: strip_pe.py <config>     writes work/win/<config>/stripped/zlib1.dll (alone)
+Usage: strip_pe.py <project> <config>
+       writes work/win/<project>/<config>/stripped/<dll> (alone)
 """
 import os
 import re
@@ -29,6 +30,7 @@ import pefile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import projects  # noqa: E402
 import toolchain as tc  # noqa: E402
 
 DEBUG = pefile.DIRECTORY_ENTRY["IMAGE_DIRECTORY_ENTRY_DEBUG"]
@@ -58,13 +60,14 @@ def strip(src, dst):
 
 
 def main():
-    config = sys.argv[1]
-    bdir = os.path.join(tc.WORK, config)
-    src = os.path.join(bdir, tc.DLL)
+    proj = projects.load(sys.argv[1])
+    config = sys.argv[2]
+    bdir = proj.work(config)
+    src = os.path.join(bdir, proj.dll)
     sdir = os.path.join(bdir, "stripped")
     if os.path.isdir(sdir):
         shutil.rmtree(sdir)
-    dst = os.path.join(sdir, tc.DLL)
+    dst = os.path.join(sdir, proj.dll)
     allowed = strip(src, dst)
     problems = []
 
@@ -96,17 +99,15 @@ def main():
     changed = sum(1 for i in range(min(len(new), len(old))) if new[i] != old[i])
 
     with tempfile.TemporaryDirectory() as t:
-        for f in ("example.exe", "minigzip.exe", "infcover.exe"):
-            shutil.copy(os.path.join(bdir, f), t)
+        for d in proj.drivers:
+            shutil.copy(os.path.join(bdir, d.name + ".exe"), t)
         shutil.copy(dst, t)
-        p = subprocess.run([sys.executable, os.path.join(tc.ROOT, "scripts", "zlib_test.py"),
-                            t, "--expect-dll", os.path.join(t, tc.DLL)],
-                           capture_output=True, text=True)
+        p = subprocess.run(proj.test_cmd(t, sys.executable), capture_output=True, text=True)
         if p.returncode != 0:
             problems.append("tests fail with the stripped DLL: " + p.stdout[-500:])
 
-    print(f"{config}: wrote {dst} ({changed} bytes zeroed, all inside the debug data)"
-          if not problems else f"{config}: wrote {dst}")
+    print(f"{proj.name} {config}: wrote {dst} ({changed} bytes zeroed, all inside the debug "
+          f"data)" if not problems else f"{proj.name} {config}: wrote {dst}")
     for x in problems:
         print("  CHECK FAILED: " + x)
     if problems:
