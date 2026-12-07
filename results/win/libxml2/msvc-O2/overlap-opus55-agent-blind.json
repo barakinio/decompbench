@@ -1,0 +1,702 @@
+[
+ {
+  "name": "UTF8ToUTF16BE",
+  "ngram6": 0.8831,
+  "longest": 155,
+  "lines": 0.8571,
+  "source_tokens": 532
+ },
+ {
+  "name": "__xmlOutputBufferCreateFilename",
+  "ngram6": 0.9211,
+  "longest": 133,
+  "lines": 0.875,
+  "source_tokens": 286
+ },
+ {
+  "name": "_xmlSchemaParseTime",
+  "ngram6": 0.2652,
+  "longest": 23,
+  "lines": 0.2759,
+  "source_tokens": 172
+ },
+ {
+  "name": "entityDeclSplit",
+  "ngram6": 1.0,
+  "longest": 87,
+  "lines": 0.5714,
+  "source_tokens": 87
+ },
+ {
+  "name": "htmlDocDumpMemoryFormat",
+  "ngram6": 0.8404,
+  "longest": 121,
+  "lines": 0.9091,
+  "source_tokens": 204
+ },
+ {
+  "name": "htmlEncodeEntities",
+  "ngram6": 0.8879,
+  "longest": 158,
+  "lines": 0.8793,
+  "source_tokens": 509
+ },
+ {
+  "name": "htmlIsScriptAttribute",
+  "ngram6": 1.0,
+  "longest": 103,
+  "lines": 0.9167,
+  "source_tokens": 103
+ },
+ {
+  "name": "htmlParseAttribute",
+  "ngram6": 0.8101,
+  "longest": 58,
+  "lines": 0.8333,
+  "source_tokens": 84
+ },
+ {
+  "name": "htmlParseCharRef",
+  "ngram6": 0.0,
+  "longest": 3,
+  "lines": 0.0,
+  "source_tokens": 15
+ },
+ {
+  "name": "htmlParseContent",
+  "ngram6": 0.8738,
+  "longest": 295,
+  "lines": 0.8286,
+  "source_tokens": 344
+ },
+ {
+  "name": "htmlParseDocTypeDecl",
+  "ngram6": 0.6831,
+  "longest": 65,
+  "lines": 0.4242,
+  "source_tokens": 363
+ },
+ {
+  "name": "htmlReadFd",
+  "ngram6": 0.7065,
+  "longest": 26,
+  "lines": 0.6923,
+  "source_tokens": 97
+ },
+ {
+  "name": "startElementNsSplit",
+  "ngram6": 1.0,
+  "longest": 140,
+  "lines": 0.7222,
+  "source_tokens": 140
+ },
+ {
+  "name": "xmlBufFree",
+  "ngram6": 0.5312,
+  "longest": 14,
+  "lines": 0.6,
+  "source_tokens": 37
+ },
+ {
+  "name": "xmlCatalogXMLResolveURI",
+  "ngram6": 0.9316,
+  "longest": 343,
+  "lines": 0.8642,
+  "source_tokens": 604
+ },
+ {
+  "name": "xmlCleanupInputCallbacks",
+  "ngram6": 1.0,
+  "longest": 15,
+  "lines": 1.0,
+  "source_tokens": 15
+ },
+ {
+  "name": "xmlCopyCharMultiByte",
+  "ngram6": 0.7321,
+  "longest": 77,
+  "lines": 0.3125,
+  "source_tokens": 183
+ },
+ {
+  "name": "xmlCopyEnumeration",
+  "ngram6": 0.4831,
+  "longest": 21,
+  "lines": 0.4667,
+  "source_tokens": 94
+ },
+ {
+  "name": "xmlCreateURLParserCtxt",
+  "ngram6": 0.9794,
+  "longest": 106,
+  "lines": 1.0,
+  "source_tokens": 108
+ },
+ {
+  "name": "xmlCtxtGetVersion",
+  "ngram6": 0.7083,
+  "longest": 22,
+  "lines": 0.8,
+  "source_tokens": 29
+ },
+ {
+  "name": "xmlCtxtParseContent",
+  "ngram6": 0.8799,
+  "longest": 220,
+  "lines": 0.9014,
+  "source_tokens": 515
+ },
+ {
+  "name": "xmlDOMWrapFreeCtxt",
+  "ngram6": 0.0,
+  "longest": 5,
+  "lines": 0.0,
+  "source_tokens": 40
+ },
+ {
+  "name": "xmlDelEncodingAlias",
+  "ngram6": 1.0,
+  "longest": 139,
+  "lines": 0.9333,
+  "source_tokens": 139
+ },
+ {
+  "name": "xmlFreeEntitiesTable",
+  "ngram6": 0.5455,
+  "longest": 11,
+  "lines": 0.5,
+  "source_tokens": 16
+ },
+ {
+  "name": "xmlFreeProp",
+  "ngram6": 0.6566,
+  "longest": 52,
+  "lines": 0.4545,
+  "source_tokens": 107
+ },
+ {
+  "name": "xmlFreeTextReader",
+  "ngram6": 0.9849,
+  "longest": 355,
+  "lines": 0.9787,
+  "source_tokens": 360
+ },
+ {
+  "name": "xmlGetBufferAllocationScheme",
+  "ngram6": 0.1429,
+  "longest": 6,
+  "lines": 0.0,
+  "source_tokens": 12
+ },
+ {
+  "name": "xmlHashDefaultDeallocator",
+  "ngram6": 0.0,
+  "longest": 5,
+  "lines": 0.0,
+  "source_tokens": 20
+ },
+ {
+  "name": "xmlHashScanFull3",
+  "ngram6": 0.7606,
+  "longest": 129,
+  "lines": 0.7407,
+  "source_tokens": 315
+ },
+ {
+  "name": "xmlIsChar",
+  "ngram6": 0.0,
+  "longest": 5,
+  "lines": 0.0,
+  "source_tokens": 17
+ },
+ {
+  "name": "xmlListSort",
+  "ngram6": 0.9107,
+  "longest": 56,
+  "lines": 0.8889,
+  "source_tokens": 61
+ },
+ {
+  "name": "xmlMemUsed",
+  "ngram6": 0.2857,
+  "longest": 7,
+  "lines": 0.0,
+  "source_tokens": 12
+ },
+ {
+  "name": "xmlNewAutomata",
+  "ngram6": 0.6628,
+  "longest": 31,
+  "lines": 0.6429,
+  "source_tokens": 91
+ },
+ {
+  "name": "xmlNewDocNode",
+  "ngram6": 0.6736,
+  "longest": 42,
+  "lines": 0.5789,
+  "source_tokens": 156
+ },
+ {
+  "name": "xmlNewInputFromUrl",
+  "ngram6": 0.3333,
+  "longest": 23,
+  "lines": 0.5,
+  "source_tokens": 204
+ },
+ {
+  "name": "xmlNewNsPropEatName",
+  "ngram6": 0.1778,
+  "longest": 12,
+  "lines": 0.0,
+  "source_tokens": 50
+ },
+ {
+  "name": "xmlNewSAXParserCtxt",
+  "ngram6": 0.7375,
+  "longest": 39,
+  "lines": 0.7273,
+  "source_tokens": 88
+ },
+ {
+  "name": "xmlNewTextChild",
+  "ngram6": 0.6667,
+  "longest": 57,
+  "lines": 0.7692,
+  "source_tokens": 177
+ },
+ {
+  "name": "xmlNewTextWriter",
+  "ngram6": 0.9138,
+  "longest": 158,
+  "lines": 0.9444,
+  "source_tokens": 221
+ },
+ {
+  "name": "xmlNsListDumpOutput",
+  "ngram6": 0.2581,
+  "longest": 10,
+  "lines": 0.5,
+  "source_tokens": 36
+ },
+ {
+  "name": "xmlParseContent",
+  "ngram6": 0.8718,
+  "longest": 39,
+  "lines": 0.8,
+  "source_tokens": 44
+ },
+ {
+  "name": "xmlParseNotationType",
+  "ngram6": 0.6758,
+  "longest": 54,
+  "lines": 0.6842,
+  "source_tokens": 281
+ },
+ {
+  "name": "xmlParseStartTag",
+  "ngram6": 0.8555,
+  "longest": 244,
+  "lines": 0.8308,
+  "source_tokens": 553
+ },
+ {
+  "name": "xmlPathToURI",
+  "ngram6": 0.3571,
+  "longest": 10,
+  "lines": 0.5,
+  "source_tokens": 19
+ },
+ {
+  "name": "xmlRaiseError",
+  "ngram6": 0.7087,
+  "longest": 50,
+  "lines": 0.2857,
+  "source_tokens": 132
+ },
+ {
+  "name": "xmlRegCheckCharacter",
+  "ngram6": 0.8534,
+  "longest": 183,
+  "lines": 0.8778,
+  "source_tokens": 448
+ },
+ {
+  "name": "xmlRegisterCharEncodingHandler",
+  "ngram6": 0.7097,
+  "longest": 67,
+  "lines": 0.6429,
+  "source_tokens": 100
+ },
+ {
+  "name": "xmlRelaxNGCompile",
+  "ngram6": 0.8383,
+  "longest": 209,
+  "lines": 0.8369,
+  "source_tokens": 1024
+ },
+ {
+  "name": "xmlRelaxNGNewMemParserCtxt",
+  "ngram6": 0.7444,
+  "longest": 29,
+  "lines": 0.6667,
+  "source_tokens": 96
+ },
+ {
+  "name": "xmlRelaxParserSetFlag",
+  "ngram6": 0.6806,
+  "longest": 48,
+  "lines": 0.6,
+  "source_tokens": 81
+ },
+ {
+  "name": "xmlSAX2SetDocumentLocator",
+  "ngram6": 0.0,
+  "longest": 4,
+  "lines": 0.0,
+  "source_tokens": 15
+ },
+ {
+  "name": "xmlSAX2UnparsedEntityDecl",
+  "ngram6": 1.0,
+  "longest": 48,
+  "lines": 0.4,
+  "source_tokens": 48
+ },
+ {
+  "name": "xmlSaveSwitchEncoding",
+  "ngram6": 0.7683,
+  "longest": 106,
+  "lines": 0.7826,
+  "source_tokens": 174
+ },
+ {
+  "name": "xmlSchemaCheckSubstGroupCircular",
+  "ngram6": 0.4875,
+  "longest": 16,
+  "lines": 0.3571,
+  "source_tokens": 96
+ },
+ {
+  "name": "xmlSchemaCompareValues",
+  "ngram6": 0.9224,
+  "longest": 115,
+  "lines": 0.8125,
+  "source_tokens": 124
+ },
+ {
+  "name": "xmlSchemaErr",
+  "ngram6": 0.6,
+  "longest": 27,
+  "lines": 0.0,
+  "source_tokens": 55
+ },
+ {
+  "name": "xmlSchemaFreeValidCtxt",
+  "ngram6": 0.8329,
+  "longest": 108,
+  "lines": 0.875,
+  "source_tokens": 429
+ },
+ {
+  "name": "xmlSchemaGetCircModelGrDefRef",
+  "ngram6": 1.0,
+  "longest": 183,
+  "lines": 0.8571,
+  "source_tokens": 183
+ },
+ {
+  "name": "xmlSchemaGetMetaAttrInfo",
+  "ngram6": 0.6806,
+  "longest": 46,
+  "lines": 0.7273,
+  "source_tokens": 77
+ },
+ {
+  "name": "xmlSchemaItemListGrow",
+  "ngram6": 1.0,
+  "longest": 111,
+  "lines": 1.0,
+  "source_tokens": 111
+ },
+ {
+  "name": "xmlSchemaNewStringValue",
+  "ngram6": 0.8313,
+  "longest": 44,
+  "lines": 0.75,
+  "source_tokens": 89
+ },
+ {
+  "name": "xmlSchemaNewValidCtxt",
+  "ngram6": 0.783,
+  "longest": 71,
+  "lines": 0.8333,
+  "source_tokens": 129
+ },
+ {
+  "name": "xmlSchemaNewValue",
+  "ngram6": 0.7818,
+  "longest": 30,
+  "lines": 0.75,
+  "source_tokens": 61
+ },
+ {
+  "name": "xmlSchemaParseNotation",
+  "ngram6": 1.0,
+  "longest": 198,
+  "lines": 0.9231,
+  "source_tokens": 198
+ },
+ {
+  "name": "xmlSchemaParseRestriction",
+  "ngram6": 0.9572,
+  "longest": 849,
+  "lines": 0.9408,
+  "source_tokens": 1219
+ },
+ {
+  "name": "xmlSchemaVCheckCVCSimpleType",
+  "ngram6": 0.8784,
+  "longest": 229,
+  "lines": 0.8201,
+  "source_tokens": 1305
+ },
+ {
+  "name": "xmlSchemaValAtomicListNode",
+  "ngram6": 0.88,
+  "longest": 213,
+  "lines": 0.7368,
+  "source_tokens": 301
+ },
+ {
+  "name": "xmlSchemaValidateNotation",
+  "ngram6": 0.6977,
+  "longest": 41,
+  "lines": 0.6863,
+  "source_tokens": 351
+ },
+ {
+  "name": "xmlSplitQName2",
+  "ngram6": 0.9586,
+  "longest": 166,
+  "lines": 0.8182,
+  "source_tokens": 191
+ },
+ {
+  "name": "xmlStreamPop",
+  "ngram6": 0.8537,
+  "longest": 101,
+  "lines": 0.875,
+  "source_tokens": 130
+ },
+ {
+  "name": "xmlStreamPushNode",
+  "ngram6": 0.3548,
+  "longest": 16,
+  "lines": 0.0,
+  "source_tokens": 36
+ },
+ {
+  "name": "xmlTextReaderCharacters",
+  "ngram6": 0.8772,
+  "longest": 48,
+  "lines": 0.8,
+  "source_tokens": 62
+ },
+ {
+  "name": "xmlTextReaderEndElement",
+  "ngram6": 0.8654,
+  "longest": 45,
+  "lines": 0.6,
+  "source_tokens": 57
+ },
+ {
+  "name": "xmlTextReaderNextSibling",
+  "ngram6": 0.8211,
+  "longest": 68,
+  "lines": 0.8571,
+  "source_tokens": 104
+ },
+ {
+  "name": "xmlTextReaderNodeType",
+  "ngram6": 0.9268,
+  "longest": 135,
+  "lines": 0.9615,
+  "source_tokens": 254
+ },
+ {
+  "name": "xmlTextWriterEndAttribute",
+  "ngram6": 0.7344,
+  "longest": 42,
+  "lines": 0.8261,
+  "source_tokens": 141
+ },
+ {
+  "name": "xmlTextWriterHandleStateDependencies",
+  "ngram6": 0.9142,
+  "longest": 162,
+  "lines": 0.9333,
+  "source_tokens": 276
+ },
+ {
+  "name": "xmlTextWriterWriteDocCallback",
+  "ngram6": 0.7778,
+  "longest": 28,
+  "lines": 0.6667,
+  "source_tokens": 68
+ },
+ {
+  "name": "xmlTextWriterWriteVFormatPI",
+  "ngram6": 0.9286,
+  "longest": 72,
+  "lines": 0.7692,
+  "source_tokens": 77
+ },
+ {
+  "name": "xmlThrDefKeepBlanksDefaultValue",
+  "ngram6": 0.7241,
+  "longest": 18,
+  "lines": 0.5714,
+  "source_tokens": 34
+ },
+ {
+  "name": "xmlUTF8ToIsolat1",
+  "ngram6": 0.5882,
+  "longest": 27,
+  "lines": 0.1667,
+  "source_tokens": 73
+ },
+ {
+  "name": "xmlUnlinkNode",
+  "ngram6": 0.9468,
+  "longest": 102,
+  "lines": 0.9231,
+  "source_tokens": 107
+ },
+ {
+  "name": "xmlValidGetValidElements",
+  "ngram6": 0.8886,
+  "longest": 211,
+  "lines": 0.6935,
+  "source_tokens": 497
+ },
+ {
+  "name": "xmlValidateAttributeValue2",
+  "ngram6": 0.9643,
+  "longest": 240,
+  "lines": 0.918,
+  "source_tokens": 465
+ },
+ {
+  "name": "xmlValidateDocumentInternal",
+  "ngram6": 0.8663,
+  "longest": 241,
+  "lines": 0.7931,
+  "source_tokens": 473
+ },
+ {
+  "name": "xmlValidateNmtokenValue",
+  "ngram6": 0.2667,
+  "longest": 9,
+  "lines": 0.0,
+  "source_tokens": 20
+ },
+ {
+  "name": "xmlValidatePushCData",
+  "ngram6": 0.7783,
+  "longest": 132,
+  "lines": 0.8276,
+  "source_tokens": 224
+ },
+ {
+  "name": "xmlValidateRef",
+  "ngram6": 1.0,
+  "longest": 457,
+  "lines": 0.8889,
+  "source_tokens": 457
+ },
+ {
+  "name": "xmlXIncludeLoadTxt",
+  "ngram6": 0.8857,
+  "longest": 480,
+  "lines": 0.874,
+  "source_tokens": 955
+ },
+ {
+  "name": "xmlXIncludeProcessFlags",
+  "ngram6": 0.1765,
+  "longest": 7,
+  "lines": 0.0,
+  "source_tokens": 22
+ },
+ {
+  "name": "xmlXPathCastStringToBoolean",
+  "ngram6": 0.0312,
+  "longest": 6,
+  "lines": 0.0,
+  "source_tokens": 37
+ },
+ {
+  "name": "xmlXPathCompRelativeLocationPath",
+  "ngram6": 1.0,
+  "longest": 148,
+  "lines": 0.9333,
+  "source_tokens": 148
+ },
+ {
+  "name": "xmlXPathFreeObjectEntry",
+  "ngram6": 0.0,
+  "longest": 4,
+  "lines": 0.0,
+  "source_tokens": 24
+ },
+ {
+  "name": "xmlXPathInit",
+  "ngram6": 1.0,
+  "longest": 11,
+  "lines": 0.5,
+  "source_tokens": 11
+ },
+ {
+  "name": "xmlXPathNextChildElement",
+  "ngram6": 0.6774,
+  "longest": 42,
+  "lines": 0.6905,
+  "source_tokens": 282
+ },
+ {
+  "name": "xmlXPathNextDescendant",
+  "ngram6": 0.6639,
+  "longest": 36,
+  "lines": 0.5625,
+  "source_tokens": 301
+ },
+ {
+  "name": "xmlXPathNextFollowing",
+  "ngram6": 0.613,
+  "longest": 64,
+  "lines": 0.5172,
+  "source_tokens": 266
+ },
+ {
+  "name": "xmlXPathNodeSetCreate",
+  "ngram6": 0.7955,
+  "longest": 69,
+  "lines": 0.7083,
+  "source_tokens": 198
+ },
+ {
+  "name": "xmlXPathNormalizeFunction",
+  "ngram6": 0.9349,
+  "longest": 139,
+  "lines": 0.8929,
+  "source_tokens": 178
+ },
+ {
+  "name": "xmlXPathVariableLookupNS",
+  "ngram6": 0.6505,
+  "longest": 40,
+  "lines": 0.5,
+  "source_tokens": 116
+ }
+]
