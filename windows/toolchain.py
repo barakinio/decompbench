@@ -103,7 +103,12 @@ def ast_flags(config, proj):
 
 
 def compile_cmd(config, proj, c_file, obj, extra=(), lib=True):
-    cmd = [compiler(config), *cflags(config, proj, lib), *extra, c_file, "/Fo" + obj]
+    # __FILE__ without the build path: just the file name, in the base build and in a
+    # swap's temp directory alike (libxml2's XP_ERROR puts __FILE__ in its code at Od).
+    src_dir = os.path.dirname(os.path.abspath(c_file)) + "\\"
+    trim = ("/d1trimfile:" + src_dir if split(config)[0] == "msvc"
+            else "/clang:-fmacro-prefix-map=" + src_dir + "=")
+    cmd = [compiler(config), *cflags(config, proj, lib), trim, *extra, c_file, "/Fo" + obj]
     if split(config)[0] == "msvc":
         # One compiler PDB per object (safe in parallel), named <obj>.pdb so it can never
         # be the linker's PDB: example.exe's linker PDB is example.pdb. When the two shared
@@ -131,7 +136,11 @@ def link_dll_cmd(proj, objs, out_dir):
             *(["/DEF:" + proj.path(proj.def_file)] if proj.def_file else []),
             "/OUT:" + os.path.join(out_dir, proj.dll),
             "/IMPLIB:" + os.path.join(out_dir, proj.implib),
-            "/PDB:" + os.path.join(out_dir, proj.pdb), *objs]
+            "/PDB:" + os.path.join(out_dir, proj.pdb),
+            # The map names static symbols exactly (e.g. clang's f.specialized.1 copies,
+            # which the PDB lists as plain f); it does not change the DLL.
+            "/MAP:" + os.path.join(out_dir, os.path.splitext(proj.dll)[0] + ".map"),
+            *objs, *proj.dll_libs]
 
 
 def link_exe_cmd(objs, exe, extra=()):
