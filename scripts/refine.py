@@ -75,6 +75,35 @@ def _post(url, headers, body, timeout=600):
 
 def call(provider, model, messages):
     """Return (text, input_tokens, output_tokens, stop_reason)."""
+    text, u, stop = call_usage(provider, model, messages)
+    return text, u["input"], u["output"], stop
+
+
+def call_usage(provider, model, messages):
+    """Return (text, usage, stop_reason). usage: input and output tokens, plus cache reads
+    and writes and reasoning tokens where the provider reports them (None otherwise)."""
+    text, raw, stop = _call(provider, model, messages)
+    u = {"input": None, "output": None, "cache_read": None, "cache_write": None,
+         "reasoning": None}
+    if provider == "anthropic":
+        u.update(input=raw.get("input_tokens"), output=raw.get("output_tokens"),
+                 cache_read=raw.get("cache_read_input_tokens"),
+                 cache_write=raw.get("cache_creation_input_tokens"))
+    elif provider == "openai":
+        u.update(input=raw.get("input_tokens"), output=raw.get("output_tokens"),
+                 cache_read=(raw.get("input_tokens_details") or {}).get("cached_tokens"),
+                 reasoning=(raw.get("output_tokens_details") or {}).get("reasoning_tokens"))
+    elif provider == "google":
+        u.update(input=raw.get("promptTokenCount"), output=raw.get("candidatesTokenCount"),
+                 cache_read=raw.get("cachedContentTokenCount"),
+                 reasoning=raw.get("thoughtsTokenCount"))
+    else:
+        u.update(input=raw.get("input"), output=raw.get("output"))
+    return text, u, stop
+
+
+def _call(provider, model, messages):
+    """Return (text, the provider's raw usage record, stop_reason)."""
     if provider == "anthropic":
         r = _post("https://api.anthropic.com/v1/messages",
                   {"x-api-key": os.environ["ANTHROPIC_API_KEY"],
@@ -82,8 +111,7 @@ def call(provider, model, messages):
                   {"model": model, "max_tokens": 16000, "system": SYSTEM,
                    "messages": messages})
         text = "".join(b.get("text", "") for b in r.get("content", []))
-        u = r.get("usage", {})
-        return text, u.get("input_tokens"), u.get("output_tokens"), r.get("stop_reason")
+        return text, r.get("usage", {}), r.get("stop_reason")
     if provider == "openai":
         r = _post("https://api.openai.com/v1/responses",
                   {"authorization": "Bearer " + os.environ["OPENAI_API_KEY"]},
@@ -91,8 +119,7 @@ def call(provider, model, messages):
                    "input": [{"role": m["role"], "content": m["content"]} for m in messages]})
         text = "".join(c.get("text", "") for o in r.get("output", [])
                        for c in o.get("content", []) or [] if c.get("type") == "output_text")
-        u = r.get("usage", {})
-        return text, u.get("input_tokens"), u.get("output_tokens"), r.get("status")
+        return text, r.get("usage", {}), r.get("status")
     if provider == "google":
         url = (f"https://generativelanguage.googleapis.com/v1beta/models/{model}"
                f":generateContent?key={os.environ['GEMINI_API_KEY']}")
@@ -102,13 +129,11 @@ def call(provider, model, messages):
                             "contents": contents})
         cand = (r.get("candidates") or [{}])[0]
         text = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []))
-        u = r.get("usageMetadata", {})
-        return text, u.get("promptTokenCount"), u.get("candidatesTokenCount"), \
-            cand.get("finishReason")
+        return text, r.get("usageMetadata", {}), cand.get("finishReason")
     if provider == "mock":
         last = messages[-1]["content"]
         code = re.findall(r"```c\n(.*?)```", messages[0]["content"], flags=re.S)[0]
-        return f"```c\n{code}```", len(last) // 4, len(code) // 4, "mock"
+        return f"```c\n{code}```", {"input": len(last) // 4, "output": len(code) // 4}, "mock"
     raise ValueError(f"unknown provider {provider}")
 
 
