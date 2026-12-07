@@ -1,0 +1,2202 @@
+[
+ {
+  "name": "_tr_align",
+  "similarity": 0.8,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 8
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 5
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "_tr_flush_bits",
+  "similarity": 0.2254,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 11
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "_tr_flush_block",
+  "similarity": 0.6157,
+  "source": {
+   "loops": 0,
+   "branches": 7,
+   "gotos": 0,
+   "casts": 10,
+   "lines": 81
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 6,
+   "gotos": 0,
+   "casts": 7,
+   "lines": 52
+  },
+  "parse_errors": {
+   "source": 1,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "_tr_init",
+  "similarity": 0.8349,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 18
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 13
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "adler32",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "adler32_combine",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "compress",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 4
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 4
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "compress2",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 8
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 8
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "compress2_z",
+  "similarity": 0.9653,
+  "source": {
+   "loops": 1,
+   "branches": 8,
+   "gotos": 0,
+   "casts": 8,
+   "lines": 36
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 8,
+   "gotos": 0,
+   "casts": 8,
+   "lines": 36
+  },
+  "parse_errors": {
+   "source": 1,
+   "candidate": 1
+  }
+ },
+ {
+  "name": "compressBound",
+  "similarity": 0.5079,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 4
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 3,
+   "lines": 7
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "compress_block",
+  "similarity": 0.7057,
+  "source": {
+   "loops": 1,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 3,
+   "lines": 47
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 34
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "compress_z",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 5
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 5
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "crc32_combine_op",
+  "similarity": 0.75,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 5
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "crc32_z",
+  "similarity": 0.5893,
+  "source": {
+   "loops": 5,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 5,
+   "lines": 262
+  },
+  "candidate": {
+   "loops": 5,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 6,
+   "lines": 97
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "deflate",
+  "similarity": 1.0,
+  "source": {
+   "loops": 3,
+   "branches": 63,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 292
+  },
+  "candidate": {
+   "loops": 3,
+   "branches": 63,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 292
+  },
+  "parse_errors": {
+   "source": 1,
+   "candidate": 1
+  }
+ },
+ {
+  "name": "deflateBound",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 4
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 4
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "deflateBound_z",
+  "similarity": 0.9088,
+  "source": {
+   "loops": 2,
+   "branches": 17,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 67
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 17,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 64
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "deflateCopy",
+  "similarity": 0.7441,
+  "source": {
+   "loops": 0,
+   "branches": 6,
+   "gotos": 0,
+   "casts": 8,
+   "lines": 63
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 14,
+   "lines": 45
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "deflateEnd",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 13
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 13
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "deflateGetDictionary",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 16
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 15
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "deflateInit2_",
+  "similarity": 0.881,
+  "source": {
+   "loops": 0,
+   "branches": 12,
+   "gotos": 0,
+   "casts": 14,
+   "lines": 132
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 11,
+   "gotos": 0,
+   "casts": 13,
+   "lines": 73
+  },
+  "parse_errors": {
+   "source": 1,
+   "candidate": 1
+  }
+ },
+ {
+  "name": "deflateInit_",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 6
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 5
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "deflateParams",
+  "similarity": 0.9514,
+  "source": {
+   "loops": 0,
+   "branches": 10,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 40
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 9,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 36
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "deflatePending",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 13
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 13
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "deflatePrime",
+  "similarity": 0.8144,
+  "source": {
+   "loops": 2,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 31
+  },
+  "candidate": {
+   "loops": 2,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 29
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "deflateReset",
+  "similarity": 0.2152,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 7
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 25
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "deflateResetKeep",
+  "similarity": 0.8966,
+  "source": {
+   "loops": 0,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 39
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 28
+  },
+  "parse_errors": {
+   "source": 4,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "deflateSetDictionary",
+  "similarity": 0.9688,
+  "source": {
+   "loops": 2,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 4,
+   "lines": 61
+  },
+  "candidate": {
+   "loops": 2,
+   "branches": 6,
+   "gotos": 0,
+   "casts": 4,
+   "lines": 59
+  },
+  "parse_errors": {
+   "source": 2,
+   "candidate": 2
+  }
+ },
+ {
+  "name": "deflateTune",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 3,
+   "lines": 11
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 3,
+   "lines": 11
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "deflate_fast",
+  "similarity": 0.8595,
+  "source": {
+   "loops": 2,
+   "branches": 11,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 86
+  },
+  "candidate": {
+   "loops": 2,
+   "branches": 11,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 63
+  },
+  "parse_errors": {
+   "source": 3,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "deflate_huff",
+  "similarity": 0.875,
+  "source": {
+   "loops": 1,
+   "branches": 6,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 29
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 6,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 28
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "deflate_rle",
+  "similarity": 0.8512,
+  "source": {
+   "loops": 2,
+   "branches": 10,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 61
+  },
+  "candidate": {
+   "loops": 2,
+   "branches": 10,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 56
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "deflate_slow",
+  "similarity": 0.8574,
+  "source": {
+   "loops": 2,
+   "branches": 16,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 111
+  },
+  "candidate": {
+   "loops": 2,
+   "branches": 16,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 91
+  },
+  "parse_errors": {
+   "source": 2,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "fill_window",
+  "similarity": 0.7892,
+  "source": {
+   "loops": 2,
+   "branches": 13,
+   "gotos": 0,
+   "casts": 12,
+   "lines": 112
+  },
+  "candidate": {
+   "loops": 2,
+   "branches": 10,
+   "gotos": 0,
+   "casts": 10,
+   "lines": 72
+  },
+  "parse_errors": {
+   "source": 2,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "flush_pending",
+  "similarity": 0.9174,
+  "source": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 17
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 17
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "get_crc_table",
+  "similarity": 0.6667,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 6
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 3
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gz_decomp",
+  "similarity": 1.0,
+  "source": {
+   "loops": 1,
+   "branches": 11,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 56
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 11,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 55
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gz_error",
+  "similarity": 0.6964,
+  "source": {
+   "loops": 0,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 29
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 20
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gz_fetch",
+  "similarity": 1.0,
+  "source": {
+   "loops": 1,
+   "branches": 6,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 33
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 6,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 31
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gz_init",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 42
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 42
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gz_load",
+  "similarity": 0.9497,
+  "source": {
+   "loops": 1,
+   "branches": 6,
+   "gotos": 0,
+   "casts": 3,
+   "lines": 29
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 6,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 29
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gz_look",
+  "similarity": 0.9927,
+  "source": {
+   "loops": 0,
+   "branches": 10,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 78
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 10,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 66
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gz_open",
+  "similarity": 0.8021,
+  "source": {
+   "loops": 1,
+   "branches": 25,
+   "gotos": 0,
+   "casts": 8,
+   "lines": 192
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 23,
+   "gotos": 0,
+   "casts": 7,
+   "lines": 152
+  },
+  "parse_errors": {
+   "source": 11,
+   "candidate": 8
+  }
+ },
+ {
+  "name": "gz_read",
+  "similarity": 0.6688,
+  "source": {
+   "loops": 1,
+   "branches": 12,
+   "gotos": 0,
+   "casts": 5,
+   "lines": 69
+  },
+  "candidate": {
+   "loops": 2,
+   "branches": 18,
+   "gotos": 0,
+   "casts": 7,
+   "lines": 90
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gz_vacate",
+  "similarity": 0.9412,
+  "source": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 15
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 16
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gz_write",
+  "similarity": 0.8534,
+  "source": {
+   "loops": 2,
+   "branches": 13,
+   "gotos": 0,
+   "casts": 6,
+   "lines": 61
+  },
+  "candidate": {
+   "loops": 2,
+   "branches": 12,
+   "gotos": 0,
+   "casts": 6,
+   "lines": 61
+  },
+  "parse_errors": {
+   "source": 1,
+   "candidate": 1
+  }
+ },
+ {
+  "name": "gz_zero",
+  "similarity": 1.0,
+  "source": {
+   "loops": 1,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 37
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 33
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzbuffer",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 19
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 19
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzclearerr",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 15
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 15
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzclose",
+  "similarity": 0.84,
+  "source": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 11
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 7
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzclose_r",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 22
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 20
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzdirect",
+  "similarity": 0.5366,
+  "source": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 15
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 4,
+   "lines": 17
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzdopen",
+  "similarity": 0.83,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 14
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 10
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzeof",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 11
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 9
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzerror",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 14
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 12
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzflush",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 20
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 15
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzfread",
+  "similarity": 0.9712,
+  "source": {
+   "loops": 0,
+   "branches": 7,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 30
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 6,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 21
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzfwrite",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 21
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 17
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzgetc_",
+  "similarity": 0.12,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 19
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzgets",
+  "similarity": 0.9211,
+  "source": {
+   "loops": 1,
+   "branches": 11,
+   "gotos": 0,
+   "casts": 4,
+   "lines": 57
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 11,
+   "gotos": 0,
+   "casts": 4,
+   "lines": 45
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzoffset",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 5
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 5
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzoffset64",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 17
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 15
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzopen64",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzprintf",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 8
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 8
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzputc",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 7,
+   "gotos": 0,
+   "casts": 4,
+   "lines": 36
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 7,
+   "gotos": 0,
+   "casts": 4,
+   "lines": 30
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzputs",
+  "similarity": 0.9833,
+  "source": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 4,
+   "lines": 20
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 4,
+   "lines": 17
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzread",
+  "similarity": 0.9704,
+  "source": {
+   "loops": 0,
+   "branches": 9,
+   "gotos": 0,
+   "casts": 4,
+   "lines": 41
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 8,
+   "gotos": 0,
+   "casts": 4,
+   "lines": 27
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzseek",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 3,
+   "lines": 5
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 3,
+   "lines": 5
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzsetparams",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 6,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 30
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 6,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 24
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gztell",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 5
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 5
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzungetc",
+  "similarity": 1.0,
+  "source": {
+   "loops": 1,
+   "branches": 11,
+   "gotos": 0,
+   "casts": 4,
+   "lines": 56
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 11,
+   "gotos": 0,
+   "casts": 4,
+   "lines": 45
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "gzwrite",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 3,
+   "lines": 19
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 3,
+   "lines": 14
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "inflate",
+  "similarity": 0.6308,
+  "source": {
+   "loops": 14,
+   "branches": 113,
+   "gotos": 14,
+   "casts": 51,
+   "lines": 673
+  },
+  "candidate": {
+   "loops": 31,
+   "branches": 131,
+   "gotos": 37,
+   "casts": 85,
+   "lines": 804
+  },
+  "parse_errors": {
+   "source": 30,
+   "candidate": 21
+  }
+ },
+ {
+  "name": "inflateBack",
+  "similarity": 0.5538,
+  "source": {
+   "loops": 13,
+   "branches": 43,
+   "gotos": 3,
+   "casts": 30,
+   "lines": 354
+  },
+  "candidate": {
+   "loops": 20,
+   "branches": 73,
+   "gotos": 19,
+   "casts": 41,
+   "lines": 515
+  },
+  "parse_errors": {
+   "source": 13,
+   "candidate": 13
+  }
+ },
+ {
+  "name": "inflateBackEnd",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 8
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 8
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "inflateBackInit_",
+  "similarity": 0.9079,
+  "source": {
+   "loops": 0,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 7,
+   "lines": 39
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 7,
+   "lines": 30
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "inflateCodesUsed",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 3,
+   "lines": 6
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 3,
+   "lines": 7
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "inflateCopy",
+  "similarity": 0.8112,
+  "source": {
+   "loops": 0,
+   "branches": 7,
+   "gotos": 0,
+   "casts": 4,
+   "lines": 45
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 7,
+   "gotos": 0,
+   "casts": 8,
+   "lines": 45
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "inflateGetDictionary",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 17
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 16
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "inflateGetHeader",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 11
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 12
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "inflateInit2_",
+  "similarity": 0.9045,
+  "source": {
+   "loops": 0,
+   "branches": 6,
+   "gotos": 0,
+   "casts": 6,
+   "lines": 39
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 6,
+   "gotos": 0,
+   "casts": 6,
+   "lines": 32
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "inflateInit_",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 4
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "inflateMark",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 4,
+   "lines": 9
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 4,
+   "lines": 9
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "inflateResetKeep",
+  "similarity": 0.9387,
+  "source": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 23
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 23
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "inflateSetDictionary",
+  "similarity": 0.9301,
+  "source": {
+   "loops": 0,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 29
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 28
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "inflateSync",
+  "similarity": 1.0,
+  "source": {
+   "loops": 1,
+   "branches": 7,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 51
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 7,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 55
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "inflateSyncPoint",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 6
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 7
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "inflateUndermine",
+  "similarity": 0.8065,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 13
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 9
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "inflate_fixed",
+  "similarity": 0.8,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 9
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 7
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "inflate_table",
+  "similarity": 0.9725,
+  "source": {
+   "loops": 11,
+   "branches": 20,
+   "gotos": 0,
+   "casts": 16,
+   "lines": 238
+  },
+  "candidate": {
+   "loops": 11,
+   "branches": 20,
+   "gotos": 0,
+   "casts": 16,
+   "lines": 192
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "init_block",
+  "similarity": 1.0,
+  "source": {
+   "loops": 3,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 10
+  },
+  "candidate": {
+   "loops": 3,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 10
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "longest_match",
+  "similarity": 0.52,
+  "source": {
+   "loops": 3,
+   "branches": 9,
+   "gotos": 0,
+   "casts": 25,
+   "lines": 124
+  },
+  "candidate": {
+   "loops": 2,
+   "branches": 7,
+   "gotos": 0,
+   "casts": 8,
+   "lines": 57
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "slide_hash",
+  "similarity": 0.9828,
+  "source": {
+   "loops": 2,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 23
+  },
+  "candidate": {
+   "loops": 2,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 21
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "uncompress",
+  "similarity": 0.6316,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 5
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 8
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "uncompress2",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 9
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 9
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "uncompress2_z",
+  "similarity": 0.8179,
+  "source": {
+   "loops": 1,
+   "branches": 10,
+   "gotos": 0,
+   "casts": 9,
+   "lines": 46
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 12,
+   "gotos": 0,
+   "casts": 8,
+   "lines": 43
+  },
+  "parse_errors": {
+   "source": 1,
+   "candidate": 1
+  }
+ },
+ {
+  "name": "uncompress_z",
+  "similarity": 0.8649,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 5
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 4
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "zError",
+  "similarity": 0.5667,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 5
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "zcalloc",
+  "similarity": 0.6222,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 3,
+   "lines": 5
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 4
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "zlibVersion",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ }
+]
