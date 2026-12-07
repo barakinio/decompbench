@@ -7,6 +7,8 @@ edit similarity of the two preorder node-type sequences (1.0 = same shape). Coun
 loops, branches, gotos, casts and lines are reported against the source.
 
 Usage: structure.py <opt> <funcmap.json> <label> <candidates.json> [out.json]
+                    [--src DIR] [--project NAME]   (defaults: third_party/zlib, zlib)
+Candidates and results are keyed by the funcmap's key (its name if it has none).
 Writes results/structure-<label>-<opt>.json, or out.json if given (Windows configs use
 results/win/<config>/structure-<label>.json)
 """
@@ -54,28 +56,39 @@ def shape(code):
 
 
 def main():
-    opt, fmap_path, label, cand_path = sys.argv[1:5]
+    args, src_dir, project = sys.argv[1:], SRC, "zlib"
+    for flag in ("--src", "--project"):
+        if flag in args:
+            i = args.index(flag)
+            if flag == "--src":
+                src_dir = args[i + 1]
+            else:
+                project = args[i + 1]
+            del args[i:i + 2]
+    opt, fmap_path, label, cand_path = args[0:4]
+    macros = ATTR_MACROS.get(project, [])
     cands = json.load(open(cand_path, encoding="utf-8"))
     out = []
     for r in json.load(open(fmap_path, encoding="utf-8")):
         if not r["in_binary"]:
             continue
-        raw = open(os.path.join(SRC, r["file"]), "rb").read()
-        src = blank_macros(raw, ATTR_MACROS["zlib"])[r["start"]:r["end"]].decode()
-        code = (cands.get(r["name"]) or {}).get("code")
+        key = r.get("key", r["name"])
+        raw = open(os.path.join(src_dir, r["file"]), "rb").read()
+        src = blank_macros(raw, macros)[r["start"]:r["end"]].decode()
+        code = (cands.get(key) or {}).get("code")
         if not code:
             continue
         # Same macro blanking on both sides, so a candidate is never penalised for them.
-        code = blank_macros(code.encode(), ATTR_MACROS["zlib"]).decode()
+        code = blank_macros(code.encode(), macros).decode()
         s_seq, s_cnt, s_err = shape(src)
         c_seq, c_cnt, c_err = shape(code)
         out.append({
-            "name": r["name"],
+            "name": key,
             "similarity": round(Levenshtein.normalized_similarity(s_seq, c_seq), 4),
             "source": s_cnt, "candidate": c_cnt,
             "parse_errors": {"source": s_err, "candidate": c_err},
         })
-    path = (sys.argv[5] if len(sys.argv) > 5
+    path = (args[4] if len(args) > 4
             else os.path.join(ROOT, "results", f"structure-{label}-{opt}.json"))
     json.dump(out, open(path, "w", encoding="utf-8", newline="\n"), indent=1)
     sims = sorted(x["similarity"] for x in out)

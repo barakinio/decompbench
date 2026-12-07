@@ -20,7 +20,7 @@ def main():
         for r in json.load(fh):
             if r["in_binary"]:
                 with open(os.path.join(src, r["file"]), "rb") as f:
-                    cands[r["name"]] = {"code": f.read()[r["start"]:r["end"]].decode()}
+                    cands[r.get("key", r["name"])] = {"code": f.read()[r["start"]:r["end"]].decode()}
     with open(out, "w", encoding="utf-8", newline="\n") as fh:
         json.dump(cands, fh, indent=1)
     print(f"wrote {len(cands)} original functions to {out}")

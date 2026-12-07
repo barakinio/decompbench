@@ -65,6 +65,10 @@ def declarator_name(node):
 # same length before parsing, so byte offsets into the real file stay exact.
 ATTR_MACROS = {
     "zlib": ["ZEXPORTVA", "ZEXPORT", "ZLIB_INTERNAL", "FAR", "local"],
+    # Storage/linkage macros in front of definitions, which tree-sitter cannot parse.
+    # l_noret is kept: it stands for the return type (void).
+    "lua": ["LUA_API", "LUALIB_API", "LUAMOD_API", "LUAI_FUNC", "LUAI_DDEF",
+            "l_sinline", "l_inline"],
 }
 
 
