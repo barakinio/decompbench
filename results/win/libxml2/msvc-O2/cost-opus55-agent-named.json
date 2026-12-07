@@ -1,0 +1,108 @@
+{
+ "label": "opus55-agent-named",
+ "task": "agent-named-s100-1",
+ "runner": "agent",
+ "condition": "named",
+ "project": "libxml2",
+ "config": "msvc-O2",
+ "sample": 100,
+ "seed": 1,
+ "decompiler": "ghidra",
+ "date": "2026-12-07",
+ "agent": {
+  "runs": [
+   {
+    "transcript": "agent-a8c9144c9f37877f0.jsonl",
+    "ids": null,
+    "models": {
+     "claude-opus-5-5": 44
+    },
+    "tool_uses": 35,
+    "tools": {
+     "Read": 1,
+     "Bash": 8,
+     "Write": 25,
+     "SubagentHandback": 1
+    },
+    "input_tokens": 26,
+    "output_tokens": 37675,
+    "cache_read_tokens": 926823,
+    "cache_write_tokens": 86812,
+    "total_tokens": 1051336,
+    "duration_ms": 359734,
+    "outside_task_folder": []
+   },
+   {
+    "transcript": "agent-aed7c74cd8fad08c0.jsonl",
+    "ids": null,
+    "models": {
+     "claude-opus-5-5": 25
+    },
+    "tool_uses": 14,
+    "tools": {
+     "Read": 1,
+     "Bash": 12,
+     "SubagentHandback": 1
+    },
+    "input_tokens": 24,
+    "output_tokens": 43112,
+    "cache_read_tokens": 909163,
+    "cache_write_tokens": 87280,
+    "total_tokens": 1039579,
+    "duration_ms": 409090,
+    "outside_task_folder": []
+   },
+   {
+    "transcript": "agent-ae7903215a1488fb6.jsonl",
+    "ids": null,
+    "models": {
+     "claude-opus-5-5": 20
+    },
+    "tool_uses": 12,
+    "tools": {
+     "Read": 1,
+     "Bash": 8,
+     "Write": 2,
+     "SubagentHandback": 1
+    },
+    "input_tokens": 24,
+    "output_tokens": 50086,
+    "cache_read_tokens": 882642,
+    "cache_write_tokens": 103140,
+    "total_tokens": 1035892,
+    "duration_ms": 485523,
+    "outside_task_folder": []
+   },
+   {
+    "transcript": "agent-abdb048f0bf382ffe.jsonl",
+    "ids": null,
+    "models": {
+     "claude-opus-5-5": 42
+    },
+    "tool_uses": 34,
+    "tools": {
+     "Read": 1,
+     "Bash": 7,
+     "Write": 25,
+     "SubagentHandback": 1
+    },
+    "input_tokens": 24,
+    "output_tokens": 44349,
+    "cache_read_tokens": 846178,
+    "cache_write_tokens": 92193,
+    "total_tokens": 982744,
+    "duration_ms": 425741,
+    "outside_task_folder": []
+   }
+  ],
+  "total_tokens": 4109551,
+  "tool_uses": 95,
+  "seconds": 1680.1,
+  "check_calls": null,
+  "check_ok": null,
+  "check_calls_per_id": null,
+  "check_note": "not attributable: the check log named only the task, which repeats across projects and configs"
+ },
+ "functions": 100,
+ "returned_code": 100
+}
