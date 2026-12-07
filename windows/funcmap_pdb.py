@@ -135,12 +135,18 @@ def main():
     problems = []
     # The PDB records a checksum of every source file it was built from.
     algos = {"SHA-256": hashlib.sha256, "MD5": hashlib.md5, "SHA1": hashlib.sha1}
+    # A file that defines no functions (lua's lctype.c: one data table) has no line info
+    # and so no checksum; that is expected, but only for such files.
+    no_funcs = [f for f in proj.lib_sources if not any(k[1] == f for k in srcs)]
+    if no_funcs:
+        print(f"  sources with no functions (data only): {', '.join(no_funcs)}")
     for f in proj.lib_sources:
         path = proj.path(f)
         rec = next((v for k, v in hashes.items()
                     if os.path.normcase(k) == os.path.normcase(path)), None)
         if rec is None:
-            problems.append(f"{f}: no checksum in the PDB")
+            if f not in no_funcs:
+                problems.append(f"{f}: no checksum in the PDB")
             continue
         with open(path, "rb") as fh:
             disk = algos[rec[0]](fh.read()).hexdigest()

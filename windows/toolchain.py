@@ -134,9 +134,9 @@ def link_dll_cmd(proj, objs, out_dir):
             "/PDB:" + os.path.join(out_dir, proj.pdb), *objs]
 
 
-def link_exe_cmd(objs, exe):
-    return [which("link.exe"), *LINK_COMMON, "/OUT:" + exe, "/PDB:" + exe[:-4] + ".pdb",
-            *objs]
+def link_exe_cmd(objs, exe, extra=()):
+    return [which("link.exe"), *LINK_COMMON, *extra, "/OUT:" + exe,
+            "/PDB:" + exe[:-4] + ".pdb", *objs]
 
 
 def driver_objs(proj, drv, base, lib_objs, implib):
