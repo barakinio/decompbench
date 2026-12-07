@@ -29,6 +29,17 @@ def norm(p):
     return p.lower().rstrip("/.")
 
 
+def strings(x):
+    if isinstance(x, str):
+        yield x
+    elif isinstance(x, dict):
+        for v in x.values():
+            yield from strings(v)
+    elif isinstance(x, list):
+        for v in x:
+            yield from strings(v)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("transcript")
@@ -64,10 +75,11 @@ def main():
                 if b.get("type") != "tool_use":
                     continue
                 tools[b.get("name")] += 1
-                text = json.dumps(b.get("input"))
-                # (paths of 4+ characters: "e:\n" inside quoted C code is not a path)
-                bad = sorted({p for p in PATH.findall(text)
-                              if len(norm(p)) > 4 and not norm(p).startswith(task)})
+                # scan the decoded strings (an escaped "\n" after a letter is no path);
+                # a subagent may read its own large tool result back from the harness
+                bad = sorted({p for t in strings(b.get("input")) for p in PATH.findall(t)
+                              if len(norm(p)) > 4 and not norm(p).startswith(task)
+                              and "/tool-results/" not in norm(p)})
                 if bad:
                     outside.append({"tool": b.get("name"), "paths": bad})
     t = [datetime.datetime.fromisoformat(x.replace("Z", "+00:00")) for x in times]
