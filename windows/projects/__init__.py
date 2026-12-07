@@ -42,6 +42,7 @@ class Project:
     lib_defines: list = field(default_factory=list)  # library objects only
     includes: list = field(default_factory=list)     # relative to src, or absolute
     def_file: str = None      # module-definition file for exports, relative to src
+    dll_libs: list = field(default_factory=list)     # system libraries the DLL links
 
     @property
     def src(self):
@@ -66,6 +67,28 @@ class Project:
 
     def test_cmd(self, build_dir, python):
         """Command that runs the whole test suite against build_dir (exit 0 = pass)."""
+        raise NotImplementedError
+
+    @property
+    def gen(self):
+        """Generated headers (config.h etc.), made once by fetch.py; config-independent."""
+        return os.path.join(WORK, self.name, "gen")
+
+    def generate(self):
+        """Make the generated headers in self.gen, if the project has any (fetch.py)."""
+
+    # Test units (run_units.py). prepare_run makes what all units of one test run share
+    # (returns a path or None); prepare_unit makes one unit's working directory.
+    def units(self, include_disabled=False):
+        raise NotImplementedError
+
+    def prepare_run(self, tmp):
+        return None
+
+    def prepare_unit(self, unit, tmp, shared=None):
+        raise NotImplementedError
+
+    def unit_argv(self, unit, build_dir, tmp):
         raise NotImplementedError
 
 

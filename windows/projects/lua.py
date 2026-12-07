@@ -51,7 +51,7 @@ class Lua(Project):
             files = re.findall(r"dofile\('([a-z0-9]+)\.lua'", fh.read())
         return [u for u in files if include_disabled or u not in DISABLED]
 
-    def prepare_unit(self, unit, tmp):
+    def prepare_unit(self, unit, tmp, shared=None):
         """Fresh copy of testes/ (the tests write files next to themselves)."""
         dst = os.path.join(tmp, "testes")
         shutil.copytree(os.path.join(self.src, "testes"), dst)
@@ -67,7 +67,7 @@ class Lua(Project):
                 fh.write(text[:a] + repl + text[b:])
         return dst
 
-    def unit_argv(self, unit, build_dir):
+    def unit_argv(self, unit, build_dir, tmp):
         return [os.path.join(build_dir, "lua.exe"), "-e", PRELUDE, unit + ".lua"]
 
 
