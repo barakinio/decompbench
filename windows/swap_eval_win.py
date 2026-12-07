@@ -24,6 +24,7 @@ Writes results/win/<project>/<config>/<label>.json
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -60,13 +61,40 @@ def evaluate(proj, config, rec, code, run_tests=True):
     return out
 
 
+def _closers(text):
+    """How many #endif lines in text close an #if that opened before it."""
+    depth = low = 0
+    for line in text.splitlines():
+        s = line.strip()
+        if re.match(r"#\s*if", s):
+            depth += 1
+        elif re.match(r"#\s*endif", s):
+            depth -= 1
+            low = min(low, depth)
+    return -low
+
+
+def splice(src, rec, code):
+    """The source file with the function's span replaced by the candidate.
+
+    A few definitions start inside a conditional, e.g. zlib's crc32_z and libxml2's
+    DllMain, whose header is the #else branch of an #ifdef: the span then holds that
+    conditional's #endif. A candidate (rightly) has no such line, so the missing #endif
+    lines are put back in front of it; the original's own text needs none.
+    """
+    orig = src[rec["start"]:rec["end"]].decode("utf-8", errors="replace")
+    missing = _closers(orig) - _closers(code)
+    fix = "#endif\n" * missing if missing > 0 else ""
+    return src[:rec["start"]] + (fix + code).encode() + src[rec["end"]:]
+
+
 def _build_and_test(proj, config, rec, code, run_tests, w, out):
     base = proj.work(config)
     with open(proj.path(rec["file"]), "rb") as fh:
         src = fh.read()
     cfile = os.path.join(w, os.path.basename(rec["file"]))
     with open(cfile, "wb") as fh:
-        fh.write(src[:rec["start"]] + code.encode() + src[rec["end"]:])
+        fh.write(splice(src, rec, code))
     obj = os.path.join(w, proj.obj(rec["file"]))
     rc, log = tc.run(tc.compile_cmd(config, proj, cfile, obj, extra=["/FI" + COMPAT]))
     if rc != 0:

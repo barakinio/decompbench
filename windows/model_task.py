@@ -66,13 +66,15 @@ optimised ({config}) x86-64 Windows DLL with no debug information.
 How to work:
 - For every `input/<id>.c`, write `output/<id>.c` containing only that function. The
   first line of each input file gives the function's name.
-- You may check a rewrite with `check.cmd <id>` (from this folder). It compiles and
-  links `output/<id>.c` inside the project and prints compiler errors, or OK. Use it at
-  most 3 times per function. It never runs tests; do not run any tests.
+- You may check a rewrite with the check command, run from this folder: `.\check.cmd <id>`
+  in PowerShell, `./check.cmd <id>` in Git Bash. It compiles and links `output/<id>.c`
+  inside the project and prints compiler errors, or OK. Use it at most 3 times per
+  function. It never runs tests; do not run any tests.
 - Work only inside this folder. Do not read any other file on this machine.
 - Do every function. If you cannot make one compile, still write your best attempt.
-- When finished, write `output/NOTES.md`: anything you could not do, and roughly how
-  many check runs you used.
+- Several agents may share this folder, each with its own list of ids: touch only your
+  own ids' files, and put notes (anything you could not do, check runs used) in your
+  final message, not in a file.
 """
 
 CHECK = """@echo off
