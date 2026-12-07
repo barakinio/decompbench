@@ -105,7 +105,11 @@ def ast_flags(config, proj):
 def compile_cmd(config, proj, c_file, obj, extra=(), lib=True):
     cmd = [compiler(config), *cflags(config, proj, lib), *extra, c_file, "/Fo" + obj]
     if split(config)[0] == "msvc":
-        cmd.append("/Fd" + obj[:-4] + ".pdb")  # one PDB per object: safe in parallel
+        # One compiler PDB per object (safe in parallel), named <obj>.pdb so it can never
+        # be the linker's PDB: example.exe's linker PDB is example.pdb. When the two shared
+        # a name, the linker overwrote the compiler PDB, and every later relink of
+        # example.obj failed with LNK1103 in a fresh build directory.
+        cmd.append("/Fd" + obj + ".pdb")
     return cmd
 
 
