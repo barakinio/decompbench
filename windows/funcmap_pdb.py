@@ -80,7 +80,26 @@ def line_blocks(pdb, modi):
     return blocks, hashes
 
 
-def pdb_functions(pdb, proj):
+def map_names(map_path):
+    """{rva: [symbol names]} from link.exe's /MAP file (public and static symbols).
+    The map gives "Rva+Base"; the base is its "Preferred load address"."""
+    out, base = {}, None
+    if not os.path.exists(map_path):
+        return out
+    with open(map_path, encoding="utf-8", errors="replace") as fh:
+        for line in fh:
+            b = re.match(r"\s*Preferred load address is ([0-9a-fA-F]+)", line)
+            if b:
+                base = int(b.group(1), 16)
+            m = re.match(r"\s*[0-9a-fA-F]{4}:[0-9a-fA-F]{8}\s+(\S+)\s+([0-9a-fA-F]{16})\s", line)
+            if m:
+                if base is None:
+                    raise SystemExit(f"{map_path}: no preferred load address before symbols")
+                out.setdefault(int(m.group(2), 16) - base, []).append(m.group(1))
+    return out
+
+
+def pdb_functions(pdb, proj, map_path=None):
     """Procedures in the project's library modules, split by where their code comes from.
 
     Returns ({(name, 'rel/file.c'): {addr, size}} for code from the module's own .c file,
@@ -95,9 +114,16 @@ def pdb_functions(pdb, proj):
         if base in by_obj:
             mods[int(m.group(1))] = by_obj[base]
     out, foreign, hashes = {}, [], {}
+    dups = {}
     for modi, cfile in sorted(mods.items()):
         blocks, h = line_blocks(pdb, modi)
-        hashes.update(h)
+        # cl.exe's /d1trimfile (toolchain.compile_cmd) also trims the source directory
+        # from the PDB's file names: a relative name is relative to the module's own .c
+        # file. The checksum check below still ties every such file to its contents.
+        here = os.path.dirname(proj.path(cfile))
+        absolute = lambda p: p if os.path.isabs(p) else os.path.join(here, p)  # noqa: E731
+        blocks = {k: absolute(v) for k, v in blocks.items()}
+        hashes.update({absolute(k): v for k, v in h.items()})
         text = pdbutil("--symbols", f"--modi={modi}", pdb)
         for m in re.finditer(r"S_[GL]PROC32(?:_ID)? \[size = \d+\] `([^`]*)`\s*\n\s*parent = "
                              r"\d+, end = \d+, addr = (\d+):(\d+), code size = (\d+)", text):
@@ -109,8 +135,25 @@ def pdb_functions(pdb, proj):
                 foreign.append((name, cfile, src))
                 continue
             key = (name, cfile)
-            assert key not in out, f"duplicate PDB procedure {key}"
-            out[key] = {"addr": sects[seg] + off, "size": size}
+            dups.setdefault(key, []).append({"addr": sects[seg] + off, "size": size})
+    # A name more than once in one file: compiler-made copies of one function (clang's
+    # function specialization, f.specialized.N), which the PDB lists under the plain
+    # name. The map's exact symbol names pick the original; the copies are recorded.
+    names = None
+    for key, procs in dups.items():
+        if len(procs) == 1:
+            out[key] = procs[0]
+            continue
+        if names is None:
+            names = map_names(map_path) if map_path else {}
+            if not names:
+                raise SystemExit(f"{key} appears {len(procs)} times in the PDB, and there "
+                                 "is no linker map to tell the copies apart")
+        orig = [p for p in procs if key[0] in names.get(p["addr"], [])]
+        if len(orig) != 1:
+            raise SystemExit(f"{key}: {len(procs)} copies in the PDB, {len(orig)} named "
+                             "exactly in the linker map")
+        out[key] = dict(orig[0], clones=sorted(p["addr"] for p in procs if p is not orig[0]))
     return out, foreign, hashes
 
 
@@ -123,7 +166,9 @@ def main():
     proj = projects.load(a.project)
     bdir = proj.work(a.config)
     out_path = a.out or os.path.join(bdir, "funcmap.json")
-    bins, foreign, hashes = pdb_functions(os.path.join(bdir, proj.pdb), proj)
+    bins, foreign, hashes = pdb_functions(
+        os.path.join(bdir, proj.pdb), proj,
+        os.path.join(bdir, os.path.splitext(proj.dll)[0] + ".map"))
     pe = pefile.PE(os.path.join(bdir, proj.dll), fast_load=False)
     exports = {e.name.decode(): e.address for e in pe.DIRECTORY_ENTRY_EXPORT.symbols if e.name}
 
