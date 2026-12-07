@@ -17,6 +17,10 @@ RESULTS = os.path.join(ROOT, "results", "win")
 NAMES = ["zlib", "lua", "libxml2"]
 
 
+class HarnessError(Exception):
+    """The test setup is broken (not the candidate): reported as FAIL harness."""
+
+
 @dataclass
 class Driver:
     """A test program built from the project's own sources."""
@@ -83,6 +87,10 @@ class Project:
         raise NotImplementedError
 
     def prepare_run(self, tmp):
+        return None
+
+    def check_run(self, shared):
+        """After all units: an error message if the shared test setup was changed."""
         return None
 
     def prepare_unit(self, unit, tmp, shared=None):

@@ -12,8 +12,9 @@ readline, docs and programs off; threads and tests on; zlib off (the default).
 import json
 import os
 import shutil
+import stat
 
-from projects import WORK, Driver, Project
+from projects import WORK, Driver, HarnessError, Project
 
 CMAKE_OPTIONS = {
     "BUILD_SHARED_LIBS": "ON", "LIBXML2_WITH_ICONV": "OFF", "LIBXML2_WITH_ICU": "OFF",
@@ -74,17 +75,61 @@ class Libxml2(Project):
             json.dump({"cmake_options": CMAKE_OPTIONS, "library_sources": lib}, fh,
                       indent=1)
         shutil.rmtree(b)
+        self.make_testdata()
+
+    # Test data: one persistent, read-only copy of test/ and result/, never the source
+    # tree (a wrong candidate can write anywhere relative to its working directory).
+    # Not a fresh copy per run: Windows scans new files on first use, which made every
+    # run ~7 s slower. Every run checks the copy is unchanged before and after.
+    @property
+    def testdata(self):
+        return os.path.join(WORK, self.name, "testdata")
+
+    def _snapshot(self):
+        snap = {}
+        for root, dirs, files in os.walk(self.testdata):
+            dirs.sort()
+            for f in sorted(files):
+                p = os.path.join(root, f)
+                st = os.stat(p)
+                snap[os.path.relpath(p, self.testdata)] = (st.st_size, st.st_mtime_ns,
+                                                           bool(st.st_mode & stat.S_IWRITE))
+        return snap
+
+    def make_testdata(self):
+        if os.path.isdir(self.testdata):
+            for root, _, files in os.walk(self.testdata):
+                for f in files:
+                    os.chmod(os.path.join(root, f), stat.S_IWRITE | stat.S_IREAD)
+            shutil.rmtree(self.testdata)
+        for sub in ("test", "result"):
+            shutil.copytree(os.path.join(self.src, sub), os.path.join(self.testdata, sub))
+        for root, _, files in os.walk(self.testdata):
+            for f in files:
+                os.chmod(os.path.join(root, f), stat.S_IREAD)
+        with open(self.testdata + ".json", "w", encoding="utf-8", newline="\n") as fh:
+            json.dump(self._snapshot(), fh)
+
+    def _check_testdata(self):
+        with open(self.testdata + ".json", encoding="utf-8") as fh:
+            want = {k: tuple(v) for k, v in json.load(fh).items()}
+        have = self._snapshot()
+        if have != want:
+            diff = sorted(set(have.items()) ^ set(want.items()))[:3]
+            return f"libxml2 test data changed (run fetch.py libxml2 to restore): {diff}"
+        return None
 
     def units(self, include_disabled=False):
         return [t for t in TESTS if include_disabled or t not in DISABLED]
 
     def prepare_run(self, tmp):
-        """One copy of the test data per test run, never the source tree: a wrong
-        candidate can write anywhere relative to its working directory."""
-        d = os.path.join(tmp, "data")
-        for sub in ("test", "result"):
-            shutil.copytree(os.path.join(self.src, sub), os.path.join(d, sub))
-        return d
+        err = self._check_testdata()
+        if err:
+            raise HarnessError(err)
+        return self.testdata
+
+    def check_run(self, shared):
+        return self._check_testdata()
 
     def prepare_unit(self, unit, tmp, shared=None):
         return shared
