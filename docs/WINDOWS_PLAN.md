@@ -396,6 +396,15 @@ project and config. Ghidra's analysis timeout is raised for the larger DLLs, and
 runtime is recorded. The controls of section 3, plus the checks of 6.4, must pass
 before any result counts.
 
+Repeatability (measured, `windows/ghidra_stability.py`, 4 runs per variant): Ghidra
+12.2 is not fully deterministic. Functions whose code differed between runs, with and
+without Function ID: zlib 0 at every config; Lua 13/12 (msvc-Od), 11/9 (O1), 7/7 (O2),
+13/11 (clangcl-Od), 2/2 (clangcl-O2); libxml2 5/5 at msvc-O1, 0 elsewhere. Only the code
+varies, never names; the differences are parameter types and register arguments, mostly
+floating point (e.g. `lua_arith((longlong)param_1, ...)` in one run only), which
+suggests analysis order. Scores use the main run; the unstable functions are listed in
+`results/win/<project>/<config>/ghidra-stability.json` and reported with the results.
+
 ### 6.6 Cost (to be measured before the full runs)
 
 Per project and config: base build time, a swap's recompile+relink time (libxml2's

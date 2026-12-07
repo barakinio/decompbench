@@ -1,0 +1,118 @@
+{
+ "ghidra": {
+  "runs": 4,
+  "functions": 1129,
+  "unstable": [
+   "arith",
+   "ccall",
+   "constfolding",
+   "luaK_posfix",
+   "luaK_prefix",
+   "luaL_optnumber",
+   "luaO_arith",
+   "luaO_rawarith",
+   "luaV_execute",
+   "lua_arith",
+   "math_atan",
+   "resume",
+   "unroll"
+  ],
+  "fields": {
+   "arith": [
+    "code"
+   ],
+   "ccall": [
+    "code"
+   ],
+   "constfolding": [
+    "code"
+   ],
+   "luaK_posfix": [
+    "code"
+   ],
+   "luaK_prefix": [
+    "code"
+   ],
+   "luaL_optnumber": [
+    "code"
+   ],
+   "luaO_arith": [
+    "code"
+   ],
+   "luaO_rawarith": [
+    "code"
+   ],
+   "luaV_execute": [
+    "code"
+   ],
+   "lua_arith": [
+    "code"
+   ],
+   "math_atan": [
+    "code"
+   ],
+   "resume": [
+    "code"
+   ],
+   "unroll": [
+    "code"
+   ]
+  }
+ },
+ "ghidra-nofid": {
+  "runs": 4,
+  "functions": 1129,
+  "unstable": [
+   "ccall",
+   "constfolding",
+   "luaK_posfix",
+   "luaK_prefix",
+   "luaL_optnumber",
+   "luaO_arith",
+   "luaO_rawarith",
+   "luaV_execute",
+   "lua_arith",
+   "math_atan",
+   "resume",
+   "unroll"
+  ],
+  "fields": {
+   "ccall": [
+    "code"
+   ],
+   "constfolding": [
+    "code"
+   ],
+   "luaK_posfix": [
+    "code"
+   ],
+   "luaK_prefix": [
+    "code"
+   ],
+   "luaL_optnumber": [
+    "code"
+   ],
+   "luaO_arith": [
+    "code"
+   ],
+   "luaO_rawarith": [
+    "code"
+   ],
+   "luaV_execute": [
+    "code"
+   ],
+   "lua_arith": [
+    "code"
+   ],
+   "math_atan": [
+    "code"
+   ],
+   "resume": [
+    "code"
+   ],
+   "unroll": [
+    "code"
+   ]
+  }
+ }
+}
