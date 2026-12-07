@@ -281,7 +281,10 @@ def collect(a):
     for ident, key in tm["ids"].items():
         code = codes.get(ident)
         if code is not None and tm["condition"] == "blind":
-            code = rename(code, ident, recs[key]["name"])
+            # every neutral id: the function's own and calls to other sampled functions
+            code = re.sub(r"\bfunc_\d{3}\b",
+                          lambda m: recs[tm["ids"][m.group(0)]]["name"]
+                          if m.group(0) in tm["ids"] else m.group(0), code)
         cands[key] = {"code": code}
     cost["functions"] = len(cands)
     cost["returned_code"] = sum(1 for c in cands.values() if c["code"])
