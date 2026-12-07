@@ -38,59 +38,73 @@ TEST = os.path.join(tc.ROOT, "scripts", "zlib_test.py")
 TRAP = b" __debugbreak(); "
 
 
+def scrub(text, w):
+    """Remove local paths from tool output before it goes into a (published) result."""
+    for path, tag in ((w, "<work>"), (tc.ROOT, "<repo>"),
+                      (os.path.expanduser("~"), "<home>")):
+        for variant in {path, path.lower(), path.replace("\\", "/")}:
+            text = text.replace(variant, tag)
+    return text
+
+
 def evaluate(config, rec, code, run_tests=True):
     """Build with one function replaced; return the tier 1 and tier 2 outcome."""
-    base = os.path.join(tc.WORK, config)
     out = {"name": rec["name"], "compiles": False, "links": False, "tests_pass": False,
            "error": None}
     if code is None:
         out["error"] = "no candidate code"
         return out
     with tempfile.TemporaryDirectory(prefix="swap-") as w:
-        with open(os.path.join(tc.SRC, rec["file"]), "rb") as fh:
-            src = fh.read()
-        cfile = os.path.join(w, rec["file"])
-        with open(cfile, "wb") as fh:
-            fh.write(src[:rec["start"]] + code.encode() + src[rec["end"]:])
-        obj = cfile[:-2] + ".obj"
-        rc, log = tc.run(tc.compile_cmd(config, cfile, obj, extra=["/FI" + COMPAT]))
+        _build_and_test(config, rec, code, run_tests, w, out)
+    return out
+
+
+def _build_and_test(config, rec, code, run_tests, w, out):
+    base = os.path.join(tc.WORK, config)
+    with open(os.path.join(tc.SRC, rec["file"]), "rb") as fh:
+        src = fh.read()
+    cfile = os.path.join(w, rec["file"])
+    with open(cfile, "wb") as fh:
+        fh.write(src[:rec["start"]] + code.encode() + src[rec["end"]:])
+    obj = cfile[:-2] + ".obj"
+    rc, log = tc.run(tc.compile_cmd(config, cfile, obj, extra=["/FI" + COMPAT]))
+    if rc != 0:
+        out["error"] = "compile: " + scrub(log, w)[-2000:]
+        return out
+    out["compiles"] = True
+    objs = [obj if f + ".c" == rec["file"] else os.path.join(base, f + ".obj")
+            for f in tc.LIBSRC]
+    rc, log = tc.run(tc.link_dll_cmd(objs, w))
+    if rc != 0:
+        out["error"] = "link: " + scrub(log, w)[-2000:]
+        return out
+    for t in ("example", "minigzip"):
+        rc, log = tc.run(tc.link_exe_cmd(
+            [os.path.join(base, t + ".obj"), os.path.join(base, "dllcheck.obj"),
+             os.path.join(w, tc.IMPLIB)], os.path.join(w, t + ".exe")))
         if rc != 0:
-            out["error"] = "compile: " + log[-2000:]
+            out["error"] = "link driver: " + scrub(log, w)[-2000:]
             return out
-        out["compiles"] = True
-        objs = [obj if f + ".c" == rec["file"] else os.path.join(base, f + ".obj")
-                for f in tc.LIBSRC]
-        rc, log = tc.run(tc.link_dll_cmd(objs, w))
-        if rc != 0:
-            out["error"] = "link: " + log[-2000:]
-            return out
-        for t in ("example", "minigzip"):
-            rc, log = tc.run(tc.link_exe_cmd(
-                [os.path.join(base, t + ".obj"), os.path.join(base, "dllcheck.obj"),
-                 os.path.join(w, tc.IMPLIB)], os.path.join(w, t + ".exe")))
-            if rc != 0:
-                out["error"] = "link driver: " + log[-2000:]
-                return out
-        rc, log = tc.run(tc.link_exe_cmd([os.path.join(base, "infcover.obj"), *objs],
-                                         os.path.join(w, "infcover.exe")))
-        if rc != 0:
-            out["error"] = "link infcover: " + log[-2000:]
-            return out
-        out["links"] = True
-        if not run_tests:
-            return out
-        try:
-            p = subprocess.run([sys.executable, TEST, w, "--expect-dll",
-                                os.path.join(w, tc.DLL)], capture_output=True, text=True,
-                               timeout=300)
-            rc, log = p.returncode, p.stdout + p.stderr
-        except subprocess.TimeoutExpired:
-            rc, log = 1, "test suite timed out"
-        out["tests_pass"] = rc == 0
-        if rc != 0:
-            # A wrong DLL is a harness failure, not a candidate failure: say so plainly.
-            out["error"] = ("harness: " if "FAIL harness:" in log else "tests failed: ") \
-                + log[-1500:]
+    rc, log = tc.run(tc.link_exe_cmd([os.path.join(base, "infcover.obj"), *objs],
+                                     os.path.join(w, "infcover.exe")))
+    if rc != 0:
+        out["error"] = "link infcover: " + scrub(log, w)[-2000:]
+        return out
+    out["links"] = True
+    if not run_tests:
+        return out
+    try:
+        p = subprocess.run([sys.executable, TEST, w, "--expect-dll",
+                            os.path.join(w, tc.DLL)], capture_output=True, text=True,
+                           timeout=300)
+        rc, log = p.returncode, p.stdout + p.stderr
+    except subprocess.TimeoutExpired:
+        rc, log = 1, "test suite timed out"
+    out["tests_pass"] = rc == 0
+    if rc != 0:
+        # A wrong DLL is a harness failure, not a candidate failure: say so plainly.
+        out["error"] = ("harness: " if "FAIL harness:" in log else "tests failed: ") \
+            + scrub(log, w)[-1500:]
     return out
 
 
