@@ -345,8 +345,16 @@ checksums, PDB = export table, PDB subset of AST, AST subset of PDB at Od, and n
 Running the whole suite after every swap does not scale: at about a minute per run,
 2,700 functions would take about 45 hours per config per candidate set.
 
-- **Units.** Lua: each `testes/*.lua` file run alone with `_port` and `_soft` set (the
-  suite's own switches for portable, shorter runs). libxml2: each of `runtest`'s 63
+- **Units.** Lua: each file that `testes/all.lua` runs (28; not `heavy.lua`, which is
+  outside the suite), run alone with `_port` set (the suite's switch for portable runs)
+  and a fixed random seed. As built: `_soft` is left off, because the long tests add only
+  ~3 s to the whole suite (about 4 s at O2). Two Windows adjustments, both in
+  `windows/projects/lua.py`: `files.lua`'s "testing flush" block, which needs
+  `/dev/full` even with `_port`, is cut from the unit's copy of the test file; and
+  `lua.exe` is linked with an 8 MB stack (Linux's default), without which `cstack.lua`
+  overflows Windows' 1 MB stack at Od before Lua's own C-call limit. `api`, `code` and
+  `memerr` need Lua's internal test library and only check start-up; `main` is
+  skipped by `_port`. libxml2: each of `runtest`'s 63
   groups (it takes a group name as an argument), plus `testchar`, `testdict`,
   `testparser`, `testrecurse`, `testcatalog` and `testapi` as whole units. `runsuite`
   and `runxmlconf` are used only if their data is in the repository; nothing is
