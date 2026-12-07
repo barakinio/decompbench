@@ -49,8 +49,10 @@ def main():
     ap.add_argument("--timeout", type=int, default=60, help="per-function decompile limit")
     ap.add_argument("--no-function-id", action="store_true",
                     help="also turn off Function ID; writes dec-ghidra-nofid.*")
+    ap.add_argument("--suffix", default="",
+                    help="appended to the output names, e.g. -run2 (repeatability runs)")
     a = ap.parse_args()
-    tag = "ghidra-nofid" if a.no_function_id else "ghidra"
+    tag = ("ghidra-nofid" if a.no_function_id else "ghidra") + a.suffix
     project = projects.load(a.project)
     bdir = project.work(a.config)
     sdir = os.path.join(bdir, "stripped")
