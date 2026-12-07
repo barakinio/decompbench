@@ -1,0 +1,58 @@
+{
+ "ghidra": {
+  "runs": 4,
+  "functions": 2515,
+  "unstable": [
+   "xmlCtxtSetOptions",
+   "xmlCtxtUseOptions",
+   "xmlTextReaderSetup",
+   "xmlXIncludeLoadTxt",
+   "xmlXIncludeParseFile"
+  ],
+  "fields": {
+   "xmlCtxtSetOptions": [
+    "code"
+   ],
+   "xmlCtxtUseOptions": [
+    "code"
+   ],
+   "xmlTextReaderSetup": [
+    "code"
+   ],
+   "xmlXIncludeLoadTxt": [
+    "code"
+   ],
+   "xmlXIncludeParseFile": [
+    "code"
+   ]
+  }
+ },
+ "ghidra-nofid": {
+  "runs": 4,
+  "functions": 2515,
+  "unstable": [
+   "xmlCtxtSetOptions",
+   "xmlCtxtUseOptions",
+   "xmlTextReaderSetup",
+   "xmlXIncludeLoadTxt",
+   "xmlXIncludeParseFile"
+  ],
+  "fields": {
+   "xmlCtxtSetOptions": [
+    "code"
+   ],
+   "xmlCtxtUseOptions": [
+    "code"
+   ],
+   "xmlTextReaderSetup": [
+    "code"
+   ],
+   "xmlXIncludeLoadTxt": [
+    "code"
+   ],
+   "xmlXIncludeParseFile": [
+    "code"
+   ]
+  }
+ }
+}

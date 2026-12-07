@@ -1,0 +1,74 @@
+{
+ "ghidra": {
+  "runs": 4,
+  "functions": 774,
+  "unstable": [
+   "arith",
+   "constfolding",
+   "luaK_posfix",
+   "luaK_prefix",
+   "luaO_arith",
+   "luaO_rawarith",
+   "lua_arith"
+  ],
+  "fields": {
+   "arith": [
+    "code"
+   ],
+   "constfolding": [
+    "code"
+   ],
+   "luaK_posfix": [
+    "code"
+   ],
+   "luaK_prefix": [
+    "code"
+   ],
+   "luaO_arith": [
+    "code"
+   ],
+   "luaO_rawarith": [
+    "code"
+   ],
+   "lua_arith": [
+    "code"
+   ]
+  }
+ },
+ "ghidra-nofid": {
+  "runs": 4,
+  "functions": 774,
+  "unstable": [
+   "arith",
+   "constfolding",
+   "luaK_posfix",
+   "luaK_prefix",
+   "luaO_arith",
+   "luaO_rawarith",
+   "lua_arith"
+  ],
+  "fields": {
+   "arith": [
+    "code"
+   ],
+   "constfolding": [
+    "code"
+   ],
+   "luaK_posfix": [
+    "code"
+   ],
+   "luaK_prefix": [
+    "code"
+   ],
+   "luaO_arith": [
+    "code"
+   ],
+   "luaO_rawarith": [
+    "code"
+   ],
+   "lua_arith": [
+    "code"
+   ]
+  }
+ }
+}
