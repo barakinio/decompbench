@@ -28,16 +28,16 @@ def no_crash_dialogs():
     ctypes.windll.kernel32.SetErrorMode(0x0001 | 0x0002 | 0x8000)
 
 
-def run_unit(proj, unit, build_dir, timeout):
+def run_unit(proj, unit, build_dir, timeout, shared=None):
     """Run one unit; return {name, ok, seconds, detail}."""
     expect = os.path.normcase(os.path.realpath(os.path.join(build_dir, proj.dll)))
     with tempfile.TemporaryDirectory(prefix="unit-") as t:
-        cwd = proj.prepare_unit(unit, t)
+        cwd = proj.prepare_unit(unit, t, shared)
         report = os.path.join(t, "dll-report.txt")
         env = dict(os.environ, DECOMPBENCH_DLL_REPORT=report)
         t0 = time.time()
         try:
-            p = subprocess.run(proj.unit_argv(unit, build_dir), cwd=cwd, env=env,
+            p = subprocess.run(proj.unit_argv(unit, build_dir, t), cwd=cwd, env=env,
                                timeout=timeout, capture_output=True, text=True,
                                encoding="utf-8", errors="replace", stdin=subprocess.DEVNULL)
             rc, out = p.returncode, p.stdout + p.stderr
@@ -83,7 +83,9 @@ def main():
         units = want
     no_crash_dialogs()
     build = os.path.realpath(a.build_dir)
-    results = [run_unit(proj, u, build, a.timeout) for u in units]
+    with tempfile.TemporaryDirectory(prefix="run-") as rt:
+        shared = proj.prepare_run(rt)
+        results = [run_unit(proj, u, build, a.timeout, shared) for u in units]
     if a.report:
         with open(a.report, "w", encoding="utf-8", newline="\n") as fh:
             json.dump(results, fh, indent=1)

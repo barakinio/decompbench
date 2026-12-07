@@ -35,6 +35,7 @@ def main():
     crlf = [f for f in proj.lib_sources if b"\r" in open(proj.path(f), "rb").read()]
     if crlf:
         sys.exit(f"{proj.name}: CR bytes in {crlf[:5]}")
+    proj.generate()
     print(f"{proj.name}: {proj.src} at {head}" + (f" ({proj.tag})" if proj.tag else ""))
 
 
