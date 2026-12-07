@@ -1,0 +1,702 @@
+[
+ {
+  "name": "LEnum",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lvm.c\n<work>\\lvm.c(522): error C2061: syntax error: identifier 'FUN_18001c7a0'\n<work>\\lvm.c(522): error C2059: syntax error: ';'\n<work>\\lvm.c(522): error C2059: syntax error: '<parameter-list>'\n"
+ },
+ {
+  "name": "adjustlocalvars",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlparser.obj : error LNK2019: unresolved external symbol FUN_180010bd0 referenced in function FUN_180012810\nlparser.obj : error LNK2019: unresolved external symbol FUN_18000c150 referenced in function FUN_180012810\nlparser.obj : error LNK2019: unresolved external symbol FUN_180013600 referenced in function FUN_180012810\nlparser.obj : error LNK2019: unresolved external symbol adjustlocalvars referenced in function body\n<work>\\lua55.dll : fatal error LNK1120: 4 unresolved externals\n"
+ },
+ {
+  "name": "atomic2gen",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlgc.obj : error LNK2019: unresolved external symbol FUN_18000d9f0 referenced in function FUN_18000b5b0\nlgc.obj : error LNK2019: unresolved external symbol FUN_18000bd80 referenced in function FUN_18000b5b0\nlgc.obj : error LNK2019: unresolved external symbol atomic2gen referenced in function checkmajorminor\n<work>\\lua55.dll : fatal error LNK1120: 3 unresolved externals\n"
+ },
+ {
+  "name": "auxresume",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lcorolib.c\n<work>\\lcorolib.c(39): error C2065: 'undefined7': undeclared identifier\n<work>\\lcorolib.c(39): error C2146: syntax error: missing ';' before identifier 'extraout_var'\n<work>\\lcorolib.c(39): error C2065: 'extraout_var': undeclared identifier\n<work>\\lcorolib.c(49): error C2065: 'extraout_var': undeclared identifier\n"
+ },
+ {
+  "name": "auxstatus",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lcorolib.c\n<work>\\lcorolib.c(137): error C2065: 'undefined7': undeclared identifier\n<work>\\lcorolib.c(137): error C2146: syntax error: missing ';' before identifier 'extraout_var'\n<work>\\lcorolib.c(137): error C2065: 'extraout_var': undeclared identifier\n<work>\\lcorolib.c(144): error C2065: 'DAT_18003e040': undeclared identifier\n<work>\\lcorolib.c(150): error C2065: 'extraout_var': undeclared identifier\n"
+ },
+ {
+  "name": "basicgetobjname",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: ldebug.c\n<work>\\ldebug.c(536): error C2065: 'DAT_180033550': undeclared identifier\n<work>\\ldebug.c(572): error C2065: 'DAT_180033550': undeclared identifier\n<work>\\ldebug.c(609): error C2065: 'DAT_180032514': undeclared identifier\n"
+ },
+ {
+  "name": "block",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlparser.obj : error LNK2019: unresolved external symbol FUN_180016540 referenced in function FUN_180012ae0\nlparser.obj : error LNK2019: unresolved external symbol FUN_180014580 referenced in function FUN_180012ae0\nlparser.obj : error LNK2019: unresolved external symbol block referenced in function forbody\n<work>\\lua55.dll : fatal error LNK1120: 3 unresolved externals\n"
+ },
+ {
+  "name": "byteoffset",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lutf8lib.c\n<work>\\lutf8lib.c(199): error C2197: 'lua_Integer luaL_checkinteger(lua_State *,int)': too many arguments for call\n<work>\\lutf8lib.c(199): error C2197: 'lua_Integer luaL_checkinteger(lua_State *,int)': too many arguments for call\n<work>\\lutf8lib.c(205): error C2440: 'type cast': cannot convert from 'char *' to 'double'\n<work>\\lutf8lib.c(205): error C2197: 'lua_Integer luaL_optinteger(lua_State *,int,lua_Integer)': too many arguments for call\n<work>\\lutf8lib.c(214): error C2197: 'int luaL_argerror(lua_State *,int,const char *)': too many arguments for call\n<work>\\lutf8lib.c(271): error C2440: 'type cast': cannot convert from 'char *' to 'double'\n<work>\\lutf8lib.c(326): error C2065: 'byteoffset': undeclared identifier\n<work>\\lutf8lib.c(325): error C2099: initializer is not a constant\n"
+ },
+ {
+  "name": "checkcontrol",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lauxlib.c\n<work>\\lauxlib.c(1107): error C2065: 'code': undeclared identifier\n<work>\\lauxlib.c(1107): error C2065: 'pcVar2': undeclared identifier\n<work>\\lauxlib.c(1114): error C2065: 'pcVar2': undeclared identifier\n<work>\\lauxlib.c(1114): error C2065: 'code': undeclared identifier\n<work>\\lauxlib.c(1114): error C2059: syntax error: ')'\n<work>\\lauxlib.c(1121): error C2065: 'pcVar2': undeclared identifier\n<work>\\lauxlib.c(1121): error C2065: 'FUN_180023c00': undeclared identifier\n<work>\\lauxlib.c(1123): error C2065: 'pcVar2': undeclared identifier\n"
+ },
+ {
+  "name": "correctgraylist",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lgc.c\n<work>\\lgc.c(1262): error C2065: 'true': undeclared identifier\n"
+ },
+ {
+  "name": "dumpFunction",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: ldump.c\n<work>\\ldump.c(284): error C2224: left of '._0_1_' must have struct/union type\n<work>\\ldump.c(285): error C2065: 'code': undeclared identifier\n<work>\\ldump.c(285): error C2059: syntax error: ')'\n<work>\\ldump.c(289): error C2224: left of '._0_1_' must have struct/union type\n<work>\\ldump.c(291): error C2065: 'code': undeclared identifier\n<work>\\ldump.c(291): error C2059: syntax error: ')'\n<work>\\ldump.c(294): error C2224: left of '._1_7_' must have struct/union type\n<work>\\ldump.c(296): error C2065: 'code': undeclared identifier\n<work>\\ldump.c(296): error C2059: syntax error: ')'\n<work>\\ldump.c(302): error C2224: left of '._1_7_' must have struct/union type\n<work>\\ldump.c(318): error C2065: 'code': undeclared identifier\n<work>\\ldump.c(318): error C2059: syntax error: ')'\n<work>\\ldump.c(328): error C2065: 'code': undeclared identifier\n<work>\\ldump.c(328): error C2059: syntax error: ')'\n<work>\\ldump.c(346): error C2224: left of '._1_7_' must have struct/union type\n<work>\\ldump.c(348): error C2065: 'code': undeclared identifier\n<work>\\ldump.c(348): error C2059: syntax error: ')'\n<work>\\ldump.c(369): error C2065: 'code': undeclared identifier\n<work>\\ldump.c(369): error C2059: syntax error: ')'\n<work>\\ldump.c(394): error C2224: left of '._0_1_' must have struct/union type\n<work>\\ldump.c(395): error C2065: 'code': undeclared identifier\n<work>\\ldump.c(395): error C2059: syntax error: ')'\n<work>\\ldump.c(399): error C2224: left of '._0_1_' must have struct/union type\n<work>\\ldump.c(401): error C2065: 'code': undeclared identifier\n<work>\\ldump.c(401): error C2059: syntax error: ')'\n<work>\\ldump.c(404): error C2224: left of '._1_7_' must have struct/union type\n<work>\\ldump.c(407): error C2065: 'code': undeclared identifier\n<work>\\ldump.c(407): error C2059: syntax error: ')'\n<work>\\ldump.c(412): error C2224: left of '._1_7_' must have struct/union type\n"
+ },
+ {
+  "name": "errorlimit",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlparser.obj : error LNK2019: unresolved external symbol FUN_180011570 referenced in function FUN_180013600\nlparser.obj : error LNK2019: unresolved external symbol FUN_18000f9d0 referenced in function FUN_180013600\nlparser.obj : error LNK2019: unresolved external symbol errorlimit referenced in function adjustlocalvars\n<work>\\lua55.dll : fatal error LNK1120: 3 unresolved externals\n"
+ },
+ {
+  "name": "f_gc",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: liolib.c\n<work>\\liolib.c(238): error C2065: 'code': undeclared identifier\n<work>\\liolib.c(238): error C2065: 'pcVar1': undeclared identifier\n<work>\\liolib.c(245): error C2065: 'pcVar1': undeclared identifier\n<work>\\liolib.c(245): error C2065: 'code': undeclared identifier\n<work>\\liolib.c(245): error C2059: syntax error: ')'\n<work>\\liolib.c(247): error C2065: 'pcVar1': undeclared identifier\n<work>\\liolib.c(247): error C2100: you cannot dereference an operand of type 'int'\n<work>\\liolib.c(247): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\liolib.c(803): error C2065: 'f_gc': undeclared identifier\n<work>\\liolib.c(804): error C2065: 'f_gc': undeclared identifier\n<work>\\liolib.c(801): error C2099: initializer is not a constant\n"
+ },
+ {
+  "name": "f_luaopen",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lstate.c\n<work>\\lstate.c(410): error C2065: 'f_luaopen': undeclared identifier\n"
+ },
+ {
+  "name": "f_tostring",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: liolib.c\n<work>\\liolib.c(800): error C2065: 'f_tostring': undeclared identifier\n<work>\\liolib.c(796): error C2099: initializer is not a constant\n"
+ },
+ {
+  "name": "formatvarinfo",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: ldebug.c\n<work>\\ldebug.c(722): error C2065: 'DAT_180032510': undeclared identifier\n"
+ },
+ {
+  "name": "freeexp",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlcode.obj : error LNK2019: unresolved external symbol FUN_1800149e0 referenced in function FUN_180003f90\nlcode.obj : error LNK2019: unresolved external symbol freeexp referenced in function codeconcat\n<work>\\lua55.dll : fatal error LNK1120: 2 unresolved externals\n"
+ },
+ {
+  "name": "get2digits",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlstrlib.obj : error LNK2019: unresolved external symbol get2digits referenced in function str_format\n<work>\\lua55.dll : fatal error LNK1120: 1 unresolved externals\n"
+ },
+ {
+  "name": "io_input",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: liolib.c\n<work>\\liolib.c(782): error C2065: 'io_input': undeclared identifier\n<work>\\liolib.c(779): error C2099: initializer is not a constant\n"
+ },
+ {
+  "name": "io_type",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: liolib.c\n<work>\\liolib.c(169): error C2197: 'void luaL_checkany(lua_State *,int)': too many arguments for call\n<work>\\liolib.c(169): error C2197: 'void luaL_checkany(lua_State *,int)': too many arguments for call\n<work>\\liolib.c(774): error C2065: 'io_type': undeclared identifier\n<work>\\liolib.c(764): error C2099: initializer is not a constant\n"
+ },
+ {
+  "name": "leaveblock",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lparser.c\n<work>\\lparser.c(754): error C2065: 'code': undeclared identifier\n<work>\\lparser.c(754): error C2065: 'pcVar6': undeclared identifier\n<work>\\lparser.c(806): error C2065: 'pcVar6': undeclared identifier\n<work>\\lparser.c(806): error C2065: 'code': undeclared identifier\n<work>\\lparser.c(806): error C2059: syntax error: ')'\n<work>\\lparser.c(807): error C2065: 'pcVar6': undeclared identifier\n<work>\\lparser.c(807): error C2100: you cannot dereference an operand of type 'int'\n<work>\\lparser.c(807): error C2064: term does not evaluate to a function taking 0 arguments\n"
+ },
+ {
+  "name": "ll_searchpath",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: loadlib.c\n<work>\\loadlib.c(702): error C2065: 'll_searchpath': undeclared identifier\n<work>\\loadlib.c(700): error C2099: initializer is not a constant\n"
+ },
+ {
+  "name": "luaB_costatus",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lcorolib.c\n<work>\\lcorolib.c(156): error C2065: 'undefined7': undeclared identifier\n<work>\\lcorolib.c(156): error C2146: syntax error: missing ';' before identifier 'extraout_var'\n<work>\\lcorolib.c(156): error C2065: 'extraout_var': undeclared identifier\n<work>\\lcorolib.c(160): error C2440: 'function': cannot convert from 'double' to 'const char *'\n<work>\\lcorolib.c(163): error C2065: 'PTR_s_running_180036580': undeclared identifier\n<work>\\lcorolib.c(163): error C2065: 'extraout_var': undeclared identifier\n<work>\\lcorolib.c(224): error C2065: 'luaB_costatus': undeclared identifier\n<work>\\lcorolib.c(220): error C2099: initializer is not a constant\n"
+ },
+ {
+  "name": "luaB_loadfile",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lbaselib.c\n<work>\\lbaselib.c(369): error C2197: 'int luaL_argerror(lua_State *,int,const char *)': too many arguments for call\n<work>\\lbaselib.c(373): error C2197: 'int luaL_loadfilex(lua_State *,const char *,const char *)': too many arguments for call\n<work>\\lbaselib.c(540): error C2065: 'luaB_loadfile': undeclared identifier\n<work>\\lbaselib.c(533): error C2099: initializer is not a constant\n"
+ },
+ {
+  "name": "luaB_pcall",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lbaselib.c\n<work>\\lbaselib.c(481): error C2065: 'undefined7': undeclared identifier\n<work>\\lbaselib.c(481): error C2146: syntax error: missing ';' before identifier 'extraout_var'\n<work>\\lbaselib.c(481): error C2065: 'extraout_var': undeclared identifier\n<work>\\lbaselib.c(483): error C2197: 'void luaL_checkany(lua_State *,int)': too many arguments for call\n<work>\\lbaselib.c(483): error C2197: 'void luaL_checkany(lua_State *,int)': too many arguments for call\n<work>\\lbaselib.c(488): error C2065: 'extraout_var': undeclared identifier\n<work>\\lbaselib.c(535): error C2065: 'luaB_pcall': undeclared identifier\n<work>\\lbaselib.c(524): error C2099: initializer is not a constant\n"
+ },
+ {
+  "name": "luaB_rawget",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lbaselib.c\n<work>\\lbaselib.c(176): error C2197: 'void luaL_checkany(lua_State *,int)': too many arguments for call\n<work>\\lbaselib.c(176): error C2197: 'void luaL_checkany(lua_State *,int)': too many arguments for call\n<work>\\lbaselib.c(533): error C2065: 'luaB_rawget': undeclared identifier\n<work>\\lbaselib.c(517): error C2099: initializer is not a constant\n"
+ },
+ {
+  "name": "luaB_type",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lbaselib.c\n<work>\\lbaselib.c(269): error C2197: 'int luaL_argerror(lua_State *,int,const char *)': too many arguments for call\n<work>\\lbaselib.c(542): error C2065: 'luaB_type': undeclared identifier\n<work>\\lbaselib.c(520): error C2099: initializer is not a constant\n"
+ },
+ {
+  "name": "luaB_xpcall",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lbaselib.c\n<work>\\lbaselib.c(496): error C2065: 'undefined7': undeclared identifier\n<work>\\lbaselib.c(496): error C2146: syntax error: missing ';' before identifier 'extraout_var'\n<work>\\lbaselib.c(496): error C2065: 'extraout_var': undeclared identifier\n<work>\\lbaselib.c(504): error C2065: 'extraout_var': undeclared identifier\n<work>\\lbaselib.c(546): error C2065: 'luaB_xpcall': undeclared identifier\n<work>\\lbaselib.c(523): error C2099: initializer is not a constant\n"
+ },
+ {
+  "name": "luaB_yieldable",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lcorolib.c\n<work>\\lcorolib.c(166): error C2065: 'bool': undeclared identifier\n<work>\\lcorolib.c(166): error C2146: syntax error: missing ';' before identifier 'bVar1'\n<work>\\lcorolib.c(166): error C2065: 'bVar1': undeclared identifier\n<work>\\lcorolib.c(169): error C2065: 'undefined7': undeclared identifier\n<work>\\lcorolib.c(169): error C2146: syntax error: missing ';' before identifier 'extraout_var'\n<work>\\lcorolib.c(169): error C2065: 'extraout_var': undeclared identifier\n<work>\\lcorolib.c(178): error C2440: 'function': cannot convert from 'double' to 'const char *'\n<work>\\lcorolib.c(181): error C2065: 'bVar1': undeclared identifier\n<work>\\lcorolib.c(182): error C2065: 'extraout_var': undeclared identifier\n<work>\\lcorolib.c(182): error C2065: 'bVar1': undeclared identifier\n<work>\\lcorolib.c(234): error C2065: 'luaB_yieldable': undeclared identifier\n<work>\\lcorolib.c(227): error C2099: initializer is not a constant\n"
+ },
+ {
+  "name": "luaC_runtilstate",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lgc.c\n<work>\\lgc.c(1803): error C2065: 'true': undeclared identifier\n"
+ },
+ {
+  "name": "luaD_precall",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nldo.obj : error LNK2019: unresolved external symbol luaD_precall referenced in function ccall\nlvm.obj : error LNK2001: unresolved external symbol luaD_precall\nldo.obj : error LNK2019: unresolved external symbol FUN_180009bf0 referenced in function FUN_180008ed0\nldo.obj : error LNK2019: unresolved external symbol FUN_180009650 referenced in function FUN_180008ed0\nldo.obj : error LNK2019: unresolved external symbol FUN_180009ec0 referenced in function FUN_180008ed0\nldo.obj : error LNK2019: unresolved external symbol FUN_180008940 referenced in function FUN_180008ed0\nldo.obj : error LNK2019: unresolved external symbol FUN_1800078a0 referenced in function FUN_180008ed0\nldo.obj : error LNK2019: unresolved external symbol FUN_180017150 referenced in function FUN_180008ed0\n<work>\\lua55.dll : fatal error LNK1120: 7 unresolved externals\n"
+ },
+ {
+  "name": "luaE_freethread",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlgc.obj : error LNK2019: unresolved external symbol luaE_freethread referenced in function deletelist\nlstate.obj : error LNK2019: unresolved external symbol FUN_18000ada0 referenced in function FUN_1800171e0\nlstate.obj : error LNK2019: unresolved external symbol FUN_180017090 referenced in function FUN_1800171e0\nlstate.obj : error LNK2019: unresolved external symbol FUN_180010ba0 referenced in function FUN_1800171e0\n<work>\\lua55.dll : fatal error LNK1120: 4 unresolved externals\n"
+ },
+ {
+  "name": "luaF_protosize",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlgc.obj : error LNK2019: unresolved external symbol luaF_protosize referenced in function objsize\n<work>\\lua55.dll : fatal error LNK1120: 1 unresolved externals\n"
+ },
+ {
+  "name": "luaG_errormsg",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlapi.obj : error LNK2019: unresolved external symbol luaG_errormsg referenced in function lua_error\nldebug.obj : error LNK2001: unresolved external symbol luaG_errormsg\nldebug.obj : error LNK2019: unresolved external symbol FUN_1800087b0 referenced in function FUN_1800074c0\nldebug.obj : error LNK2019: unresolved external symbol FUN_180018230 referenced in function FUN_1800074c0\nldebug.obj : error LNK2019: unresolved external symbol FUN_180009890 referenced in function FUN_1800074c0\n<work>\\lua55.dll : fatal error LNK1120: 4 unresolved externals\n"
+ },
+ {
+  "name": "luaG_tointerror",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: ldebug.c\n<work>\\ldebug.c(814): error C2440: 'type cast': cannot convert from 'undefined *' to 'double'\n"
+ },
+ {
+  "name": "luaH_get",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: ltable.c\n<work>\\ltable.c(1030): error C2065: 'DAT_1800339c0': undeclared identifier\n"
+ },
+ {
+  "name": "luaH_new",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: ltable.c\n<work>\\ltable.c(804): error C2065: 'int3': undeclared identifier\n<work>\\ltable.c(804): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\ltable.c(808): error C2065: 'DAT_1800339a8': undeclared identifier\n"
+ },
+ {
+  "name": "luaH_setint",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlundump.obj : error LNK2001: unresolved external symbol luaH_setint\nlapi.obj : error LNK2001: unresolved external symbol luaH_setint\nldebug.obj : error LNK2001: unresolved external symbol luaH_setint\nlstate.obj : error LNK2001: unresolved external symbol luaH_setint\nltm.obj : error LNK2001: unresolved external symbol luaH_setint\nltable.obj : error LNK2019: unresolved external symbol SUB84 referenced in function FUN_180019cd0\nltable.obj : error LNK2019: unresolved external symbol FUN_1800187f0 referenced in function FUN_180019cd0\nltable.obj : error LNK2019: unresolved external symbol FUN_1800188b0 referenced in function FUN_180019cd0\nltable.obj : error LNK2019: unresolved external symbol FUN_18001a100 referenced in function FUN_180019cd0\n<work>\\lua55.dll : fatal error LNK1120: 5 unresolved externals\n"
+ },
+ {
+  "name": "luaK_exp2nextreg",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlcode.obj : error LNK2019: unresolved external symbol luaK_exp2nextreg referenced in function luaK_exp2anyreg\nlparser.obj : error LNK2001: unresolved external symbol luaK_exp2nextreg\nlcode.obj : error LNK2019: unresolved external symbol FUN_180004480 referenced in function FUN_180004ae0\nlcode.obj : error LNK2019: unresolved external symbol FUN_1800149e0 referenced in function FUN_180004ae0\nlcode.obj : error LNK2019: unresolved external symbol FUN_1800149c0 referenced in function FUN_180004ae0\nlcode.obj : error LNK2019: unresolved external symbol FUN_180003c50 referenced in function FUN_180004ae0\n<work>\\lua55.dll : fatal error LNK1120: 5 unresolved externals\n"
+ },
+ {
+  "name": "luaK_patchlist",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlcode.obj : error LNK2019: unresolved external symbol luaK_patchlist referenced in function exp2reg\nlparser.obj : error LNK2001: unresolved external symbol luaK_patchlist\nlcode.obj : error LNK2019: unresolved external symbol FUN_1800065e0 referenced in function FUN_180005800\n<work>\\lua55.dll : fatal error LNK1120: 2 unresolved externals\n"
+ },
+ {
+  "name": "luaL_callmeta",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lauxlib.c\n<work>\\lauxlib.c(914): error C2371: 'luaL_callmeta': redefinition; different basic types\n<repo>\\third_party\\lua\\lauxlib.h(51): note: see declaration of 'luaL_callmeta'\n"
+ },
+ {
+  "name": "luaL_checknumber",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lauxlib.c\n<work>\\lauxlib.c(438): error C2440: 'type cast': cannot convert from 'undefined *' to 'double'\n<work>\\lauxlib.c(438): error C2440: 'function': cannot convert from 'double' to 'const char *'\n"
+ },
+ {
+  "name": "luaL_checkudata",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lauxlib.c\n<work>\\lauxlib.c(352): error C2040: 'luaL_checkudata': 'longlong (longlong,uint,char *)' differs in levels of indirection from 'void *(lua_State *,int,const char *)'\n<work>\\lauxlib.c(360): error C2440: 'type cast': cannot convert from 'char *' to 'double'\n<work>\\lauxlib.c(360): error C2440: 'function': cannot convert from 'double' to 'const char *'\n"
+ },
+ {
+  "name": "luaL_getmetafield",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lauxlib.c\n<work>\\lauxlib.c(898): error C2371: 'luaL_getmetafield': redefinition; different basic types\n<repo>\\third_party\\lua\\lauxlib.h(50): note: see declaration of 'luaL_getmetafield'\n<work>\\lauxlib.c(903): error C2065: 'undefined7': undeclared identifier\n<work>\\lauxlib.c(903): error C2146: syntax error: missing ';' before identifier 'extraout_var'\n<work>\\lauxlib.c(903): error C2065: 'extraout_var': undeclared identifier\n<work>\\lauxlib.c(914): error C2065: 'extraout_var': undeclared identifier\n<work>\\lauxlib.c(921): error C2065: 'extraout_var': undeclared identifier\n"
+ },
+ {
+  "name": "luaL_gsub",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lauxlib.c\n<work>\\lauxlib.c(1055): error C2040: 'luaL_gsub': 'void (longlong,char *,char *,char *)' differs in levels of indirection from 'const char *(lua_State *,const char *,const char *,const char *)'\n<work>\\lauxlib.c(1067): error C2065: 'DAT_18003e040': undeclared identifier\n"
+ },
+ {
+  "name": "luaL_optinteger",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lauxlib.c\n<work>\\lauxlib.c(471): error C2197: 'lua_Integer luaL_checkinteger(lua_State *,int)': too many arguments for call\n<work>\\lauxlib.c(471): error C2197: 'lua_Integer luaL_checkinteger(lua_State *,int)': too many arguments for call\n"
+ },
+ {
+  "name": "luaL_prepbuffsize",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lauxlib.c\n<work>\\lauxlib.c(606): error C2040: 'luaL_prepbuffsize': 'void (longlong *,ulonglong)' differs in levels of indirection from 'char *(luaL_Buffer *,size_t)'\n"
+ },
+ {
+  "name": "luaL_pushresult",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlauxlib.obj : error LNK2019: unresolved external symbol FUN_180023a00 referenced in function luaL_pushresult\n<work>\\lua55.dll : fatal error LNK1120: 1 unresolved externals\n"
+ },
+ {
+  "name": "luaL_unref",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "luaO_ceillog2",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lobject.c\n<work>\\lobject.c(48): error C2065: 'int7': undeclared identifier\n<work>\\lobject.c(48): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\lobject.c(48): error C2065: 'DAT_1800333e0': undeclared identifier\n"
+ },
+ {
+  "name": "luaO_codeparam",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lobject.c\n<work>\\lobject.c(73): error C2065: 'int7': undeclared identifier\n<work>\\lobject.c(73): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\lobject.c(83): error C2065: 'DAT_1800333e0': undeclared identifier\n<work>\\lobject.c(84): error C2065: 'int3': undeclared identifier\n<work>\\lobject.c(84): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\lobject.c(85): error C2065: 'DAT_1800333e0': undeclared identifier\n"
+ },
+ {
+  "name": "luaO_tostring",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lobject.c\n<work>\\lobject.c(476): error C2065: 'DAT_18003e040': undeclared identifier\n"
+ },
+ {
+  "name": "luaS_newlstr",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lstring.c\n<work>\\lstring.c(265): error C2065: 'int7': undeclared identifier\n<work>\\lstring.c(265): error C2064: term does not evaluate to a function taking 0 arguments\n"
+ },
+ {
+  "name": "luaS_sizelngstr",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlgc.obj : error LNK2019: unresolved external symbol luaS_sizelngstr referenced in function deletelist\nlstring.obj : error LNK2001: unresolved external symbol luaS_sizelngstr\n<work>\\lua55.dll : fatal error LNK1120: 1 unresolved externals\n"
+ },
+ {
+  "name": "luaT_adjustvarargs",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nltm.obj : error LNK2019: unresolved external symbol FUN_180008980 referenced in function FUN_18001a9a0\nltm.obj : error LNK2019: unresolved external symbol FUN_180019190 referenced in function FUN_18001a9a0\nltm.obj : error LNK2019: unresolved external symbol FUN_180019790 referenced in function FUN_18001a9a0\nltm.obj : error LNK2019: unresolved external symbol FUN_180018040 referenced in function FUN_18001a9a0\nltm.obj : error LNK2019: unresolved external symbol FUN_180019ab0 referenced in function FUN_18001a9a0\nltm.obj : error LNK2019: unresolved external symbol FUN_180019cd0 referenced in function FUN_18001a9a0\nltm.obj : error LNK2019: unresolved external symbol FUN_18000c8b0 referenced in function FUN_18001a9a0\nlvm.obj : error LNK2019: unresolved external symbol luaT_adjustvarargs referenced in function luaV_execute\n<work>\\lua55.dll : fatal error LNK1120: 8 unresolved externals\n"
+ },
+ {
+  "name": "luaT_getvararg",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nltm.obj : error LNK2019: unresolved external symbol FUN_180021080 referenced in function FUN_18001ae60\nltm.obj : error LNK2019: unresolved external symbol SUB84 referenced in function FUN_18001ae60\nlvm.obj : error LNK2019: unresolved external symbol luaT_getvararg referenced in function luaV_execute\n<work>\\lua55.dll : fatal error LNK1120: 3 unresolved externals\n"
+ },
+ {
+  "name": "luaT_trybinTM",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlobject.obj : error LNK2019: unresolved external symbol luaT_trybinTM referenced in function luaO_arith\nltm.obj : error LNK2001: unresolved external symbol luaT_trybinTM\nlvm.obj : error LNK2001: unresolved external symbol luaT_trybinTM\nltm.obj : error LNK2019: unresolved external symbol FUN_18001a820 referenced in function FUN_18001b1f0\nltm.obj : error LNK2019: unresolved external symbol FUN_180007820 referenced in function FUN_18001b1f0\nltm.obj : error LNK2019: unresolved external symbol FUN_180007940 referenced in function FUN_18001b1f0\n<work>\\lua55.dll : fatal error LNK1120: 4 unresolved externals\n"
+ },
+ {
+  "name": "luaV_finishget",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lvm.c\n<work>\\lvm.c(343): error C2440: 'type cast': cannot convert from 'undefined8 *' to 'double'\n<work>\\lvm.c(346): error C2065: 'true': undeclared identifier\n"
+ },
+ {
+  "name": "luaV_tointeger",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lvm.c\n<work>\\lvm.c(166): error C2065: 'bool': undeclared identifier\n<work>\\lvm.c(166): error C2146: syntax error: missing ';' before identifier 'bVar6'\n<work>\\lvm.c(166): error C2065: 'bVar6': undeclared identifier\n<work>\\lvm.c(178): error C2065: 'bVar6': undeclared identifier\n<work>\\lvm.c(181): error C2065: 'bVar6': undeclared identifier\n<work>\\lvm.c(181): error C2065: 'false': undeclared identifier\n<work>\\lvm.c(184): error C2065: 'bVar6': undeclared identifier\n"
+ },
+ {
+  "name": "luaX_init",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: llex.c\n<work>\\llex.c(84): error C2065: 'DAT_180032cc4': undeclared identifier\n<work>\\llex.c(87): error C2065: 'PTR_DAT_180032fe0': undeclared identifier\n"
+ },
+ {
+  "name": "luaY_nvarstack",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlcode.obj : error LNK2019: unresolved external symbol luaY_nvarstack referenced in function codeconcat\nlparser.obj : error LNK2001: unresolved external symbol luaY_nvarstack\n<work>\\lua55.dll : fatal error LNK1120: 1 unresolved externals\n"
+ },
+ {
+  "name": "lua_atpanic",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lapi.c\n<work>\\lapi.c(143): error C2373: 'lua_atpanic': redefinition; different type modifiers\n<repo>\\third_party\\lua\\lua.h(168): note: see declaration of 'lua_atpanic'\n"
+ },
+ {
+  "name": "lua_checkstack",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lapi.c\n<work>\\lapi.c(110): error C2371: 'lua_checkstack': redefinition; different basic types\n<repo>\\third_party\\lua\\lua.h(183): note: see declaration of 'lua_checkstack'\n"
+ },
+ {
+  "name": "lua_copy",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlapi.obj : error LNK2019: unresolved external symbol FUN_180001200 referenced in function lua_copy\nlapi.obj : error LNK2019: unresolved external symbol FUN_18000c150 referenced in function lua_copy\n<work>\\lua55.dll : fatal error LNK1120: 2 unresolved externals\n"
+ },
+ {
+  "name": "lua_gc",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lapi.c\n<work>\\lapi.c(1172): error C2371: 'lua_gc': redefinition; different basic types\n<repo>\\third_party\\lua\\lua.h(360): note: see declaration of 'lua_gc'\n"
+ },
+ {
+  "name": "lua_getallocf",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lapi.c\n<work>\\lapi.c(1326): error C2373: 'lua_getallocf': redefinition; different type modifiers\n<repo>\\third_party\\lua\\lua.h(378): note: see declaration of 'lua_getallocf'\n"
+ },
+ {
+  "name": "lua_gethookmask",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "lua_getinfo",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: ldebug.c\n<work>\\ldebug.c(396): error C2371: 'lua_getinfo': redefinition; different basic types\n<repo>\\third_party\\lua\\lua.h(471): note: see declaration of 'lua_getinfo'\n<work>\\ldebug.c(539): error C2065: 'DAT_180032c98': undeclared identifier\n<work>\\ldebug.c(540): error C2065: 'DAT_180032ca0': undeclared identifier\n<work>\\ldebug.c(567): error C2065: 'DAT_180032cb0': undeclared identifier\n<work>\\ldebug.c(572): error C2065: 'DAT_180032ca8': undeclared identifier\n<work>\\ldebug.c(597): error C2065: 'DAT_180032510': undeclared identifier\n<work>\\ldebug.c(604): error C2065: 'DAT_180032510': undeclared identifier\n<work>\\ldebug.c(637): error C2065: 'bool': undeclared identifier\n<work>\\ldebug.c(637): error C2059: syntax error: ')'\n<work>\\ldebug.c(649): error C2065: 'true': undeclared identifier\n"
+ },
+ {
+  "name": "lua_getiuservalue",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlapi.obj : error LNK2019: unresolved external symbol FUN_180001200 referenced in function lua_getiuservalue\n<work>\\lua55.dll : fatal error LNK1120: 1 unresolved externals\n"
+ },
+ {
+  "name": "lua_len",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlapi.obj : error LNK2019: unresolved external symbol FUN_180001200 referenced in function lua_len\nlapi.obj : error LNK2019: unresolved external symbol FUN_180020e80 referenced in function lua_len\n<work>\\lua55.dll : fatal error LNK1120: 2 unresolved externals\n"
+ },
+ {
+  "name": "lua_numbertocstring",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlapi.obj : error LNK2019: unresolved external symbol FUN_180001200 referenced in function lua_numbertocstring\nlapi.obj : error LNK2019: unresolved external symbol FUN_180012280 referenced in function lua_numbertocstring\n<work>\\lua55.dll : fatal error LNK1120: 2 unresolved externals\n"
+ },
+ {
+  "name": "lua_pushvfstring",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lapi.c\n<work>\\lapi.c(588): error C2040: 'lua_pushvfstring': 'longlong (longlong,byte *,double *,ulonglong)' differs in levels of indirection from 'const char *(lua_State *,const char *,va_list)'\n"
+ },
+ {
+  "name": "lua_rawseti",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlapi.obj : error LNK2019: unresolved external symbol FUN_180001200 referenced in function lua_rawseti\nlapi.obj : error LNK2019: unresolved external symbol FUN_180019cd0 referenced in function lua_rawseti\nlapi.obj : error LNK2019: unresolved external symbol FUN_18000c1c0 referenced in function lua_rawseti\n<work>\\lua55.dll : fatal error LNK1120: 3 unresolved externals\n"
+ },
+ {
+  "name": "lua_setfield",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlapi.obj : error LNK2019: unresolved external symbol FUN_180001200 referenced in function lua_setfield\nlapi.obj : error LNK2019: unresolved external symbol FUN_180001130 referenced in function lua_setfield\n<work>\\lua55.dll : fatal error LNK1120: 2 unresolved externals\n"
+ },
+ {
+  "name": "lua_seti",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlapi.obj : error LNK2019: unresolved external symbol FUN_180001200 referenced in function lua_seti\nlapi.obj : error LNK2019: unresolved external symbol FUN_180019550 referenced in function lua_seti\nlapi.obj : error LNK2019: unresolved external symbol FUN_18000c1c0 referenced in function lua_seti\nlapi.obj : error LNK2019: unresolved external symbol FUN_180020ab0 referenced in function lua_seti\n<work>\\lua55.dll : fatal error LNK1120: 4 unresolved externals\n"
+ },
+ {
+  "name": "lua_toclose",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlapi.obj : error LNK2019: unresolved external symbol FUN_18000b160 referenced in function lua_toclose\n<work>\\lua55.dll : fatal error LNK1120: 1 unresolved externals\n"
+ },
+ {
+  "name": "lua_upvaluejoin",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lapi.c\n<work>\\lapi.c(1482): error C2065: 'DAT_180032508': undeclared identifier\n<work>\\lapi.c(1485): error C2065: 'DAT_180032508': undeclared identifier\n"
+ },
+ {
+  "name": "luaopen_math",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lmathlib.c\n<work>\\lmathlib.c(753): error C2371: 'luaopen_math': redefinition; different basic types\n<repo>\\third_party\\lua\\lualib.h(39): note: see declaration of 'luaopen_math'\n<work>\\lmathlib.c(761): error C2065: 'DAT_180032528': undeclared identifier\n<work>\\lmathlib.c(761): error C2197: 'void luaL_checkversion_(lua_State *,lua_Number,size_t)': too many arguments for call\n<work>\\lmathlib.c(763): error C2065: 'PTR_DAT_180035000': undeclared identifier\n<work>\\lmathlib.c(763): error C2197: 'void luaL_setfuncs(lua_State *,const luaL_Reg *,int)': too many arguments for call\n<work>\\lmathlib.c(764): error C2065: 'DAT_180035310': undeclared identifier\n<work>\\lmathlib.c(766): error C2065: 'DAT_180035328': undeclared identifier\n<work>\\lmathlib.c(773): error C2198: 'unsigned int luaL_makeseed(lua_State *)': too few arguments for call\n<work>\\lmathlib.c(777): error C2065: 'PTR_s_random_180034fd0': undeclared identifier\n<work>\\lmathlib.c(777): error C2197: 'void luaL_setfuncs(lua_State *,const luaL_Reg *,int)': too many arguments for call\n"
+ },
+ {
+  "name": "luaopen_package",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: loadlib.c\n<work>\\loadlib.c(725): error C2371: 'luaopen_package': redefinition; different basic types\n<repo>\\third_party\\lua\\lualib.h(22): note: see declaration of 'luaopen_package'\n<work>\\loadlib.c(737): error C2065: 'DAT_180032528': undeclared identifier\n<work>\\loadlib.c(737): error C2197: 'void luaL_checkversion_(lua_State *,lua_Number,size_t)': too many arguments for call\n<work>\\loadlib.c(739): error C2065: 'PTR_s_loadlib_1800361c0': undeclared identifier\n<work>\\loadlib.c(739): error C2197: 'void luaL_setfuncs(lua_State *,const luaL_Reg *,int)': too many arguments for call\n<work>\\loadlib.c(742): error C2065: 'PTR_FUN_180036260': undeclared identifier\n<work>\\loadlib.c(749): error C2065: 'PTR_FUN_180036268': undeclared identifier\n<work>\\loadlib.c(750): error C2065: 'PTR_FUN_180036268': undeclared identifier\n<work>\\loadlib.c(768): error C2065: 'PTR_s_require_180036240': undeclared identifier\n<work>\\loadlib.c(768): error C2197: 'void luaL_setfuncs(lua_State *,const luaL_Reg *,int)': too many arguments for call\n"
+ },
+ {
+  "name": "luaopen_table",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: ltablib.c\n<work>\\ltablib.c(426): error C2371: 'luaopen_table': redefinition; different basic types\n<repo>\\third_party\\lua\\lualib.h(51): note: see declaration of 'luaopen_table'\n<work>\\ltablib.c(430): error C2065: 'DAT_180032528': undeclared identifier\n<work>\\ltablib.c(430): error C2197: 'void luaL_checkversion_(lua_State *,lua_Number,size_t)': too many arguments for call\n<work>\\ltablib.c(432): error C2065: 'PTR_s_concat_180035690': undeclared identifier\n<work>\\ltablib.c(432): error C2197: 'void luaL_setfuncs(lua_State *,const luaL_Reg *,int)': too many arguments for call\n"
+ },
+ {
+  "name": "mainpositionTV",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: ltable.c\n<work>\\ltable.c(227): error C2065: '_DAT_180033a28': undeclared identifier\n<work>\\ltable.c(228): error C2065: 'DAT_180033a38': undeclared identifier\n<work>\\ltable.c(228): error C2065: 'DAT_180033a30': undeclared identifier\n"
+ },
+ {
+  "name": "math_floor",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lmathlib.c\n<work>\\lmathlib.c(106): error C2065: 'bool': undeclared identifier\n<work>\\lmathlib.c(106): error C2146: syntax error: missing ';' before identifier 'bVar1'\n<work>\\lmathlib.c(106): error C2065: 'bVar1': undeclared identifier\n<work>\\lmathlib.c(107): error C2065: 'undefined7': undeclared identifier\n<work>\\lmathlib.c(107): error C2146: syntax error: missing ';' before identifier 'extraout_var'\n<work>\\lmathlib.c(107): error C2065: 'extraout_var': undeclared identifier\n<work>\\lmathlib.c(110): error C2065: 'bVar1': undeclared identifier\n<work>\\lmathlib.c(111): error C2065: 'extraout_var': undeclared identifier\n<work>\\lmathlib.c(111): error C2065: 'bVar1': undeclared identifier\n<work>\\lmathlib.c(117): error C2065: 'DAT_180033a38': undeclared identifier\n<work>\\lmathlib.c(117): error C2065: 'DAT_180033a30': undeclared identifier\n<work>\\lmathlib.c(731): error C2065: 'math_floor': undeclared identifier\n<work>\\lmathlib.c(721): error C2099: initializer is not a constant\n"
+ },
+ {
+  "name": "math_modf",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lmathlib.c\n<work>\\lmathlib.c(151): error C2065: 'bool': undeclared identifier\n<work>\\lmathlib.c(151): error C2146: syntax error: missing ';' before identifier 'bVar2'\n<work>\\lmathlib.c(151): error C2065: 'bVar2': undeclared identifier\n<work>\\lmathlib.c(152): error C2065: 'undefined7': undeclared identifier\n<work>\\lmathlib.c(152): error C2146: syntax error: missing ';' before identifier 'extraout_var'\n<work>\\lmathlib.c(152): error C2065: 'extraout_var': undeclared identifier\n<work>\\lmathlib.c(156): error C2065: 'bVar2': undeclared identifier\n<work>\\lmathlib.c(157): error C2065: 'extraout_var': undeclared identifier\n<work>\\lmathlib.c(157): error C2065: 'bVar2': undeclared identifier\n<work>\\lmathlib.c(166): error C2065: 'DAT_180033a38': undeclared identifier\n<work>\\lmathlib.c(166): error C2065: 'DAT_180033a30': undeclared identifier\n<work>\\lmathlib.c(748): error C2065: 'math_modf': undeclared identifier\n<work>\\lmathlib.c(730): error C2099: initializer is not a constant\n"
+ },
+ {
+  "name": "newlabelentry",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlparser.obj : error LNK2019: unresolved external symbol FUN_180010bd0 referenced in function FUN_180014e30\nlparser.obj : error LNK2019: unresolved external symbol newlabelentry referenced in function breakstat\n<work>\\lua55.dll : fatal error LNK1120: 2 unresolved externals\n"
+ },
+ {
+  "name": "os_rename",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: loslib.c\n<work>\\loslib.c(178): error C2440: 'function': cannot convert from 'double' to 'const char *'\n<work>\\loslib.c(430): error C2065: 'os_rename': undeclared identifier\n<work>\\loslib.c(422): error C2099: initializer is not a constant\n"
+ },
+ {
+  "name": "precallC",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: ldo.c\n<work>\\ldo.c(692): error C2065: 'code': undeclared identifier\n<work>\\ldo.c(692): error C2059: syntax error: ')'\n"
+ },
+ {
+  "name": "propagateall",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlgc.obj : error LNK2019: unresolved external symbol FUN_18000c0c0 referenced in function FUN_18000cf90\nlgc.obj : error LNK2019: unresolved external symbol FUN_18000e4f0 referenced in function FUN_18000cf90\nlgc.obj : error LNK2019: unresolved external symbol FUN_18000d3c0 referenced in function FUN_18000cf90\nlgc.obj : error LNK2019: unresolved external symbol FUN_18000e700 referenced in function FUN_18000cf90\nlgc.obj : error LNK2019: unresolved external symbol FUN_18000e3c0 referenced in function FUN_18000cf90\nlgc.obj : error LNK2019: unresolved external symbol propagateall referenced in function atomic\n<work>\\lua55.dll : fatal error LNK1120: 6 unresolved externals\n"
+ },
+ {
+  "name": "read_string",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: llex.c\n<work>\\llex.c(427): error C2065: 'DAT_18003e040': undeclared identifier\n<work>\\llex.c(524): error C2065: 'DAT_180032b51': undeclared identifier\n<work>\\llex.c(547): error C2065: 'DAT_180032b51': undeclared identifier\n<work>\\llex.c(667): error C2065: 'DAT_180032b51': undeclared identifier\n<work>\\llex.c(687): error C2065: 'DAT_180032b51': undeclared identifier\n<work>\\llex.c(728): error C2065: 'true': undeclared identifier\n"
+ },
+ {
+  "name": "readutf8esc",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: llex.c\n<work>\\llex.c(411): error C2065: 'true': undeclared identifier\n<work>\\llex.c(439): error C2065: 'DAT_180032b51': undeclared identifier\n"
+ },
+ {
+  "name": "removevalues",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lcode.c\n<work>\\lcode.c(301): error C2065: 'DAT_180033550': undeclared identifier\n<work>\\lcode.c(311): error C2065: 'true': undeclared identifier\n"
+ },
+ {
+  "name": "restassign",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lparser.c\n<work>\\lparser.c(1578): error C2440: 'type cast': cannot convert from 'int *' to 'double'\n<work>\\lparser.c(1606): error C2224: left of '._4_4_' must have struct/union type\n"
+ },
+ {
+  "name": "retstat",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlparser.obj : error LNK2019: unresolved external symbol FUN_1800165e0 referenced in function FUN_1800155b0\nlparser.obj : error LNK2019: unresolved external symbol FUN_18000f8c0 referenced in function FUN_1800155b0\nlparser.obj : error LNK2019: unresolved external symbol FUN_180004ae0 referenced in function FUN_1800155b0\nlparser.obj : error LNK2019: unresolved external symbol FUN_1800062b0 referenced in function FUN_1800155b0\nlparser.obj : error LNK2019: unresolved external symbol FUN_180004960 referenced in function FUN_1800155b0\nlparser.obj : error LNK2019: unresolved external symbol FUN_180005fd0 referenced in function FUN_1800155b0\nlparser.obj : error LNK2019: unresolved external symbol retstat referenced in function statement\n<work>\\lua55.dll : fatal error LNK1120: 7 unresolved externals\n"
+ },
+ {
+  "name": "setnodevector",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: ltable.c\n<work>\\ltable.c(616): error C2065: 'DAT_1800339a8': undeclared identifier\n"
+ },
+ {
+  "name": "setseed",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlmathlib.obj : error LNK2019: unresolved external symbol setseed referenced in function math_randomseed\n<work>\\lua55.dll : fatal error LNK1120: 1 unresolved externals\n"
+ },
+ {
+  "name": "sort_comp",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nltablib.obj : error LNK2019: unresolved external symbol sort_comp referenced in function auxsort\n<work>\\lua55.dll : fatal error LNK1120: 1 unresolved externals\n"
+ },
+ {
+  "name": "sweep2old",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: lgc.c\n<work>\\lgc.c(1204): error C2065: 'code': undeclared identifier\n<work>\\lgc.c(1204): error C2059: syntax error: ')'\n"
+ },
+ {
+  "name": "tinsert",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: ltablib.c\n<work>\\ltablib.c(82): error C2065: 'undefined7': undeclared identifier\n<work>\\ltablib.c(82): error C2146: syntax error: missing ';' before identifier 'extraout_var'\n<work>\\ltablib.c(82): error C2065: 'extraout_var': undeclared identifier\n<work>\\ltablib.c(83): error C2065: 'undefined7': undeclared identifier\n<work>\\ltablib.c(83): error C2146: syntax error: missing ';' before identifier 'extraout_var_00'\n<work>\\ltablib.c(83): error C2065: 'extraout_var_00': undeclared identifier\n<work>\\ltablib.c(84): error C2065: 'undefined7': undeclared identifier\n<work>\\ltablib.c(84): error C2146: syntax error: missing ';' before identifier 'extraout_var_01'\n<work>\\ltablib.c(84): error C2065: 'extraout_var_01': undeclared identifier\n<work>\\ltablib.c(96): error C2065: 'extraout_var': undeclared identifier\n<work>\\ltablib.c(100): error C2065: 'extraout_var_00': undeclared identifier\n<work>\\ltablib.c(105): error C2065: 'extraout_var_01': undeclared identifier\n<work>\\ltablib.c(116): error C2197: 'lua_Integer luaL_len(lua_State *,int)': too many arguments for call\n<work>\\ltablib.c(116): error C2197: 'lua_Integer luaL_len(lua_State *,int)': too many arguments for call\n<work>\\ltablib.c(124): error C2197: 'lua_Integer luaL_checkinteger(lua_State *,int)': too many arguments for call\n<work>\\ltablib.c(124): error C2197: 'lua_Integer luaL_checkinteger(lua_State *,int)': too many arguments for call\n<work>\\ltablib.c(127): error C2197: 'int luaL_argerror(lua_State *,int,const char *)': too many arguments for call\n<work>\\ltablib.c(453): error C2065: 'tinsert': undeclared identifier\n<work>\\ltablib.c(450): error C2099: initializer is not a constant\n"
+ },
+ {
+  "name": "traverseproto",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\lua55.lib and object <work>\\lua55.exp\nlgc.obj : error LNK2019: unresolved external symbol FUN_18000d3c0 referenced in function FUN_18000e3c0\nlgc.obj : error LNK2019: unresolved external symbol traverseproto referenced in function propagateall\n<work>\\lua55.dll : fatal error LNK1120: 2 unresolved externals\n"
+ },
+ {
+  "name": "txtToken",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: llex.c\n<work>\\llex.c(110): error C2065: 'DAT_180033238': undeclared identifier\n<work>\\llex.c(116): error C2065: 'DAT_180033238': undeclared identifier\n<work>\\llex.c(117): error C2065: 'PTR_s_ERRNNIL_1800327e0': undeclared identifier\n<work>\\llex.c(122): error C2065: 'DAT_180032b51': undeclared identifier\n<work>\\llex.c(127): error C2065: 'DAT_180033224': undeclared identifier\n"
+ },
+ {
+  "name": "varinfo",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: ldebug.c\n<work>\\ldebug.c(754): error C2065: 'DAT_180032514': undeclared identifier\n<work>\\ldebug.c(779): error C2065: 'DAT_180032510': undeclared identifier\n<work>\\ldebug.c(791): error C2440: 'type cast': cannot convert from 'char *' to 'double'\n<work>\\ldebug.c(795): error C2065: 'DAT_180032510': undeclared identifier\n"
+ }
+]
