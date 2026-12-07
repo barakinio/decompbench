@@ -16,6 +16,7 @@ import argparse
 import hashlib
 import json
 import os
+import shutil
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -49,6 +50,13 @@ def build(proj, config, out):
         sys.exit(f"{proj.src} is at {commit or 'nothing'}, expected {proj.commit} "
                  f"(run fetch.py {proj.name})")
     os.makedirs(out, exist_ok=True)
+    # Start from no build outputs: cl.exe adds to an existing compiler PDB, so a rebuild
+    # into a used directory gives other PDBs and build IDs (code is the same either way).
+    for f in os.listdir(out):
+        if os.path.splitext(f)[1].lower() in (".obj", ".pdb", ".dll", ".lib", ".exp", ".exe"):
+            os.remove(os.path.join(out, f))
+    if os.path.isdir(os.path.join(out, "stripped")):
+        shutil.rmtree(os.path.join(out, "stripped"))
     log = []
 
     def check(cmd, rc, text):
@@ -75,7 +83,7 @@ def build(proj, config, out):
     for d in proj.drivers:
         cmd = tc.link_exe_cmd(tc.driver_objs(proj, d, out, lib_objs,
                                              os.path.join(out, proj.implib)),
-                              os.path.join(out, d.name + ".exe"))
+                              os.path.join(out, d.name + ".exe"), d.link_flags)
         check(cmd, *tc.run(cmd))
 
     outputs = [proj.dll, proj.pdb] + [d.name + ".exe" for d in proj.drivers]
