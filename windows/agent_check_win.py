@@ -54,11 +54,15 @@ def main():
         sys.exit(2)
     proj = projects.load(tm["project"])
     with open(os.path.join(proj.work(tm["config"]), "funcmap.json"), encoding="utf-8") as fh:
-        rec = next(r for r in json.load(fh) if r["key"] == tm["ids"][ident])
+        recs = {r["key"]: r for r in json.load(fh)}
+    rec = recs[tm["ids"][ident]]
+    # blind: every neutral id in the code (the function's own, and calls to other
+    # sampled functions) becomes the real name for the build, and back in errors
+    names = {i: recs[k]["name"] for i, k in tm["ids"].items()}
     with open(path, encoding="utf-8", errors="replace") as fh:
         code = fh.read()
     if tm["condition"] == "blind":
-        code = re.sub(r"\b" + re.escape(ident) + r"\b", rec["name"], code)
+        code = re.sub(r"\bfunc_\d{3}\b", lambda m: names.get(m.group(0), m.group(0)), code)
     res = swap_eval_win.evaluate_build_only(proj, tm["config"], rec, code)
     ldir = os.path.join(tc.ROOT, "logs", "win")
     os.makedirs(ldir, exist_ok=True)
@@ -70,7 +74,10 @@ def main():
         return
     lines = error_lines(res["error"] or "")
     if tm["condition"] == "blind":  # never reveal the real name in an error message
-        lines = [re.sub(r"\b" + re.escape(rec["name"]) + r"\b", ident, x) for x in lines]
+        back = {v: i for i, v in names.items()}
+        pat = re.compile(r"\b(" + "|".join(map(re.escape, sorted(back, key=len, reverse=True)))
+                         + r")\b")
+        lines = [pat.sub(lambda m: back[m.group(0)], x) for x in lines]
     print("\n".join(lines[:25]) if lines else "build failed (no error lines captured)")
     sys.exit(1)
 
