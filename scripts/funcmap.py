@@ -69,13 +69,20 @@ ATTR_MACROS = {
     # l_noret is kept: it stands for the return type (void).
     "lua": ["LUA_API", "LUALIB_API", "LUAMOD_API", "LUAI_FUNC", "LUAI_DDEF",
             "l_sinline", "l_inline"],
+    # NAME() entries take an argument list, blanked with the name.
+    "libxml2": ["LIBXML_ATTR_FORMAT()", "ATTRIBUTE_NO_SANITIZE()",
+                "ATTRIBUTE_NO_SANITIZE_INTEGER", "WINAPI"],
 }
 
 
 def blank_macros(data, macros):
     import re
     for m in macros:
-        data = re.sub(rb"\b" + m.encode() + rb"\b", lambda x: b" " * len(x.group(0)), data)
+        if m.endswith("()"):
+            pat = rb"\b" + m[:-2].encode() + rb"\s*\([^()]*\)"
+        else:
+            pat = rb"\b" + m.encode() + rb"\b"
+        data = re.sub(pat, lambda x: b" " * len(x.group(0)), data)
     return data
 
 
