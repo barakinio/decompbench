@@ -84,8 +84,16 @@ def main():
     no_crash_dialogs()
     build = os.path.realpath(a.build_dir)
     with tempfile.TemporaryDirectory(prefix="run-") as rt:
-        shared = proj.prepare_run(rt)
+        try:
+            shared = proj.prepare_run(rt)
+        except projects.HarnessError as e:
+            print(f"FAIL harness: {e}")
+            sys.exit(1)
         results = [run_unit(proj, u, build, a.timeout, shared) for u in units]
+        err = proj.check_run(shared)
+    if err:
+        print(f"FAIL harness: {err}")
+        sys.exit(1)
     if a.report:
         with open(a.report, "w", encoding="utf-8", newline="\n") as fh:
             json.dump(results, fh, indent=1)
