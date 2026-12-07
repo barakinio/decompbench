@@ -1,0 +1,702 @@
+[
+ {
+  "name": "_tr_align",
+  "ngram6": 0.5952,
+  "longest": 29,
+  "lines": 0.6667,
+  "source_tokens": 47
+ },
+ {
+  "name": "_tr_flush_bits",
+  "ngram6": 1.0,
+  "longest": 15,
+  "lines": 1.0,
+  "source_tokens": 15
+ },
+ {
+  "name": "_tr_flush_block",
+  "ngram6": 0.5548,
+  "longest": 77,
+  "lines": 0.6078,
+  "source_tokens": 495
+ },
+ {
+  "name": "_tr_init",
+  "ngram6": 0.7925,
+  "longest": 88,
+  "lines": 0.8,
+  "source_tokens": 111
+ },
+ {
+  "name": "_tr_stored_block",
+  "ngram6": 0.5912,
+  "longest": 90,
+  "lines": 0.6429,
+  "source_tokens": 147
+ },
+ {
+  "name": "adler32_combine64",
+  "ngram6": 0.45,
+  "longest": 14,
+  "lines": 0.5,
+  "source_tokens": 25
+ },
+ {
+  "name": "bi_flush",
+  "ngram6": 1.0,
+  "longest": 77,
+  "lines": 1.0,
+  "source_tokens": 77
+ },
+ {
+  "name": "bi_windup",
+  "ngram6": 0.7551,
+  "longest": 81,
+  "lines": 0.8,
+  "source_tokens": 105
+ },
+ {
+  "name": "build_tree",
+  "ngram6": 0.8527,
+  "longest": 183,
+  "lines": 0.8,
+  "source_tokens": 498
+ },
+ {
+  "name": "compress",
+  "ngram6": 0.6129,
+  "longest": 21,
+  "lines": 0.6667,
+  "source_tokens": 36
+ },
+ {
+  "name": "compress2_z",
+  "ngram6": 0.937,
+  "longest": 214,
+  "lines": 0.875,
+  "source_tokens": 282
+ },
+ {
+  "name": "compressBound",
+  "ngram6": 1.0,
+  "longest": 36,
+  "lines": 1.0,
+  "source_tokens": 36
+ },
+ {
+  "name": "compress_z",
+  "ngram6": 1.0,
+  "longest": 36,
+  "lines": 1.0,
+  "source_tokens": 36
+ },
+ {
+  "name": "copy_back",
+  "ngram6": 0.2281,
+  "longest": 34,
+  "lines": 0.2609,
+  "source_tokens": 350
+ },
+ {
+  "name": "crc32_braid",
+  "ngram6": 0.0931,
+  "longest": 18,
+  "lines": 0.0921,
+  "source_tokens": 1290
+ },
+ {
+  "name": "crc32_combine",
+  "ngram6": 1.0,
+  "longest": 28,
+  "lines": 1.0,
+  "source_tokens": 28
+ },
+ {
+  "name": "crc32_combine64",
+  "ngram6": 1.0,
+  "longest": 28,
+  "lines": 1.0,
+  "source_tokens": 28
+ },
+ {
+  "name": "crc32_combine_gen",
+  "ngram6": 1.0,
+  "longest": 18,
+  "lines": 1.0,
+  "source_tokens": 18
+ },
+ {
+  "name": "crc32_combine_gen64",
+  "ngram6": 0.4706,
+  "longest": 17,
+  "lines": 0.6667,
+  "source_tokens": 39
+ },
+ {
+  "name": "crc32_combine_op",
+  "ngram6": 0.8,
+  "longest": 29,
+  "lines": 0.75,
+  "source_tokens": 40
+ },
+ {
+  "name": "crc32_z",
+  "ngram6": 0.1123,
+  "longest": 19,
+  "lines": 0.1698,
+  "source_tokens": 1363
+ },
+ {
+  "name": "deflate",
+  "ngram6": 0.9855,
+  "longest": 1032,
+  "lines": 0.9806,
+  "source_tokens": 1967
+ },
+ {
+  "name": "deflateBound",
+  "ngram6": 1.0,
+  "longest": 41,
+  "lines": 1.0,
+  "source_tokens": 41
+ },
+ {
+  "name": "deflateBound_z",
+  "ngram6": 0.8959,
+  "longest": 215,
+  "lines": 0.9091,
+  "source_tokens": 406
+ },
+ {
+  "name": "deflateGetDictionary",
+  "ngram6": 1.0,
+  "longest": 107,
+  "lines": 1.0,
+  "source_tokens": 107
+ },
+ {
+  "name": "deflateInit_",
+  "ngram6": 1.0,
+  "longest": 40,
+  "lines": 1.0,
+  "source_tokens": 40
+ },
+ {
+  "name": "deflateParams",
+  "ngram6": 0.863,
+  "longest": 192,
+  "lines": 0.9032,
+  "source_tokens": 279
+ },
+ {
+  "name": "deflatePending",
+  "ngram6": 1.0,
+  "longest": 90,
+  "lines": 1.0,
+  "source_tokens": 90
+ },
+ {
+  "name": "deflatePrime",
+  "ngram6": 0.7311,
+  "longest": 83,
+  "lines": 0.7778,
+  "source_tokens": 217
+ },
+ {
+  "name": "deflateReset",
+  "ngram6": 1.0,
+  "longest": 35,
+  "lines": 1.0,
+  "source_tokens": 35
+ },
+ {
+  "name": "deflateResetKeep",
+  "ngram6": 0.7177,
+  "longest": 82,
+  "lines": 0.6897,
+  "source_tokens": 221
+ },
+ {
+  "name": "deflateSetDictionary",
+  "ngram6": 0.9152,
+  "longest": 166,
+  "lines": 0.9231,
+  "source_tokens": 414
+ },
+ {
+  "name": "deflateTune",
+  "ngram6": 1.0,
+  "longest": 77,
+  "lines": 1.0,
+  "source_tokens": 77
+ },
+ {
+  "name": "deflateUsed",
+  "ngram6": 1.0,
+  "longest": 41,
+  "lines": 1.0,
+  "source_tokens": 41
+ },
+ {
+  "name": "deflate_fast",
+  "ngram6": 0.799,
+  "longest": 130,
+  "lines": 0.8913,
+  "source_tokens": 424
+ },
+ {
+  "name": "deflate_huff",
+  "ngram6": 0.875,
+  "longest": 80,
+  "lines": 0.9524,
+  "source_tokens": 160
+ },
+ {
+  "name": "deflate_rle",
+  "ngram6": 0.7966,
+  "longest": 236,
+  "lines": 0.9111,
+  "source_tokens": 430
+ },
+ {
+  "name": "deflate_stored",
+  "ngram6": 0.8254,
+  "longest": 395,
+  "lines": 0.8447,
+  "source_tokens": 1089
+ },
+ {
+  "name": "fill_window",
+  "ngram6": 0.7165,
+  "longest": 211,
+  "lines": 0.7213,
+  "source_tokens": 632
+ },
+ {
+  "name": "flush_pending",
+  "ngram6": 0.8421,
+  "longest": 76,
+  "lines": 0.8667,
+  "source_tokens": 120
+ },
+ {
+  "name": "gen_bitlen",
+  "ngram6": 0.9066,
+  "longest": 296,
+  "lines": 0.9348,
+  "source_tokens": 499
+ },
+ {
+  "name": "gen_codes",
+  "ngram6": 0.5871,
+  "longest": 75,
+  "lines": 0.6667,
+  "source_tokens": 207
+ },
+ {
+  "name": "gz_avail",
+  "ngram6": 0.9097,
+  "longest": 74,
+  "lines": 1.0,
+  "source_tokens": 160
+ },
+ {
+  "name": "gz_decomp",
+  "ngram6": 0.9635,
+  "longest": 203,
+  "lines": 0.9706,
+  "source_tokens": 290
+ },
+ {
+  "name": "gz_init",
+  "ngram6": 1.0,
+  "longest": 246,
+  "lines": 1.0,
+  "source_tokens": 246
+ },
+ {
+  "name": "gz_look",
+  "ngram6": 0.8512,
+  "longest": 211,
+  "lines": 0.9216,
+  "source_tokens": 457
+ },
+ {
+  "name": "gz_open",
+  "ngram6": 0.7307,
+  "longest": 134,
+  "lines": 0.8333,
+  "source_tokens": 901
+ },
+ {
+  "name": "gz_read",
+  "ngram6": 0.948,
+  "longest": 344,
+  "lines": 0.9524,
+  "source_tokens": 371
+ },
+ {
+  "name": "gz_skip",
+  "ngram6": 0.8073,
+  "longest": 51,
+  "lines": 0.8333,
+  "source_tokens": 114
+ },
+ {
+  "name": "gz_vacate",
+  "ngram6": 0.6931,
+  "longest": 36,
+  "lines": 0.6923,
+  "source_tokens": 111
+ },
+ {
+  "name": "gz_write",
+  "ngram6": 1.0,
+  "longest": 392,
+  "lines": 1.0,
+  "source_tokens": 392
+ },
+ {
+  "name": "gz_zero",
+  "ngram6": 0.8359,
+  "longest": 110,
+  "lines": 0.8846,
+  "source_tokens": 209
+ },
+ {
+  "name": "gzbuffer",
+  "ngram6": 1.0,
+  "longest": 95,
+  "lines": 1.0,
+  "source_tokens": 95
+ },
+ {
+  "name": "gzclose_r",
+  "ngram6": 1.0,
+  "longest": 125,
+  "lines": 1.0,
+  "source_tokens": 125
+ },
+ {
+  "name": "gzclose_w",
+  "ngram6": 1.0,
+  "longest": 166,
+  "lines": 1.0,
+  "source_tokens": 166
+ },
+ {
+  "name": "gzeof",
+  "ngram6": 0.5849,
+  "longest": 34,
+  "lines": 0.75,
+  "source_tokens": 58
+ },
+ {
+  "name": "gzflush",
+  "ngram6": 0.8208,
+  "longest": 81,
+  "lines": 0.9286,
+  "source_tokens": 111
+ },
+ {
+  "name": "gzfread",
+  "ngram6": 0.9459,
+  "longest": 76,
+  "lines": 0.7619,
+  "source_tokens": 156
+ },
+ {
+  "name": "gzfwrite",
+  "ngram6": 1.0,
+  "longest": 119,
+  "lines": 1.0,
+  "source_tokens": 119
+ },
+ {
+  "name": "gzgetc",
+  "ngram6": 0.95,
+  "longest": 71,
+  "lines": 0.8333,
+  "source_tokens": 149
+ },
+ {
+  "name": "gzgets",
+  "ngram6": 0.8997,
+  "longest": 160,
+  "lines": 0.8974,
+  "source_tokens": 342
+ },
+ {
+  "name": "gzoffset",
+  "ngram6": 1.0,
+  "longest": 35,
+  "lines": 1.0,
+  "source_tokens": 35
+ },
+ {
+  "name": "gzoffset64",
+  "ngram6": 1.0,
+  "longest": 94,
+  "lines": 1.0,
+  "source_tokens": 94
+ },
+ {
+  "name": "gzopen_w",
+  "ngram6": 1.0,
+  "longest": 27,
+  "lines": 1.0,
+  "source_tokens": 27
+ },
+ {
+  "name": "gzputc",
+  "ngram6": 1.0,
+  "longest": 224,
+  "lines": 1.0,
+  "source_tokens": 224
+ },
+ {
+  "name": "gzseek",
+  "ngram6": 1.0,
+  "longest": 48,
+  "lines": 1.0,
+  "source_tokens": 48
+ },
+ {
+  "name": "gzseek64",
+  "ngram6": 0.6525,
+  "longest": 64,
+  "lines": 0.6667,
+  "source_tokens": 388
+ },
+ {
+  "name": "gzsetparams",
+  "ngram6": 1.0,
+  "longest": 172,
+  "lines": 1.0,
+  "source_tokens": 172
+ },
+ {
+  "name": "gztell",
+  "ngram6": 1.0,
+  "longest": 35,
+  "lines": 1.0,
+  "source_tokens": 35
+ },
+ {
+  "name": "gztell64",
+  "ngram6": 1.0,
+  "longest": 66,
+  "lines": 1.0,
+  "source_tokens": 66
+ },
+ {
+  "name": "gzvprintf",
+  "ngram6": 0.5103,
+  "longest": 109,
+  "lines": 0.5893,
+  "source_tokens": 501
+ },
+ {
+  "name": "inflateBack",
+  "ngram6": 0.6575,
+  "longest": 183,
+  "lines": 0.668,
+  "source_tokens": 2226
+ },
+ {
+  "name": "inflateBackEnd",
+  "ngram6": 1.0,
+  "longest": 60,
+  "lines": 1.0,
+  "source_tokens": 60
+ },
+ {
+  "name": "inflateBackInit_",
+  "ngram6": 0.8577,
+  "longest": 102,
+  "lines": 0.9091,
+  "source_tokens": 256
+ },
+ {
+  "name": "inflateCodesUsed",
+  "ngram6": 1.0,
+  "longest": 58,
+  "lines": 0.8,
+  "source_tokens": 58
+ },
+ {
+  "name": "inflateCopy",
+  "ngram6": 0.8071,
+  "longest": 79,
+  "lines": 0.8611,
+  "source_tokens": 308
+ },
+ {
+  "name": "inflateEnd",
+  "ngram6": 1.0,
+  "longest": 81,
+  "lines": 1.0,
+  "source_tokens": 81
+ },
+ {
+  "name": "inflateGetHeader",
+  "ngram6": 1.0,
+  "longest": 70,
+  "lines": 1.0,
+  "source_tokens": 70
+ },
+ {
+  "name": "inflateInit2_",
+  "ngram6": 0.8536,
+  "longest": 114,
+  "lines": 0.875,
+  "source_tokens": 253
+ },
+ {
+  "name": "inflateInit_",
+  "ngram6": 1.0,
+  "longest": 29,
+  "lines": 1.0,
+  "source_tokens": 29
+ },
+ {
+  "name": "inflateMark",
+  "ngram6": 1.0,
+  "longest": 95,
+  "lines": 1.0,
+  "source_tokens": 95
+ },
+ {
+  "name": "inflatePrime",
+  "ngram6": 0.9535,
+  "longest": 112,
+  "lines": 0.9333,
+  "source_tokens": 134
+ },
+ {
+  "name": "inflateReset",
+  "ngram6": 0.7798,
+  "longest": 42,
+  "lines": 0.7857,
+  "source_tokens": 114
+ },
+ {
+  "name": "inflateResetKeep",
+  "ngram6": 1.0,
+  "longest": 169,
+  "lines": 1.0,
+  "source_tokens": 169
+ },
+ {
+  "name": "inflateSetDictionary",
+  "ngram6": 1.0,
+  "longest": 162,
+  "lines": 1.0,
+  "source_tokens": 162
+ },
+ {
+  "name": "inflateSyncPoint",
+  "ngram6": 1.0,
+  "longest": 50,
+  "lines": 1.0,
+  "source_tokens": 50
+ },
+ {
+  "name": "inflateUndermine",
+  "ngram6": 0.6515,
+  "longest": 39,
+  "lines": 0.7,
+  "source_tokens": 71
+ },
+ {
+  "name": "inflateValidate",
+  "ngram6": 0.7073,
+  "longest": 29,
+  "lines": 0.7273,
+  "source_tokens": 91
+ },
+ {
+  "name": "inflate_fixed",
+  "ngram6": 0.5581,
+  "longest": 25,
+  "lines": 0.5714,
+  "source_tokens": 48
+ },
+ {
+  "name": "init_block",
+  "ngram6": 1.0,
+  "longest": 116,
+  "lines": 1.0,
+  "source_tokens": 116
+ },
+ {
+  "name": "pqdownheap",
+  "ngram6": 1.0,
+  "longest": 135,
+  "lines": 0.9091,
+  "source_tokens": 135
+ },
+ {
+  "name": "scan_tree",
+  "ngram6": 0.9679,
+  "longest": 143,
+  "lines": 0.8966,
+  "source_tokens": 270
+ },
+ {
+  "name": "slide_hash",
+  "ngram6": 0.8511,
+  "longest": 74,
+  "lines": 0.9375,
+  "source_tokens": 133
+ },
+ {
+  "name": "syncsearch",
+  "ngram6": 1.0,
+  "longest": 103,
+  "lines": 1.0,
+  "source_tokens": 103
+ },
+ {
+  "name": "uncompress",
+  "ngram6": 0.6,
+  "longest": 21,
+  "lines": 0.5,
+  "source_tokens": 40
+ },
+ {
+  "name": "uncompress2",
+  "ngram6": 0.4545,
+  "longest": 26,
+  "lines": 0.5,
+  "source_tokens": 71
+ },
+ {
+  "name": "uncompress_z",
+  "ngram6": 0.6,
+  "longest": 21,
+  "lines": 0.5,
+  "source_tokens": 40
+ },
+ {
+  "name": "zError",
+  "ngram6": 1.0,
+  "longest": 17,
+  "lines": 1.0,
+  "source_tokens": 17
+ },
+ {
+  "name": "zcalloc",
+  "ngram6": 0.4419,
+  "longest": 20,
+  "lines": 0.5,
+  "source_tokens": 48
+ },
+ {
+  "name": "zlibCompileFlags",
+  "ngram6": 0.4132,
+  "longest": 216,
+  "lines": 0.4138,
+  "source_tokens": 442
+ }
+]
