@@ -1,0 +1,1031 @@
+[
+ {
+  "name": "_tr_align",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "_tr_flush_bits",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: trees.c\n<work>\\trees.c(883): error C2198: 'void bi_flush(deflate_state *)': too few arguments for call\n"
+ },
+ {
+  "name": "_tr_flush_block",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: trees.c\n<work>\\trees.c(1137): error C2198: 'void scan_tree(deflate_state *,ct_data *,int)': too few arguments for call\n<work>\\trees.c(1138): error C2198: 'void build_tree(deflate_state *,tree_desc *)': too few arguments for call\n<work>\\trees.c(1266): error C2198: 'void compress_block(deflate_state *,const ct_data *,const ct_data *)': too few arguments for call\n<work>\\trees.c(1270): error C2198: 'void bi_windup(deflate_state *)': too few arguments for call\n"
+ },
+ {
+  "name": "_tr_init",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: trees.c\n<work>\\trees.c(494): error C2198: 'void init_block(deflate_state *)': too few arguments for call\n"
+ },
+ {
+  "name": "_tr_stored_block",
+  "compiles": true,
+  "links": true,
+  "tests_pass": false,
+  "error": "tests failed: FAIL minigzip -d in.dat.gz: exit code 1\nFAIL minigzip -d in.dat.gz: exit code 1\nFAIL minigzip -d in.dat.gz: exit code 1\n"
+ },
+ {
+  "name": "adler32",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: adler32.c\n<work>\\adler32.c(128): error C2371: 'adler32': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1819): note: see declaration of 'adler32'\n<work>\\adler32.c(130): error C2198: 'uLong adler32_z(uLong,const Bytef *,z_size_t)': too few arguments for call\n"
+ },
+ {
+  "name": "adler32_combine",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: adler32.c\n<work>\\adler32.c(158): error C2371: 'adler32_combine': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(2030): note: see declaration of 'adler32_combine'\n"
+ },
+ {
+  "name": "adler32_combine64",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: adler32.c\n<work>\\adler32.c(162): error C2371: 'adler32_combine64': redefinition; different basic types\n<repo>\\third_party\\zlib\\zutil.h(270): note: see declaration of 'adler32_combine64'\n"
+ },
+ {
+  "name": "adler32_combine_",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "no candidate code"
+ },
+ {
+  "name": "adler32_z",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: adler32.c\n<work>\\adler32.c(61): error C2371: 'adler32_z': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1839): note: see declaration of 'adler32_z'\n<work>\\adler32.c(238): error C2059: syntax error: '...'\n"
+ },
+ {
+  "name": "bi_flush",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: n-'void'\n<work>\\trees.c(174): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(174): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(175): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(180): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(182): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(182): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(182): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(183): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(184): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(185): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(170): error C2036: 'void *': unknown size\n<work>\\trees.c(172): error C2036: 'void *': unknown size\n<work>\\trees.c(172): error C2036: 'void *': unknown size\n<work>\\trees.c(172): error C2036: 'void *': unknown size\n<work>\\trees.c(173): error C2036: 'void *': unknown size\n<work>\\trees.c(173): error C2036: 'void *': unknown size\n<work>\\trees.c(174): error C2036: 'void *': unknown size\n<work>\\trees.c(174): error C2036: 'void *': unknown size\n<work>\\trees.c(174): error C2036: 'void *': unknown size\n<work>\\trees.c(175): error C2036: 'void *': unknown size\n<work>\\trees.c(175): error C2036: 'void *': unknown size\n<work>\\trees.c(176): error C2036: 'void *': unknown size\n<work>\\trees.c(177): error C2036: 'void *': unknown size\n<work>\\trees.c(180): error C2036: 'void *': unknown size\n<work>\\trees.c(182): error C2036: 'void *': unknown size\n<work>\\trees.c(182): error C2036: 'void *': unknown size\n<work>\\trees.c(182): error C2036: 'void *': unknown size\n<work>\\trees.c(183): error C2036: 'void *': unknown size\n<work>\\trees.c(183): error C2036: 'void *': unknown size\n<work>\\trees.c(184): error C2036: 'void *': unknown size\n<work>\\trees.c(185): error C2036: 'void *': unknown size\n<work>\\trees.c(185): error C2036: 'void *': unknown size\n<work>\\trees.c(186): error C2036: 'void *': unknown size\n"
+ },
+ {
+  "name": "bi_windup",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: c(187): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(187): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(187): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(188): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(189): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(191): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(193): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(197): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(202): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(202): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(203): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(204): error C2069: cast of 'void' term to non-'void'\n<work>\\trees.c(185): error C2036: 'void *': unknown size\n<work>\\trees.c(187): error C2036: 'void *': unknown size\n<work>\\trees.c(187): error C2036: 'void *': unknown size\n<work>\\trees.c(187): error C2036: 'void *': unknown size\n<work>\\trees.c(188): error C2036: 'void *': unknown size\n<work>\\trees.c(188): error C2036: 'void *': unknown size\n<work>\\trees.c(189): error C2036: 'void *': unknown size\n<work>\\trees.c(191): error C2036: 'void *': unknown size\n<work>\\trees.c(193): error C2036: 'void *': unknown size\n<work>\\trees.c(197): error C2036: 'void *': unknown size\n<work>\\trees.c(197): error C2036: 'void *': unknown size\n<work>\\trees.c(198): error C2036: 'void *': unknown size\n<work>\\trees.c(199): error C2036: 'void *': unknown size\n<work>\\trees.c(202): error C2036: 'void *': unknown size\n<work>\\trees.c(202): error C2036: 'void *': unknown size\n<work>\\trees.c(203): error C2036: 'void *': unknown size\n<work>\\trees.c(203): error C2036: 'void *': unknown size\n<work>\\trees.c(204): error C2036: 'void *': unknown size\n<work>\\trees.c(204): error C2036: 'void *': unknown size\n<work>\\trees.c(205): error C2036: 'void *': unknown size\n<work>\\trees.c(206): error C2036: 'void *': unknown size\n"
+ },
+ {
+  "name": "build_tree",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: trees.c\n<work>\\trees.c(832): error C2198: 'void pqdownheap(deflate_state *,ct_data *,int)': too few arguments for call\n<work>\\trees.c(842): error C2198: 'void pqdownheap(deflate_state *,ct_data *,int)': too few arguments for call\n<work>\\trees.c(860): error C2198: 'void pqdownheap(deflate_state *,ct_data *,int)': too few arguments for call\n<work>\\trees.c(866): error C2198: 'void gen_bitlen(deflate_state *,tree_desc *)': too few arguments for call\n<work>\\trees.c(869): error C2297: '^': not valid as right operand has type 'unsigned short *'\n<work>\\trees.c(909): error C2297: '^': not valid as right operand has type 'unsigned short *'\n"
+ },
+ {
+  "name": "compress",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: compress.c\n<work>\\compress.c(90): error C2198: 'int compress2_z(Bytef *,z_size_t *,const Bytef *,z_size_t,int)': too few arguments for call\n"
+ },
+ {
+  "name": "compress2",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: compress.c\n<work>\\compress.c(75): error C2198: 'int compress2_z(Bytef *,z_size_t *,const Bytef *,z_size_t,int)': too few arguments for call\n"
+ },
+ {
+  "name": "compress2_z",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: compress.c\n<work>\\compress.c(24): error C2371: 'compress2_z': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1295): note: see declaration of 'compress2_z'\n<work>\\compress.c(72): error C2198: 'int deflate(z_streamp,int)': too few arguments for call\n"
+ },
+ {
+  "name": "compressBound",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: compress.c\n<work>\\compress.c(96): error C2371: 'compressBound': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1311): note: see declaration of 'compressBound'\n"
+ },
+ {
+  "name": "compressBound_z",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "compress_block",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: trees.c\n<work>\\trees.c(1124): error C2110: '+': cannot add two pointers\n<work>\\trees.c(1127): error C2110: '+': cannot add two pointers\n"
+ },
+ {
+  "name": "compress_z",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: compress.c\n<work>\\compress.c(77): error C2371: 'compress_z': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1277): note: see declaration of 'compress_z'\n"
+ },
+ {
+  "name": "copy_back",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inffast.c\n<work>\\inffast.c(108): error C2036: 'void *': unknown size\n<work>\\inffast.c(109): error C2036: 'void *': unknown size\n<work>\\inffast.c(114): error C2036: 'void *': unknown size\n<work>\\inffast.c(115): error C2065: 'int128_t': undeclared identifier\n<work>\\inffast.c(115): error C2059: syntax error: ')'\n<work>\\inffast.c(116): error C2036: 'void *': unknown size\n<work>\\inffast.c(125): error C2036: 'void *': unknown size\n<work>\\inffast.c(127): error C2036: 'void *': unknown size\n<work>\\inffast.c(138): error C2036: 'void *': unknown size\n<work>\\inffast.c(146): error C2036: 'void *': unknown size\n<work>\\inffast.c(148): error C2036: 'void *': unknown size\n"
+ },
+ {
+  "name": "crc32",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: crc32.c\n<work>\\crc32.c(1879): error C2371: 'crc32': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1858): note: see declaration of 'crc32'\n<work>\\crc32.c(1881): error C2198: 'uLong crc32_z(uLong,const unsigned char *,z_size_t)': too few arguments for call\n"
+ },
+ {
+  "name": "crc32_braid",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: crc32.c\n<work>\\crc32.c(1336): error C2036: 'void *': unknown size\n<work>\\crc32.c(1352): error C2036: 'void *': unknown size\n<work>\\crc32.c(1353): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1364): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1369): error C2036: 'void *': unknown size\n<work>\\crc32.c(1380): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1381): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1382): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1383): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1384): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1385): error C2036: 'void *': unknown size\n<work>\\crc32.c(1386): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1387): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1397): error C2036: 'void *': unknown size\n<work>\\crc32.c(1353): error C2036: 'void *': unknown size\n<work>\\crc32.c(1364): error C2036: 'void *': unknown size\n<work>\\crc32.c(1380): error C2036: 'void *': unknown size\n<work>\\crc32.c(1381): error C2036: 'void *': unknown size\n<work>\\crc32.c(1382): error C2036: 'void *': unknown size\n<work>\\crc32.c(1383): error C2036: 'void *': unknown size\n<work>\\crc32.c(1384): error C2036: 'void *': unknown size\n<work>\\crc32.c(1386): error C2036: 'void *': unknown size\n<work>\\crc32.c(1387): error C2036: 'void *': unknown size\n"
+ },
+ {
+  "name": "crc32_combine",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "crc32_combine64",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "crc32_combine_gen",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: crc32.c\n<work>\\crc32.c(1897): error C2371: 'crc32_combine_gen': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(2032): note: see declaration of 'crc32_combine_gen'\n"
+ },
+ {
+  "name": "crc32_combine_gen64",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: crc32.c\n<work>\\crc32.c(1915): error C2065: 'true': undeclared identifier\n"
+ },
+ {
+  "name": "crc32_combine_op",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "crc32_z",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: 'void'\n<work>\\crc32.c(1664): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1679): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1683): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1687): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1691): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1696): error C2036: 'void *': unknown size\n<work>\\crc32.c(1700): error C2198: 'uLong crc32_braid(uLong,const unsigned char *,z_size_t)': too few arguments for call\n<work>\\crc32.c(1712): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1713): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1714): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1715): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1716): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1717): error C2036: 'void *': unknown size\n<work>\\crc32.c(1718): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1719): error C2069: cast of 'void' term to non-'void'\n<work>\\crc32.c(1729): error C2036: 'void *': unknown size\n<work>\\crc32.c(1659): error C2036: 'void *': unknown size\n<work>\\crc32.c(1661): error C2036: 'void *': unknown size\n<work>\\crc32.c(1663): error C2036: 'void *': unknown size\n<work>\\crc32.c(1664): error C2036: 'void *': unknown size\n<work>\\crc32.c(1679): error C2036: 'void *': unknown size\n<work>\\crc32.c(1683): error C2036: 'void *': unknown size\n<work>\\crc32.c(1687): error C2036: 'void *': unknown size\n<work>\\crc32.c(1691): error C2036: 'void *': unknown size\n<work>\\crc32.c(1712): error C2036: 'void *': unknown size\n<work>\\crc32.c(1713): error C2036: 'void *': unknown size\n<work>\\crc32.c(1714): error C2036: 'void *': unknown size\n<work>\\crc32.c(1715): error C2036: 'void *': unknown size\n<work>\\crc32.c(1716): error C2036: 'void *': unknown size\n<work>\\crc32.c(1718): error C2036: 'void *': unknown size\n<work>\\crc32.c(1719): error C2036: 'void *': unknown size\n"
+ },
+ {
+  "name": "deflate",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: o pointers\n<work>\\deflate.c(1412): error C2110: '+': cannot add two pointers\n<work>\\deflate.c(1492): error C2296: '&': not valid as left operand has type 'char *'\n<work>\\deflate.c(1498): error C2296: '&': not valid as left operand has type 'char *'\n<work>\\deflate.c(1498): error C2113: '-': pointer can only be subtracted from another pointer\n<work>\\deflate.c(1498): error C2198: 'uLong crc32_z(uLong,const Bytef *,z_size_t)': too few arguments for call\n<work>\\deflate.c(1516): error C2296: '&': not valid as left operand has type 'char *'\n<work>\\deflate.c(1516): error C2113: '-': pointer can only be subtracted from another pointer\n<work>\\deflate.c(1516): error C2198: 'uLong crc32_z(uLong,const Bytef *,z_size_t)': too few arguments for call\n<work>\\deflate.c(1528): error C2296: '&': not valid as left operand has type 'char *'\n<work>\\deflate.c(1534): error C2296: '&': not valid as left operand has type 'char *'\n<work>\\deflate.c(1534): error C2113: '-': pointer can only be subtracted from another pointer\n<work>\\deflate.c(1534): error C2198: 'uLong crc32_z(uLong,const Bytef *,z_size_t)': too few arguments for call\n<work>\\deflate.c(1545): error C2110: '+': cannot add two pointers\n<work>\\deflate.c(1552): error C2296: '&': not valid as left operand has type 'char *'\n<work>\\deflate.c(1552): error C2113: '-': pointer can only be subtracted from another pointer\n<work>\\deflate.c(1552): error C2198: 'uLong crc32_z(uLong,const Bytef *,z_size_t)': too few arguments for call\n<work>\\deflate.c(1641): error C2296: '&': not valid as left operand has type 'char [4]'\n<work>\\deflate.c(1658): error C2198: 'block_state deflate_stored(deflate_state *,int)': too few arguments for call\n<work>\\deflate.c(1658): error C2198: 'block_state deflate_huff(deflate_state *,int)': too few arguments for call\n<work>\\deflate.c(1658): error C2198: 'block_state deflate_rle(deflate_state *,int)': too few arguments for call\n<work>\\deflate.c(1658): error C2064: term does not evaluate to a function taking 0 arguments\n"
+ },
+ {
+  "name": "deflateBound",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(948): error C2371: 'deflateBound': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(770): note: see declaration of 'deflateBound'\n<work>\\deflate.c(953): error C2198: 'z_size_t deflateBound_z(z_streamp,z_size_t)': too few arguments for call\n"
+ },
+ {
+  "name": "deflateBound_z",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "deflateCopy",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(1336): error C2016: C requires that a struct or union have at least one member\n<work>\\deflate.c(1398): error C2061: syntax error: identifier 'uint128_t'\n<work>\\deflate.c(1399): error C2061: syntax error: identifier 'field_10'\n<work>\\deflate.c(1399): error C2059: syntax error: ';'\n<work>\\deflate.c(1402): error C2061: syntax error: identifier 'field_30'\n<work>\\deflate.c(1402): error C2059: syntax error: ';'\n<work>\\deflate.c(1403): error C2061: syntax error: identifier 'field_40'\n<work>\\deflate.c(1403): error C2059: syntax error: ';'\n<work>\\deflate.c(1405): error C2059: syntax error: '}'\n<work>\\deflate.c(1407): error C2143: syntax error: missing ')' before '*'\n<work>\\deflate.c(1407): error C2143: syntax error: missing '{' before '*'\n<work>\\deflate.c(1407): error C2059: syntax error: 'type'\n<work>\\deflate.c(1407): error C2059: syntax error: ')'\n"
+ },
+ {
+  "name": "deflateEnd",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(1336): error C2371: 'deflateEnd': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(367): note: see declaration of 'deflateEnd'\n<work>\\deflate.c(1368): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\deflate.c(1370): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\deflate.c(1372): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\deflate.c(1374): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\deflate.c(1375): error C2064: term does not evaluate to a function taking 0 arguments\n"
+ },
+ {
+  "name": "deflateGetDictionary",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "deflateInit2_",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile:  'void *': unknown size\n<work>\\deflate.c(550): error C2036: 'void *': unknown size\n<work>\\deflate.c(552): error C2036: 'void *': unknown size\n<work>\\deflate.c(552): error C2036: 'void *': unknown size\n<work>\\deflate.c(553): error C2036: 'void *': unknown size\n<work>\\deflate.c(554): error C2036: 'void *': unknown size\n<work>\\deflate.c(555): error C2036: 'void *': unknown size\n<work>\\deflate.c(556): error C2036: 'void *': unknown size\n<work>\\deflate.c(557): error C2036: 'void *': unknown size\n<work>\\deflate.c(559): error C2036: 'void *': unknown size\n<work>\\deflate.c(560): error C2036: 'void *': unknown size\n<work>\\deflate.c(560): error C2036: 'void *': unknown size\n<work>\\deflate.c(561): error C2036: 'void *': unknown size\n<work>\\deflate.c(562): error C2036: 'void *': unknown size\n<work>\\deflate.c(562): error C2036: 'void *': unknown size\n<work>\\deflate.c(563): error C2036: 'void *': unknown size\n<work>\\deflate.c(564): error C2036: 'void *': unknown size\n<work>\\deflate.c(565): error C2036: 'void *': unknown size\n<work>\\deflate.c(566): error C2036: 'void *': unknown size\n<work>\\deflate.c(567): error C2036: 'void *': unknown size\n<work>\\deflate.c(568): error C2036: 'void *': unknown size\n<work>\\deflate.c(569): error C2036: 'void *': unknown size\n<work>\\deflate.c(570): error C2036: 'void *': unknown size\n<work>\\deflate.c(571): error C2036: 'void *': unknown size\n<work>\\deflate.c(572): error C2036: 'void *': unknown size\n<work>\\deflate.c(573): error C2036: 'void *': unknown size\n<work>\\deflate.c(574): error C2036: 'void *': unknown size\n<work>\\deflate.c(575): error C2036: 'void *': unknown size\n<work>\\deflate.c(576): error C2036: 'void *': unknown size\n<work>\\deflate.c(584): error C2036: 'void *': unknown size\n<work>\\deflate.c(591): error C2036: 'void *': unknown size\n<work>\\deflate.c(594): error C2036: 'void *': unknown size\n<work>\\deflate.c(596): error C2036: 'void *': unknown size\n<work>\\deflate.c(596): fatal error C1003: error count exceeds 100; stopping compilation\n"
+ },
+ {
+  "name": "deflateInit_",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(379): error C2371: 'deflateInit_': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1913): note: see declaration of 'deflateInit_'\n<work>\\deflate.c(390): error C2198: 'int deflateInit2_(z_streamp,int,int,int,int,int,const char *,int)': too few arguments for call\n"
+ },
+ {
+  "name": "deflateParams",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(840): error C2059: syntax error: '...'\n"
+ },
+ {
+  "name": "deflatePending",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "deflatePrime",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(863): error C2198: 'void _tr_flush_bits(deflate_state *)': too few arguments for call\n"
+ },
+ {
+  "name": "deflateReset",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: \\deflate.c(783): error C2036: 'void *': unknown size\n<work>\\deflate.c(787): error C2036: 'void *': unknown size\n<work>\\deflate.c(789): error C2036: 'void *': unknown size\n<work>\\deflate.c(791): error C2036: 'void *': unknown size\n<work>\\deflate.c(792): error C2036: 'void *': unknown size\n<work>\\deflate.c(793): error C2036: 'void *': unknown size\n<work>\\deflate.c(793): error C2036: 'void *': unknown size\n<work>\\deflate.c(795): error C2036: 'void *': unknown size\n<work>\\deflate.c(795): error C2036: 'void *': unknown size\n<work>\\deflate.c(796): error C2036: 'void *': unknown size\n<work>\\deflate.c(797): error C2036: 'void *': unknown size\n<work>\\deflate.c(798): error C2036: 'void *': unknown size\n<work>\\deflate.c(799): error C2036: 'void *': unknown size\n<work>\\deflate.c(800): error C2036: 'void *': unknown size\n<work>\\deflate.c(802): error C2036: 'void *': unknown size\n<work>\\deflate.c(803): error C2036: 'void *': unknown size\n<work>\\deflate.c(803): error C2036: 'void *': unknown size\n<work>\\deflate.c(804): error C2036: 'void *': unknown size\n<work>\\deflate.c(805): error C2036: 'void *': unknown size\n<work>\\deflate.c(805): error C2036: 'void *': unknown size\n<work>\\deflate.c(806): error C2036: 'void *': unknown size\n<work>\\deflate.c(807): error C2036: 'void *': unknown size\n<work>\\deflate.c(808): error C2036: 'void *': unknown size\n<work>\\deflate.c(809): error C2036: 'void *': unknown size\n<work>\\deflate.c(810): error C2036: 'void *': unknown size\n<work>\\deflate.c(811): error C2036: 'void *': unknown size\n<work>\\deflate.c(813): error C2036: 'void *': unknown size\n<work>\\deflate.c(814): error C2036: 'void *': unknown size\n<work>\\deflate.c(815): error C2036: 'void *': unknown size\n<work>\\deflate.c(816): error C2036: 'void *': unknown size\n<work>\\deflate.c(817): error C2036: 'void *': unknown size\n<work>\\deflate.c(818): error C2036: 'void *': unknown size\n<work>\\deflate.c(819): error C2036: 'void *': unknown size\n<work>\\deflate.c(820): error C2036: 'void *': unknown size\n"
+ },
+ {
+  "name": "deflateResetKeep",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "deflateSetDictionary",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(677): error C2198: 'uLong adler32(uLong,const Bytef *,uInt)': too few arguments for call\n"
+ },
+ {
+  "name": "deflateSetHeader",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "deflateTune",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "deflateUsed",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "deflate_fast",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(1964): error C2371: 'deflate_fast': redefinition; different basic types\n<work>\\deflate.c(74): note: see declaration of 'deflate_fast'\n<work>\\deflate.c(2033): error C2296: '&': not valid as left operand has type 'char *'\n<work>\\deflate.c(2036): error C2067: cast to array type is illegal\n<work>\\deflate.c(2044): error C2296: '&': not valid as left operand has type 'char *'\n<work>\\deflate.c(2047): error C2067: cast to array type is illegal\n<work>\\deflate.c(2063): error C2296: '&': not valid as left operand has type 'char *'\n<work>\\deflate.c(2067): error C2198: 'uInt longest_match(deflate_state *,IPos)': too few arguments for call\n<work>\\deflate.c(2095): error C2106: '=': left operand must be l-value\n<work>\\deflate.c(2102): error C2297: '&': not valid as right operand has type 'char *'\n<work>\\deflate.c(2108): error C2106: '=': left operand must be l-value\n<work>\\deflate.c(2141): error C2198: 'void _tr_flush_block(deflate_state *,charf *,ulg,int)': too few arguments for call\n<work>\\deflate.c(2143): error C2067: cast to array type is illegal\n"
+ },
+ {
+  "name": "deflate_huff",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(2249): error C2371: 'deflate_huff': redefinition; different basic types\n<work>\\deflate.c(79): note: see declaration of 'deflate_huff'\n<work>\\deflate.c(2270): error C2065: 'true': undeclared identifier\n<work>\\deflate.c(2318): error C2069: cast of 'void' term to non-'void'\n<work>\\deflate.c(2334): error C2069: cast of 'void' term to non-'void'\n<work>\\deflate.c(2345): error C2069: cast of 'void' term to non-'void'\n<work>\\deflate.c(2318): error C2036: 'void *': unknown size\n<work>\\deflate.c(2334): error C2036: 'void *': unknown size\n<work>\\deflate.c(2345): error C2036: 'void *': unknown size\n"
+ },
+ {
+  "name": "deflate_rle",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(2164): error C2371: 'deflate_rle': redefinition; different basic types\n<work>\\deflate.c(78): note: see declaration of 'deflate_rle'\n<work>\\deflate.c(2218): error C2296: '&': not valid as left operand has type 'char *'\n<work>\\deflate.c(2237): error C2296: '&': not valid as left operand has type 'char *'\n<work>\\deflate.c(2286): error C2198: 'void _tr_flush_block(deflate_state *,charf *,ulg,int)': too few arguments for call\n<work>\\deflate.c(2316): error C2296: '&': not valid as left operand has type 'char *'\n<work>\\deflate.c(2317): error C2113: '-': pointer can only be subtracted from another pointer\n<work>\\deflate.c(2317): error C2198: 'void _tr_flush_block(deflate_state *,charf *,ulg,int)': too few arguments for call\n<work>\\deflate.c(2329): error C2296: '&': not valid as left operand has type 'char *'\n<work>\\deflate.c(2330): error C2113: '-': pointer can only be subtracted from another pointer\n<work>\\deflate.c(2330): error C2198: 'void _tr_flush_block(deflate_state *,charf *,ulg,int)': too few arguments for call\n"
+ },
+ {
+  "name": "deflate_slow",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(2040): error C2371: 'deflate_slow': redefinition; different basic types\n<work>\\deflate.c(76): note: see declaration of 'deflate_slow'\n<work>\\deflate.c(2192): error C2069: cast of 'void' term to non-'void'\n<work>\\deflate.c(2257): error C2069: cast of 'void' term to non-'void'\n<work>\\deflate.c(2270): error C2069: cast of 'void' term to non-'void'\n<work>\\deflate.c(2192): error C2036: 'void *': unknown size\n<work>\\deflate.c(2257): error C2036: 'void *': unknown size\n<work>\\deflate.c(2270): error C2036: 'void *': unknown size\n"
+ },
+ {
+  "name": "deflate_stored",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(1744): error C2371: 'deflate_stored': redefinition; different basic types\n<work>\\deflate.c(73): note: see declaration of 'deflate_stored'\n<work>\\deflate.c(1841): error C2197: 'void _tr_flush_bits(deflate_state *)': too many arguments for call\n<work>\\deflate.c(1861): error C2168: 'memcpy': too few actual parameters for intrinsic function\n"
+ },
+ {
+  "name": "fill_window",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(416): error C2296: '&': not valid as left operand has type 'char *'\n<work>\\deflate.c(439): error C2168: 'memset': too few actual parameters for intrinsic function\n<work>\\deflate.c(449): error C2168: 'memset': too few actual parameters for intrinsic function\n"
+ },
+ {
+  "name": "flush_pending",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "gen_bitlen",
+  "compiles": true,
+  "links": true,
+  "tests_pass": false,
+  "error": "tests failed: FAIL example: timed out after 10s\nFAIL minigzip -1 in.dat: timed out after 10s\nFAIL minigzip -6 in.dat: timed out after 10s\nFAIL minigzip -9 in.dat: timed out after 10s\nFAIL minigzip -1 in.dat: timed out after 10s\nFAIL minigzip -6 in.dat: timed out after 10s\nFAIL minigzip -9 in.dat: timed out after 10s\nFAIL minigzip -1 in.dat: timed out after 10s\nFAIL minigzip -6 in.dat: timed out after 10s\nFAIL minigzip -9 in.dat: timed out after 10s\n"
+ },
+ {
+  "name": "gen_codes",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "no candidate code"
+ },
+ {
+  "name": "get_crc_table",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: crc32.c\n<work>\\crc32.c(797): error C2040: 'get_crc_table': '__int64 (void)' differs in levels of indirection from 'const z_crc_t *(void)'\n"
+ },
+ {
+  "name": "gz_avail",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "gz_comp",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzwrite.c\n<work>\\gzwrite.c(116): error C2198: 'int gz_init(gz_statep)': too few arguments for call\n<work>\\gzwrite.c(177): error C2198: 'void gz_error(gz_statep,int,const char *)': too few arguments for call\n<work>\\gzwrite.c(193): error C2198: 'void gz_error(gz_statep,int,const char *)': too few arguments for call\n"
+ },
+ {
+  "name": "gz_decomp",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzread.c\n<work>\\gzread.c(247): error C2198: 'void gz_error(gz_statep,int,const char *)': too few arguments for call\n"
+ },
+ {
+  "name": "gz_error",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzlib.c\n<work>\\gzlib.c(567): error C2036: 'void *': unknown size\n<work>\\gzlib.c(568): error C2069: cast of 'void' term to non-'void'\n<work>\\gzlib.c(570): error C2069: cast of 'void' term to non-'void'\n<work>\\gzlib.c(572): error C2069: cast of 'void' term to non-'void'\n<work>\\gzlib.c(573): error C2036: 'void *': unknown size\n<work>\\gzlib.c(585): error C2069: cast of 'void' term to non-'void'\n<work>\\gzlib.c(590): error C2069: cast of 'void' term to non-'void'\n<work>\\gzlib.c(591): error C2069: cast of 'void' term to non-'void'\n<work>\\gzlib.c(568): error C2036: 'void *': unknown size\n<work>\\gzlib.c(570): error C2036: 'void *': unknown size\n<work>\\gzlib.c(572): error C2036: 'void *': unknown size\n<work>\\gzlib.c(575): error C2036: 'void *': unknown size\n<work>\\gzlib.c(577): error C2036: 'void *': unknown size\n<work>\\gzlib.c(585): error C2036: 'void *': unknown size\n<work>\\gzlib.c(590): error C2036: 'void *': unknown size\n<work>\\gzlib.c(591): error C2036: 'void *': unknown size\n<work>\\gzlib.c(594): error C2036: 'void *': unknown size\n"
+ },
+ {
+  "name": "gz_fetch",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "gz_init",
+  "compiles": true,
+  "links": true,
+  "tests_pass": false,
+  "error": "tests failed: FAIL example: exit code 0xc0000005\nFAIL minigzip -1 in.dat: exit code 0xc0000005\nFAIL minigzip -6 in.dat: exit code 0xc0000005\nFAIL minigzip -9 in.dat: exit code 0xc0000005\nFAIL minigzip -1 in.dat: exit code 0xc0000005\nFAIL minigzip -6 in.dat: exit code 0xc0000005\nFAIL minigzip -9 in.dat: exit code 0xc0000005\nFAIL minigzip -1 in.dat: exit code 0xc0000005\nFAIL minigzip -9 in.dat: exit code 0xc0000005\n"
+ },
+ {
+  "name": "gz_load",
+  "compiles": true,
+  "links": true,
+  "tests_pass": false,
+  "error": "tests failed: FAIL example: exit code 1\nFAIL minigzip -d in.dat.gz: exit code 1\nFAIL minigzip -d in.dat.gz: exit code 1\nFAIL minigzip -d in.dat.gz: exit code 1\nFAIL minigzip -d in.dat.gz: exit code 1\nFAIL minigzip -d in.dat.gz: exit code 1\nFAIL minigzip -d in.dat.gz: exit code 1\nFAIL minigzip -d in.dat.gz: exit code 1\nFAIL minigzip -d in.dat.gz: exit code 1\nFAIL minigzip -d in.dat.gz: exit code 1\n"
+ },
+ {
+  "name": "gz_look",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: t of 'void' term to non-'void'\n<work>\\gzread.c(148): error C2069: cast of 'void' term to non-'void'\n<work>\\gzread.c(155): error C2069: cast of 'void' term to non-'void'\n<work>\\gzread.c(159): error C2069: cast of 'void' term to non-'void'\n<work>\\gzread.c(172): error C2069: cast of 'void' term to non-'void'\n<work>\\gzread.c(188): error C2069: cast of 'void' term to non-'void'\n<work>\\gzread.c(119): error C2036: 'void *': unknown size\n<work>\\gzread.c(121): error C2036: 'void *': unknown size\n<work>\\gzread.c(121): error C2036: 'void *': unknown size\n<work>\\gzread.c(122): error C2036: 'void *': unknown size\n<work>\\gzread.c(123): error C2036: 'void *': unknown size\n<work>\\gzread.c(124): error C2036: 'void *': unknown size\n<work>\\gzread.c(127): error C2036: 'void *': unknown size\n<work>\\gzread.c(131): error C2036: 'void *': unknown size\n<work>\\gzread.c(131): error C2036: 'void *': unknown size\n<work>\\gzread.c(132): error C2036: 'void *': unknown size\n<work>\\gzread.c(133): error C2036: 'void *': unknown size\n<work>\\gzread.c(134): error C2036: 'void *': unknown size\n<work>\\gzread.c(135): error C2036: 'void *': unknown size\n<work>\\gzread.c(139): error C2036: 'void *': unknown size\n<work>\\gzread.c(140): error C2036: 'void *': unknown size\n<work>\\gzread.c(141): error C2036: 'void *': unknown size\n<work>\\gzread.c(146): error C2036: 'void *': unknown size\n<work>\\gzread.c(148): error C2036: 'void *': unknown size\n<work>\\gzread.c(155): error C2036: 'void *': unknown size\n<work>\\gzread.c(159): error C2036: 'void *': unknown size\n<work>\\gzread.c(160): error C2036: 'void *': unknown size\n<work>\\gzread.c(164): error C2036: 'void *': unknown size\n<work>\\gzread.c(168): error C2036: 'void *': unknown size\n<work>\\gzread.c(172): error C2036: 'void *': unknown size\n<work>\\gzread.c(188): error C2036: 'void *': unknown size\n<work>\\gzread.c(189): error C2036: 'void *': unknown size\n<work>\\gzread.c(190): error C2036: 'void *': unknown size\n<work>\\gzread.c(192): error C2036: 'void *': unknown size\n"
+ },
+ {
+  "name": "gz_open",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzlib.c\n<work>\\gzlib.c(172): error C2059: syntax error: '*'\n<work>\\gzlib.c(231): error C2198: 'int _wopen(const wchar_t *,int,...)': too few arguments for call\n"
+ },
+ {
+  "name": "gz_read",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzread.c\n<work>\\gzread.c(398): error C2198: 'int gz_skip(gz_statep)': too few arguments for call\n<work>\\gzread.c(409): error C2106: '=': left operand must be l-value\n<work>\\gzread.c(415): error C2059: syntax error: 'constant'\n<work>\\gzread.c(427): error C2036: 'void *': unknown size\n"
+ },
+ {
+  "name": "gz_reset",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "gz_skip",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "gz_vacate",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "gz_write",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzwrite.c\n<work>\\gzwrite.c(238): error C2198: 'int gz_init(gz_statep)': too few arguments for call\n<work>\\gzwrite.c(254): error C2168: 'memcpy': too few actual parameters for intrinsic function\n"
+ },
+ {
+  "name": "gz_zero",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzwrite.c\n<work>\\gzwrite.c(182): error C2198: 'int gz_init(gz_statep)': too few arguments for call\n"
+ },
+ {
+  "name": "gzbuffer",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "gzclearerr",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzlib.c\n<work>\\gzlib.c(546): error C2371: 'gzclearerr': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1802): note: see declaration of 'gzclearerr'\n<work>\\gzlib.c(571): error C2069: cast of 'void' term to non-'void'\n"
+ },
+ {
+  "name": "gzclose",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzclose.c\n<work>\\gzclose.c(24): error C2198: 'int gzclose_w(gzFile)': too few arguments for call\n<work>\\gzclose.c(28): error C2198: 'int gzclose_r(gzFile)': too few arguments for call\n"
+ },
+ {
+  "name": "gzclose_r",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzread.c\n<work>\\gzread.c(717): error C2371: 'gzclose_r': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1772): note: see declaration of 'gzclose_r'\n<work>\\gzread.c(739): error C2198: 'void gz_error(gz_statep,int,const char *)': too few arguments for call\n"
+ },
+ {
+  "name": "gzclose_w",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzwrite.c\n<work>\\gzwrite.c(745): error C2198: 'int gz_zero(gz_statep)': too few arguments for call\n"
+ },
+ {
+  "name": "gzdirect",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "gzdopen",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzlib.c\n<work>\\gzlib.c(303): error C2040: 'gzdopen': 'unsigned __int64 (int,__int64)' differs in levels of indirection from 'gzFile (int,const char *)'\n"
+ },
+ {
+  "name": "gzeof",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "gzerror",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzlib.c\n<work>\\gzlib.c(528): error C2040: 'gzerror': 'unsigned __int64 (st_180006420_0 *,unsigned int *)' differs in levels of indirection from 'const char *(gzFile,int *)'\n"
+ },
+ {
+  "name": "gzflush",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "gzfread",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzread.c\n<work>\\gzread.c(504): error C2198: 'z_size_t gz_read(gz_statep,voidp,z_size_t)': too few arguments for call\n"
+ },
+ {
+  "name": "gzfwrite",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzwrite.c\n<work>\\gzwrite.c(309): error C2198: 'z_size_t gz_write(gz_statep,voidpc,z_size_t)': too few arguments for call\n"
+ },
+ {
+  "name": "gzgetc",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzread.c\n<work>\\gzread.c(553): error C2198: 'void gz_error(gz_statep,int,const char *)': too few arguments for call\n"
+ },
+ {
+  "name": "gzgetc_",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzread.c\n<work>\\gzread.c(637): error C2036: 'void *': unknown size\n"
+ },
+ {
+  "name": "gzgets",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzread.c\n<work>\\gzread.c(684): error C2198: 'void gz_error(gz_statep,int,const char *)': too few arguments for call\n<work>\\gzread.c(708): error C2168: 'memchr': too few actual parameters for intrinsic function\n"
+ },
+ {
+  "name": "gzoffset",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzlib.c\n<work>\\gzlib.c(494): error C2371: 'gzoffset': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(2029): note: see declaration of 'gzoffset'\n"
+ },
+ {
+  "name": "gzoffset64",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "gzopen",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzlib.c\n<work>\\gzlib.c(293): error C2040: 'gzopen': 'void (unsigned long,unsigned long)' differs in levels of indirection from 'gzFile (const char *,const char *)'\n<work>\\gzlib.c(295): error C2198: 'gzFile gz_open(const void *,int,const char *)': too few arguments for call\n"
+ },
+ {
+  "name": "gzopen64",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzlib.c\n<work>\\gzlib.c(331): error C2371: 'gzopen64': redefinition; different basic types\n<repo>\\third_party\\zlib\\gzguts.h(157): note: see declaration of 'gzopen64'\n"
+ },
+ {
+  "name": "gzopen_w",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzlib.c\n<work>\\gzlib.c(321): error C2040: 'gzopen_w': 'void (unsigned long,unsigned long)' differs in levels of indirection from 'gzFile (const wchar_t *,const char *)'\n<work>\\gzlib.c(323): error C2198: 'gzFile gz_open(const void *,int,const char *)': too few arguments for call\n"
+ },
+ {
+  "name": "gzprintf",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzwrite.c\n<work>\\gzwrite.c(513): error C2371: 'gzprintf': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1556): note: see declaration of 'gzprintf'\n<work>\\gzwrite.c(522): error C2198: 'int gzvprintf(gzFile,const char *,va_list)': too few arguments for call\n"
+ },
+ {
+  "name": "gzputc",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzwrite.c\n<work>\\gzwrite.c(355): error C2371: 'gzputc': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1614): note: see declaration of 'gzputc'\n<work>\\gzwrite.c(376): error C2110: '+': cannot add two pointers\n"
+ },
+ {
+  "name": "gzputs",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzwrite.c\n<work>\\gzwrite.c(413): error C2371: 'gzputs': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1582): note: see declaration of 'gzputs'\n<work>\\gzwrite.c(429): error C2198: 'void gz_error(gz_statep,int,const char *)': too few arguments for call\n"
+ },
+ {
+  "name": "gzread",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzread.c\n<work>\\gzread.c(446): error C2198: 'void gz_error(gz_statep,int,const char *)': too few arguments for call\n<work>\\gzread.c(461): error C2198: 'void gz_error(gz_statep,int,const char *)': too few arguments for call\n"
+ },
+ {
+  "name": "gzrewind",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "gzseek",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzlib.c\n<work>\\gzlib.c(442): error C2371: 'gzseek': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(2027): note: see declaration of 'gzseek'\n<work>\\gzlib.c(446): error C2198: '__int64 gzseek64(gzFile,__int64,int)': too few arguments for call\n"
+ },
+ {
+  "name": "gzseek64",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "gzsetparams",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzwrite.c\n<work>\\gzwrite.c(690): error C2198: 'void gz_error(gz_statep,int,const char *)': too few arguments for call\n"
+ },
+ {
+  "name": "gztell",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzlib.c\n<work>\\gzlib.c(475): error C2371: 'gztell': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(2028): note: see declaration of 'gztell'\n"
+ },
+ {
+  "name": "gztell64",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "gzungetc",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzread.c\n<work>\\gzread.c(623): error C2036: 'void *': unknown size\n<work>\\gzread.c(623): error C2036: 'void *': unknown size\n"
+ },
+ {
+  "name": "gzvprintf",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzwrite.c\n<work>\\gzwrite.c(438): error C2371: 'gzvprintf': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(2058): note: see declaration of 'gzvprintf'\n<work>\\gzwrite.c(461): error C2198: 'void gz_error(gz_statep,int,const char *)': too few arguments for call\n"
+ },
+ {
+  "name": "gzwrite",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: gzwrite.c\n<work>\\gzwrite.c(280): error C2198: 'void gz_error(gz_statep,int,const char *)': too few arguments for call\n"
+ },
+ {
+  "name": "inflate",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile:  term to non-'void'\n<work>\\inflate.c(1165): error C2113: '-': pointer can only be subtracted from another pointer\n<work>\\inflate.c(1211): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(1220): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(1223): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(1227): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(1234): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(1234): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(1235): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(1241): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(1243): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(1250): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(1259): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(1262): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(1266): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(1273): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(1273): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(1274): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(1280): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(1282): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(1290): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(1294): error C2296: '&': not valid as left operand has type 'char *'\n<work>\\inflate.c(1297): error C2296: '&': not valid as left operand has type 'char *'\n<work>\\inflate.c(1298): error C2296: '&': not valid as left operand has type 'char *'\n<work>\\inflate.c(1298): error C2168: 'memcpy': too few actual parameters for intrinsic function\n<work>\\inflate.c(1300): error C2113: '-': pointer can only be subtracted from another pointer\n<work>\\inflate.c(1300): fatal error C1003: error count exceeds 100; stopping compilation\n"
+ },
+ {
+  "name": "inflateBack",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: nfback.c(852): error C2069: cast of 'void' term to non-'void'\n<work>\\infback.c(857): error C2069: cast of 'void' term to non-'void'\n<work>\\infback.c(858): error C2069: cast of 'void' term to non-'void'\n<work>\\infback.c(858): error C2069: cast of 'void' term to non-'void'\n<work>\\infback.c(864): error C2063: 'v11': not a function\n<work>\\infback.c(869): error C2069: cast of 'void' term to non-'void'\n<work>\\infback.c(871): error C2069: cast of 'void' term to non-'void'\n<work>\\infback.c(878): error C2036: 'void *': unknown size\n<work>\\infback.c(883): error C2065: 'true': undeclared identifier\n<work>\\infback.c(887): error C2063: 'a1': not a function\n<work>\\infback.c(896): error C2069: cast of 'void' term to non-'void'\n<work>\\infback.c(896): error C2036: 'void *': unknown size\n<work>\\infback.c(934): error C2069: cast of 'void' term to non-'void'\n<work>\\infback.c(935): error C2069: cast of 'void' term to non-'void'\n<work>\\infback.c(938): error C2063: 'v100': not a function\n<work>\\infback.c(949): error C2069: cast of 'void' term to non-'void'\n<work>\\infback.c(985): error C2063: 'v11': not a function\n<work>\\infback.c(992): error C2069: cast of 'void' term to non-'void'\n<work>\\infback.c(998): error C2069: cast of 'void' term to non-'void'\n<work>\\infback.c(1002): error C2069: cast of 'void' term to non-'void'\n<work>\\infback.c(1004): error C2069: cast of 'void' term to non-'void'\n<work>\\infback.c(1004): error C2069: cast of 'void' term to non-'void'\n<work>\\infback.c(1012): error C2063: 'v11': not a function\n<work>\\infback.c(1020): error C2069: cast of 'void' term to non-'void'\n<work>\\infback.c(1023): error C2069: cast of 'void' term to non-'void'\n<work>\\infback.c(1029): error C2036: 'void *': unknown size\n<work>\\infback.c(1038): error C2063: 'a1': not a function\n<work>\\infback.c(1048): error C2069: cast of 'void' term to non-'void'\n<work>\\infback.c(1048): error C2036: 'void *': unknown size\n<work>\\infback.c(1048): fatal error C1003: error count exceeds 100; stopping compilation\n"
+ },
+ {
+  "name": "inflateBackEnd",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: infback.c\n<work>\\infback.c(594): error C2064: term does not evaluate to a function taking 0 arguments\n"
+ },
+ {
+  "name": "inflateBackInit_",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: infback.c\n<work>\\infback.c(91): error C2063: 'v1': not a function\n"
+ },
+ {
+  "name": "inflateCodesUsed",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(1449): error C2371: 'inflateCodesUsed': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(2049): note: see declaration of 'inflateCodesUsed'\n<work>\\inflate.c(1474): error C2113: '-': pointer can only be subtracted from another pointer\n"
+ },
+ {
+  "name": "inflateCopy",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(1344): error C2016: C requires that a struct or union have at least one member\n<work>\\inflate.c(1375): error C2061: syntax error: identifier 'uint128_t'\n<work>\\inflate.c(1376): error C2061: syntax error: identifier 'field_10'\n<work>\\inflate.c(1376): error C2059: syntax error: ';'\n<work>\\inflate.c(1379): error C2061: syntax error: identifier 'field_30'\n<work>\\inflate.c(1379): error C2059: syntax error: ';'\n<work>\\inflate.c(1380): error C2061: syntax error: identifier 'field_40'\n<work>\\inflate.c(1380): error C2059: syntax error: ';'\n<work>\\inflate.c(1382): error C2059: syntax error: '}'\n<work>\\inflate.c(1384): error C2143: syntax error: missing ')' before '*'\n<work>\\inflate.c(1384): error C2143: syntax error: missing '{' before '*'\n<work>\\inflate.c(1384): error C2059: syntax error: 'type'\n<work>\\inflate.c(1384): error C2059: syntax error: ')'\n"
+ },
+ {
+  "name": "inflateEnd",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(1207): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\inflate.c(1208): error C2064: term does not evaluate to a function taking 0 arguments\n"
+ },
+ {
+  "name": "inflateGetDictionary",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "inflateGetHeader",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "inflateInit2_",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(255): error C2063: 'v5': not a function\n<work>\\inflate.c(285): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\inflate.c(301): error C2064: term does not evaluate to a function taking 0 arguments\n"
+ },
+ {
+  "name": "inflateInit_",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(222): error C2371: 'inflateInit_': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1915): note: see declaration of 'inflateInit_'\n<work>\\inflate.c(224): error C2198: 'int inflateInit2_(z_streamp,int,const char *,int)': too few arguments for call\n"
+ },
+ {
+  "name": "inflateMark",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "inflatePrime",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(259): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(274): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(279): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(259): error C2036: 'void *': unknown size\n<work>\\inflate.c(269): error C2036: 'void *': unknown size\n<work>\\inflate.c(274): error C2036: 'void *': unknown size\n<work>\\inflate.c(278): error C2036: 'void *': unknown size\n<work>\\inflate.c(279): error C2036: 'void *': unknown size\n<work>\\inflate.c(279): error C2036: 'void *': unknown size\n"
+ },
+ {
+  "name": "inflateReset",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile:  term does not evaluate to a function taking 0 arguments\n<work>\\inflate.c(180): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(182): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(200): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(207): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(208): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(209): error C2036: 'void *': unknown size\n<work>\\inflate.c(170): error C2036: 'void *': unknown size\n<work>\\inflate.c(173): error C2036: 'void *': unknown size\n<work>\\inflate.c(173): error C2036: 'void *': unknown size\n<work>\\inflate.c(175): error C2036: 'void *': unknown size\n<work>\\inflate.c(178): error C2036: 'void *': unknown size\n<work>\\inflate.c(180): error C2036: 'void *': unknown size\n<work>\\inflate.c(180): error C2036: 'void *': unknown size\n<work>\\inflate.c(182): error C2036: 'void *': unknown size\n<work>\\inflate.c(182): error C2036: 'void *': unknown size\n<work>\\inflate.c(183): error C2036: 'void *': unknown size\n<work>\\inflate.c(184): error C2036: 'void *': unknown size\n<work>\\inflate.c(200): error C2036: 'void *': unknown size\n<work>\\inflate.c(202): error C2036: 'void *': unknown size\n<work>\\inflate.c(207): error C2036: 'void *': unknown size\n<work>\\inflate.c(208): error C2036: 'void *': unknown size\n<work>\\inflate.c(210): error C2036: 'void *': unknown size\n<work>\\inflate.c(211): error C2036: 'void *': unknown size\n<work>\\inflate.c(212): error C2036: 'void *': unknown size\n<work>\\inflate.c(213): error C2036: 'void *': unknown size\n<work>\\inflate.c(214): error C2036: 'void *': unknown size\n<work>\\inflate.c(215): error C2036: 'void *': unknown size\n<work>\\inflate.c(216): error C2036: 'void *': unknown size\n<work>\\inflate.c(217): error C2036: 'void *': unknown size\n<work>\\inflate.c(218): error C2036: 'void *': unknown size\n<work>\\inflate.c(219): error C2036: 'void *': unknown size\n<work>\\inflate.c(220): error C2036: 'void *': unknown size\n"
+ },
+ {
+  "name": "inflateReset2",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(196): error C2064: term does not evaluate to a function taking 0 arguments\n"
+ },
+ {
+  "name": "inflateResetKeep",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(138): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(145): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(146): error C2069: cast of 'void' term to non-'void'\n<work>\\inflate.c(147): error C2036: 'void *': unknown size\n<work>\\inflate.c(138): error C2036: 'void *': unknown size\n<work>\\inflate.c(140): error C2036: 'void *': unknown size\n<work>\\inflate.c(145): error C2036: 'void *': unknown size\n<work>\\inflate.c(146): error C2036: 'void *': unknown size\n<work>\\inflate.c(148): error C2036: 'void *': unknown size\n<work>\\inflate.c(149): error C2036: 'void *': unknown size\n<work>\\inflate.c(150): error C2036: 'void *': unknown size\n<work>\\inflate.c(151): error C2036: 'void *': unknown size\n<work>\\inflate.c(152): error C2036: 'void *': unknown size\n<work>\\inflate.c(153): error C2036: 'void *': unknown size\n<work>\\inflate.c(154): error C2036: 'void *': unknown size\n<work>\\inflate.c(155): error C2036: 'void *': unknown size\n<work>\\inflate.c(156): error C2036: 'void *': unknown size\n<work>\\inflate.c(157): error C2036: 'void *': unknown size\n<work>\\inflate.c(158): error C2036: 'void *': unknown size\n"
+ },
+ {
+  "name": "inflateSetDictionary",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "inflateSync",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(1429): error C2064: term does not evaluate to a function taking 0 arguments\n"
+ },
+ {
+  "name": "inflateSyncPoint",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "inflateUndermine",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "inflateValidate",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "inflate_fast",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: id *': unknown size\n<work>\\inffast.c(674): error C2069: cast of 'void' term to non-'void'\n<work>\\inffast.c(676): error C2036: 'void *': unknown size\n<work>\\inffast.c(694): error C2036: 'void *': unknown size\n<work>\\inffast.c(698): error C2036: 'void *': unknown size\n<work>\\inffast.c(715): error C2036: 'void *': unknown size\n<work>\\inffast.c(721): error C2036: 'void *': unknown size\n<work>\\inffast.c(762): error C2036: 'void *': unknown size\n<work>\\inffast.c(766): error C2036: 'void *': unknown size\n<work>\\inffast.c(874): error C2036: 'void *': unknown size\n<work>\\inffast.c(878): error C2036: 'void *': unknown size\n<work>\\inffast.c(887): error C2036: 'void *': unknown size\n<work>\\inffast.c(891): error C2036: 'void *': unknown size\n<work>\\inffast.c(897): error C2069: cast of 'void' term to non-'void'\n<work>\\inffast.c(905): error C2069: cast of 'void' term to non-'void'\n<work>\\inffast.c(911): error C2036: 'void *': unknown size\n<work>\\inffast.c(915): error C2036: 'void *': unknown size\n<work>\\inffast.c(928): error C2036: 'void *': unknown size\n<work>\\inffast.c(932): error C2036: 'void *': unknown size\n<work>\\inffast.c(434): error C2036: 'void *': unknown size\n<work>\\inffast.c(436): error C2036: 'void *': unknown size\n<work>\\inffast.c(444): error C2036: 'void *': unknown size\n<work>\\inffast.c(446): error C2036: 'void *': unknown size\n<work>\\inffast.c(454): error C2036: 'void *': unknown size\n<work>\\inffast.c(457): error C2036: 'void *': unknown size\n<work>\\inffast.c(466): error C2036: 'void *': unknown size\n<work>\\inffast.c(473): error C2036: 'void *': unknown size\n<work>\\inffast.c(481): error C2036: 'void *': unknown size\n<work>\\inffast.c(511): error C2036: 'void *': unknown size\n<work>\\inffast.c(641): error C2036: 'void *': unknown size\n<work>\\inffast.c(657): error C2036: 'void *': unknown size\n<work>\\inffast.c(674): error C2036: 'void *': unknown size\n<work>\\inffast.c(897): error C2036: 'void *': unknown size\n<work>\\inffast.c(905): error C2036: 'void *': unknown size\n"
+ },
+ {
+  "name": "inflate_fixed",
+  "compiles": true,
+  "links": false,
+  "tests_pass": false,
+  "error": "link:    Creating library <work>\\zdll.lib and object <work>\\zdll.exp\ninftrees.obj : error LNK2001: unresolved external symbol g_1800150d0\ninftrees.obj : error LNK2001: unresolved external symbol g_1800158d0\n<work>\\zlib1.dll : fatal error LNK1120: 2 unresolved externals\n"
+ },
+ {
+  "name": "inflate_table",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: e\n<work>\\inftrees.c(261): error C2036: 'void *': unknown size\n<work>\\inftrees.c(261): error C2036: 'void *': unknown size\n<work>\\inftrees.c(261): error C2036: 'void *': unknown size\n<work>\\inftrees.c(262): error C2036: 'void *': unknown size\n<work>\\inftrees.c(262): error C2036: 'void *': unknown size\n<work>\\inftrees.c(262): error C2036: 'void *': unknown size\n<work>\\inftrees.c(263): error C2036: 'void *': unknown size\n<work>\\inftrees.c(263): error C2036: 'void *': unknown size\n<work>\\inftrees.c(263): error C2036: 'void *': unknown size\n<work>\\inftrees.c(264): error C2036: 'void *': unknown size\n<work>\\inftrees.c(264): error C2036: 'void *': unknown size\n<work>\\inftrees.c(264): error C2036: 'void *': unknown size\n<work>\\inftrees.c(265): error C2036: 'void *': unknown size\n<work>\\inftrees.c(265): error C2036: 'void *': unknown size\n<work>\\inftrees.c(265): error C2036: 'void *': unknown size\n<work>\\inftrees.c(266): error C2036: 'void *': unknown size\n<work>\\inftrees.c(266): error C2036: 'void *': unknown size\n<work>\\inftrees.c(266): error C2036: 'void *': unknown size\n<work>\\inftrees.c(267): error C2036: 'void *': unknown size\n<work>\\inftrees.c(267): error C2036: 'void *': unknown size\n<work>\\inftrees.c(267): error C2036: 'void *': unknown size\n<work>\\inftrees.c(268): error C2036: 'void *': unknown size\n<work>\\inftrees.c(268): error C2036: 'void *': unknown size\n<work>\\inftrees.c(268): error C2036: 'void *': unknown size\n<work>\\inftrees.c(269): error C2036: 'void *': unknown size\n<work>\\inftrees.c(269): error C2036: 'void *': unknown size\n<work>\\inftrees.c(269): error C2036: 'void *': unknown size\n<work>\\inftrees.c(271): error C2036: 'void *': unknown size\n<work>\\inftrees.c(271): error C2036: 'void *': unknown size\n<work>\\inftrees.c(271): error C2036: 'void *': unknown size\n<work>\\inftrees.c(442): error C2110: '+': cannot add two pointers\n<work>\\inftrees.c(443): error C2110: '+': cannot add two pointers\n<work>\\inftrees.c(444): error C2110: '+': cannot add two pointers\n"
+ },
+ {
+  "name": "init_block",
+  "compiles": true,
+  "links": true,
+  "tests_pass": false,
+  "error": "tests failed: FAIL example: exit code 0xc0000005\nFAIL minigzip -1 in.dat: exit code 0xc0000005\nFAIL minigzip -6 in.dat: exit code 0xc0000005\nFAIL minigzip -9 in.dat: exit code 0xc0000005\nFAIL minigzip -1 in.dat: exit code 0xc0000005\nFAIL minigzip -6 in.dat: exit code 0xc0000005\nFAIL minigzip -9 in.dat: exit code 0xc0000005\nFAIL minigzip -1 in.dat: exit code 0xc0000005\nFAIL minigzip -6 in.dat: exit code 0xc0000005\nFAIL minigzip -9 in.dat: exit code 0xc0000005\n"
+ },
+ {
+  "name": "longest_match",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: deflate.c\n<work>\\deflate.c(1494): error C2110: '+': cannot add two pointers\n<work>\\deflate.c(1495): error C2110: '+': cannot add two pointers\n<work>\\deflate.c(1557): error C2296: '&': not valid as left operand has type 'char *'\n"
+ },
+ {
+  "name": "pqdownheap",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "read_buf",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "scan_tree",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "send_all_trees",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: trees.c\n<work>\\trees.c(986): error C2198: 'void send_tree(deflate_state *,ct_data *,int)': too few arguments for call\n<work>\\trees.c(986): error C2561: 'send_all_trees': function must return a value\n<work>\\trees.c(852): note: see declaration of 'send_all_trees'\n"
+ },
+ {
+  "name": "send_tree",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: trees.c\n<work>\\trees.c(929): error C2297: '|': not valid as right operand has type 'char [2]'\n<work>\\trees.c(954): error C2297: '|': not valid as right operand has type 'char [2]'\n<work>\\trees.c(1002): error C2297: '|': not valid as right operand has type 'char [2]'\n<work>\\trees.c(1046): error C2297: '|': not valid as right operand has type 'char [2]'\n"
+ },
+ {
+  "name": "slide_hash",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "syncsearch",
+  "compiles": true,
+  "links": true,
+  "tests_pass": false,
+  "error": "tests failed: FAIL example: exit code 1\nFAIL infcover: exit code 0xc0000409\n"
+ },
+ {
+  "name": "uncompress",
+  "compiles": true,
+  "links": true,
+  "tests_pass": false,
+  "error": "tests failed: FAIL example: exit code 1\n"
+ },
+ {
+  "name": "uncompress2",
+  "compiles": true,
+  "links": true,
+  "tests_pass": false,
+  "error": "tests failed: FAIL example: exit code 1\n"
+ },
+ {
+  "name": "uncompress2_z",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: uncompr.c\n<work>\\uncompr.c(29): error C2371: 'uncompress2_z': redefinition; different basic types\n<repo>\\third_party\\zlib\\zlib.h(1341): note: see declaration of 'uncompress2_z'\n"
+ },
+ {
+  "name": "uncompress_z",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "updatewindow",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: inflate.c\n<work>\\inflate.c(302): error C2064: term does not evaluate to a function taking 0 arguments\n<work>\\inflate.c(326): error C2168: 'memcpy': too few actual parameters for intrinsic function\n"
+ },
+ {
+  "name": "zError",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: zutil.c\n<work>\\zutil.c(162): error C2040: 'zError': '__int64 (unsigned int)' differs in levels of indirection from 'const char *(int)'\n"
+ },
+ {
+  "name": "zcalloc",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: zutil.c\n<work>\\zutil.c(324): error C2040: 'zcalloc': 'void (unsigned long,unsigned long,unsigned long)' differs in levels of indirection from 'voidpf (voidpf,unsigned int,unsigned int)'\n<work>\\zutil.c(326): error C2198: 'void *malloc(size_t)': too few arguments for call\n"
+ },
+ {
+  "name": "zcfree",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "zlibCompileFlags",
+  "compiles": true,
+  "links": true,
+  "tests_pass": true,
+  "error": null
+ },
+ {
+  "name": "zlibVersion",
+  "compiles": false,
+  "links": false,
+  "tests_pass": false,
+  "error": "compile: zutil.c\n<work>\\zutil.c(48): error C2040: 'zlibVersion': '__int64 (void)' differs in levels of indirection from 'const char *(void)'\n"
+ }
+]
