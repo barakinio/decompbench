@@ -1,0 +1,115 @@
+{
+ "label": "gpt62i-chat-blind",
+ "task": "chat-blind-s100-1",
+ "runner": "chat",
+ "condition": "blind",
+ "project": "libxml2",
+ "config": "msvc-O2",
+ "sample": 100,
+ "seed": 1,
+ "decompiler": "ghidra",
+ "date": "2026-12-08",
+ "chat": {
+  "batches": [
+   {
+    "prompt": "prompt-01.md",
+    "ids": 13,
+    "returned": 13,
+    "model": "GPT-6.2 Instant",
+    "seconds": 38.0,
+    "input_tokens_est": 6093,
+    "output_tokens_est": 4226
+   },
+   {
+    "prompt": "prompt-02.md",
+    "ids": 18,
+    "returned": 18,
+    "model": "GPT-6.2 Instant",
+    "seconds": 42.0,
+    "input_tokens_est": 6181,
+    "output_tokens_est": 4294
+   },
+   {
+    "prompt": "prompt-03.md",
+    "ids": 4,
+    "returned": 4,
+    "model": "GPT-6.2 Instant",
+    "seconds": 35.0,
+    "input_tokens_est": 4775,
+    "output_tokens_est": 3701
+   },
+   {
+    "prompt": "prompt-04.md",
+    "ids": 6,
+    "returned": 6,
+    "model": "GPT-6.2 Instant",
+    "seconds": 45.0,
+    "input_tokens_est": 6300,
+    "output_tokens_est": 4724
+   },
+   {
+    "prompt": "prompt-05.md",
+    "ids": 3,
+    "returned": 3,
+    "model": "GPT-6.2 Instant",
+    "seconds": 16.0,
+    "input_tokens_est": 2048,
+    "output_tokens_est": 1242
+   },
+   {
+    "prompt": "prompt-06.md",
+    "ids": 2,
+    "returned": 2,
+    "model": "GPT-6.2 Instant",
+    "seconds": 28.0,
+    "input_tokens_est": 6171,
+    "output_tokens_est": 3021
+   },
+   {
+    "prompt": "prompt-07.md",
+    "ids": 12,
+    "returned": 12,
+    "model": "GPT-6.2 Instant",
+    "seconds": 42.0,
+    "input_tokens_est": 5507,
+    "output_tokens_est": 3834
+   },
+   {
+    "prompt": "prompt-08.md",
+    "ids": 17,
+    "returned": 17,
+    "model": "GPT-6.2 Instant",
+    "seconds": 48.0,
+    "input_tokens_est": 6020,
+    "output_tokens_est": 4455
+   },
+   {
+    "prompt": "prompt-09.md",
+    "ids": 8,
+    "returned": 8,
+    "model": "GPT-6.2 Instant",
+    "seconds": 38.0,
+    "input_tokens_est": 5221,
+    "output_tokens_est": 3722
+   },
+   {
+    "prompt": "prompt-10.md",
+    "ids": 17,
+    "returned": 17,
+    "model": "GPT-6.2 Instant",
+    "seconds": 44.0,
+    "input_tokens_est": 6305,
+    "output_tokens_est": 3995
+   }
+  ],
+  "models": [
+   "GPT-6.2 Instant"
+  ],
+  "seconds": 376.0,
+  "input_tokens_est": 54621,
+  "output_tokens_est": 37214,
+  "token_counts": "estimated as characters / 4"
+ },
+ "functions": 100,
+ "returned_code": 100
+}
