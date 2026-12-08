@@ -1,0 +1,750 @@
+{
+ "image_base": "0x180000000",
+ "functions": {
+  "_tr_align": {
+   "renamed": {
+    "sub_1800101d0": "_tr_align"
+   },
+   "left": []
+  },
+  "_tr_flush_bits": {
+   "renamed": {
+    "sub_180010140": "_tr_flush_bits"
+   },
+   "left": []
+  },
+  "_tr_flush_block": {
+   "renamed": {
+    "sub_18000fdb0": "init_block",
+    "sub_180011620": "compress_block",
+    "sub_18000ffc0": "_tr_stored_block",
+    "sub_180011a80": "send_tree",
+    "sub_180010d40": "build_tree",
+    "sub_180010350": "_tr_flush_block"
+   },
+   "left": []
+  },
+  "_tr_init": {
+   "renamed": {
+    "sub_18000fdb0": "init_block",
+    "sub_18000fd40": "_tr_init"
+   },
+   "left": []
+  },
+  "_tr_stored_block": {
+   "renamed": {
+    "sub_18000ffc0": "_tr_stored_block"
+   },
+   "left": []
+  },
+  "adler32": {
+   "renamed": {},
+   "left": []
+  },
+  "adler32_combine": {
+   "renamed": {},
+   "left": []
+  },
+  "adler32_combine64": {
+   "renamed": {},
+   "left": []
+  },
+  "adler32_z": {
+   "renamed": {},
+   "left": []
+  },
+  "build_tree": {
+   "renamed": {
+    "sub_180010d40": "build_tree"
+   },
+   "left": []
+  },
+  "compress": {
+   "renamed": {},
+   "left": []
+  },
+  "compress2": {
+   "renamed": {},
+   "left": []
+  },
+  "compress2_z": {
+   "renamed": {},
+   "left": []
+  },
+  "compressBound": {
+   "renamed": {},
+   "left": []
+  },
+  "compressBound_z": {
+   "renamed": {},
+   "left": []
+  },
+  "compress_block": {
+   "renamed": {
+    "sub_180011620": "compress_block"
+   },
+   "left": []
+  },
+  "compress_z": {
+   "renamed": {},
+   "left": []
+  },
+  "copy_back": {
+   "renamed": {
+    "sub_18000bc40": "copy_back"
+   },
+   "left": []
+  },
+  "crc32": {
+   "renamed": {},
+   "left": []
+  },
+  "crc32_combine": {
+   "renamed": {},
+   "left": []
+  },
+  "crc32_combine64": {
+   "renamed": {},
+   "left": []
+  },
+  "crc32_combine_gen": {
+   "renamed": {},
+   "left": []
+  },
+  "crc32_combine_gen64": {
+   "renamed": {},
+   "left": []
+  },
+  "crc32_combine_op": {
+   "renamed": {},
+   "left": []
+  },
+  "crc32_z": {
+   "renamed": {},
+   "left": []
+  },
+  "deflate": {
+   "renamed": {
+    "sub_180004940": "flush_pending",
+    "sub_18000ffc0": "_tr_stored_block",
+    "sub_1800101d0": "_tr_align",
+    "sub_180004fa0": "deflate_huff",
+    "sub_1800052a0": "deflate_rle",
+    "sub_1800049a0": "deflate_stored",
+    "sub_180010140": "_tr_flush_bits"
+   },
+   "left": []
+  },
+  "deflateBound": {
+   "renamed": {},
+   "left": []
+  },
+  "deflateBound_z": {
+   "renamed": {},
+   "left": []
+  },
+  "deflateCopy": {
+   "renamed": {},
+   "left": []
+  },
+  "deflateEnd": {
+   "renamed": {},
+   "left": []
+  },
+  "deflateGetDictionary": {
+   "renamed": {},
+   "left": []
+  },
+  "deflateInit2_": {
+   "renamed": {
+    "sub_180012360": "zcfree",
+    "sub_180012350": "zcalloc"
+   },
+   "left": []
+  },
+  "deflateInit_": {
+   "renamed": {},
+   "left": []
+  },
+  "deflateParams": {
+   "renamed": {
+    "sub_1800044e0": "slide_hash"
+   },
+   "left": []
+  },
+  "deflatePending": {
+   "renamed": {},
+   "left": []
+  },
+  "deflatePrime": {
+   "renamed": {
+    "sub_180010140": "_tr_flush_bits"
+   },
+   "left": []
+  },
+  "deflateReset": {
+   "renamed": {},
+   "left": []
+  },
+  "deflateResetKeep": {
+   "renamed": {
+    "sub_18000fd40": "_tr_init"
+   },
+   "left": []
+  },
+  "deflateSetDictionary": {
+   "renamed": {
+    "sub_180002b40": "fill_window"
+   },
+   "left": []
+  },
+  "deflateSetHeader": {
+   "renamed": {},
+   "left": []
+  },
+  "deflateTune": {
+   "renamed": {},
+   "left": []
+  },
+  "deflateUsed": {
+   "renamed": {},
+   "left": []
+  },
+  "deflate_fast": {
+   "renamed": {
+    "sub_180010140": "_tr_flush_bits",
+    "sub_180010350": "_tr_flush_block",
+    "sub_180006790": "longest_match",
+    "sub_180002b40": "fill_window",
+    "sub_180005a80": "deflate_fast"
+   },
+   "left": []
+  },
+  "deflate_huff": {
+   "renamed": {
+    "sub_180010140": "_tr_flush_bits",
+    "sub_180010350": "_tr_flush_block",
+    "sub_180002b40": "fill_window",
+    "sub_180004fa0": "deflate_huff"
+   },
+   "left": []
+  },
+  "deflate_rle": {
+   "renamed": {
+    "sub_180010140": "_tr_flush_bits",
+    "sub_180010350": "_tr_flush_block",
+    "sub_180002b40": "fill_window",
+    "sub_1800052a0": "deflate_rle"
+   },
+   "left": []
+  },
+  "deflate_slow": {
+   "renamed": {
+    "sub_180010140": "_tr_flush_bits",
+    "sub_180010350": "_tr_flush_block",
+    "sub_180006790": "longest_match",
+    "sub_180002b40": "fill_window",
+    "sub_180006020": "deflate_slow"
+   },
+   "left": []
+  },
+  "deflate_stored": {
+   "renamed": {
+    "sub_180010140": "_tr_flush_bits",
+    "sub_18000ffc0": "_tr_stored_block",
+    "sub_1800049a0": "deflate_stored"
+   },
+   "left": []
+  },
+  "fill_window": {
+   "renamed": {
+    "sub_180002b40": "fill_window"
+   },
+   "left": []
+  },
+  "flush_pending": {
+   "renamed": {
+    "sub_180010140": "_tr_flush_bits",
+    "sub_180004940": "flush_pending"
+   },
+   "left": []
+  },
+  "get_crc_table": {
+   "renamed": {},
+   "left": []
+  },
+  "gz_comp": {
+   "renamed": {
+    "sub_180007220": "gz_error",
+    "sub_180008f00": "gz_init",
+    "sub_180009180": "gz_comp"
+   },
+   "left": []
+  },
+  "gz_decomp": {
+   "renamed": {
+    "sub_180007220": "gz_error",
+    "sub_1800084e0": "gz_load",
+    "sub_1800085b0": "gz_decomp"
+   },
+   "left": []
+  },
+  "gz_error": {
+   "renamed": {
+    "sub_180007220": "gz_error"
+   },
+   "left": [
+    "sub_180006ea0"
+   ]
+  },
+  "gz_fetch": {
+   "renamed": {
+    "sub_1800084e0": "gz_load",
+    "sub_180007220": "gz_error",
+    "sub_180007cd0": "gz_look",
+    "sub_1800085b0": "gz_decomp",
+    "sub_1800082f0": "gz_fetch"
+   },
+   "left": []
+  },
+  "gz_init": {
+   "renamed": {
+    "sub_180007220": "gz_error",
+    "sub_180008f00": "gz_init"
+   },
+   "left": []
+  },
+  "gz_load": {
+   "renamed": {
+    "sub_180007220": "gz_error",
+    "sub_1800084e0": "gz_load"
+   },
+   "left": []
+  },
+  "gz_look": {
+   "renamed": {
+    "sub_180007220": "gz_error",
+    "sub_1800084e0": "gz_load",
+    "sub_180007cd0": "gz_look"
+   },
+   "left": []
+  },
+  "gz_open": {
+   "renamed": {
+    "sub_180006aa0": "gz_open"
+   },
+   "left": [
+    "sub_180006ea0"
+   ]
+  },
+  "gz_read": {
+   "renamed": {
+    "sub_1800085b0": "gz_decomp",
+    "sub_1800084e0": "gz_load",
+    "sub_1800082f0": "gz_fetch",
+    "sub_180007220": "gz_error",
+    "sub_180007640": "gz_read"
+   },
+   "left": []
+  },
+  "gz_vacate": {
+   "renamed": {
+    "sub_180009180": "gz_comp",
+    "sub_180009030": "gz_vacate"
+   },
+   "left": []
+  },
+  "gz_write": {
+   "renamed": {
+    "sub_180009180": "gz_comp",
+    "sub_180008b50": "gz_zero",
+    "sub_180008f00": "gz_init",
+    "sub_180008800": "gz_write"
+   },
+   "left": []
+  },
+  "gz_zero": {
+   "renamed": {
+    "sub_180009180": "gz_comp",
+    "sub_180008f00": "gz_init",
+    "sub_180008b50": "gz_zero"
+   },
+   "left": []
+  },
+  "gzbuffer": {
+   "renamed": {},
+   "left": []
+  },
+  "gzclearerr": {
+   "renamed": {},
+   "left": []
+  },
+  "gzclose": {
+   "renamed": {},
+   "left": []
+  },
+  "gzclose_r": {
+   "renamed": {
+    "sub_180007220": "gz_error"
+   },
+   "left": []
+  },
+  "gzclose_w": {
+   "renamed": {
+    "sub_180007220": "gz_error",
+    "sub_180009180": "gz_comp",
+    "sub_180008b50": "gz_zero"
+   },
+   "left": []
+  },
+  "gzdirect": {
+   "renamed": {
+    "sub_180007cd0": "gz_look"
+   },
+   "left": []
+  },
+  "gzdopen": {
+   "renamed": {
+    "sub_180006aa0": "gz_open"
+   },
+   "left": [
+    "sub_180006ea0"
+   ]
+  },
+  "gzeof": {
+   "renamed": {},
+   "left": []
+  },
+  "gzerror": {
+   "renamed": {},
+   "left": []
+  },
+  "gzflush": {
+   "renamed": {
+    "sub_180009180": "gz_comp",
+    "sub_180008b50": "gz_zero",
+    "sub_180007220": "gz_error"
+   },
+   "left": []
+  },
+  "gzfread": {
+   "renamed": {
+    "sub_180007640": "gz_read",
+    "sub_180007220": "gz_error"
+   },
+   "left": []
+  },
+  "gzfwrite": {
+   "renamed": {
+    "sub_180008800": "gz_write",
+    "sub_180007220": "gz_error"
+   },
+   "left": []
+  },
+  "gzgetc": {
+   "renamed": {
+    "sub_180007640": "gz_read",
+    "sub_180007220": "gz_error"
+   },
+   "left": []
+  },
+  "gzgetc_": {
+   "renamed": {
+    "sub_180007640": "gz_read",
+    "sub_180007220": "gz_error"
+   },
+   "left": []
+  },
+  "gzgets": {
+   "renamed": {
+    "sub_1800082f0": "gz_fetch",
+    "sub_180007220": "gz_error"
+   },
+   "left": []
+  },
+  "gzoffset": {
+   "renamed": {},
+   "left": []
+  },
+  "gzoffset64": {
+   "renamed": {},
+   "left": []
+  },
+  "gzopen": {
+   "renamed": {
+    "sub_180006aa0": "gz_open"
+   },
+   "left": []
+  },
+  "gzopen64": {
+   "renamed": {
+    "sub_180006aa0": "gz_open"
+   },
+   "left": []
+  },
+  "gzopen_w": {
+   "renamed": {
+    "sub_180006aa0": "gz_open"
+   },
+   "left": []
+  },
+  "gzprintf": {
+   "renamed": {},
+   "left": []
+  },
+  "gzputc": {
+   "renamed": {
+    "sub_180008800": "gz_write",
+    "sub_180008b50": "gz_zero",
+    "sub_180007220": "gz_error"
+   },
+   "left": []
+  },
+  "gzputs": {
+   "renamed": {
+    "sub_180008800": "gz_write",
+    "sub_180007220": "gz_error"
+   },
+   "left": []
+  },
+  "gzread": {
+   "renamed": {
+    "sub_180007220": "gz_error",
+    "sub_180007640": "gz_read"
+   },
+   "left": []
+  },
+  "gzrewind": {
+   "renamed": {},
+   "left": []
+  },
+  "gzseek": {
+   "renamed": {},
+   "left": []
+  },
+  "gzseek64": {
+   "renamed": {},
+   "left": []
+  },
+  "gzsetparams": {
+   "renamed": {
+    "sub_180009180": "gz_comp",
+    "sub_180008b50": "gz_zero",
+    "sub_180007220": "gz_error"
+   },
+   "left": []
+  },
+  "gztell": {
+   "renamed": {},
+   "left": []
+  },
+  "gztell64": {
+   "renamed": {},
+   "left": []
+  },
+  "gzungetc": {
+   "renamed": {
+    "sub_180007220": "gz_error",
+    "sub_1800082f0": "gz_fetch",
+    "sub_180007cd0": "gz_look"
+   },
+   "left": []
+  },
+  "gzvprintf": {
+   "renamed": {
+    "sub_180009030": "gz_vacate",
+    "sub_180007220": "gz_error",
+    "sub_180009180": "gz_comp",
+    "sub_180008b50": "gz_zero",
+    "sub_180008f00": "gz_init"
+   },
+   "left": [
+    "sub_180007550"
+   ]
+  },
+  "gzwrite": {
+   "renamed": {
+    "sub_180008800": "gz_write",
+    "sub_180007220": "gz_error"
+   },
+   "left": []
+  },
+  "inflate": {
+   "renamed": {
+    "sub_18000fd10": "inflate_fixed",
+    "sub_18000a860": "inflate_fast",
+    "sub_18000f430": "inflate_table"
+   },
+   "left": []
+  },
+  "inflateBack": {
+   "renamed": {},
+   "left": []
+  },
+  "inflateBackEnd": {
+   "renamed": {},
+   "left": []
+  },
+  "inflateBackInit_": {
+   "renamed": {
+    "sub_180012360": "zcfree",
+    "sub_180012350": "zcalloc"
+   },
+   "left": []
+  },
+  "inflateCodesUsed": {
+   "renamed": {},
+   "left": []
+  },
+  "inflateCopy": {
+   "renamed": {},
+   "left": []
+  },
+  "inflateEnd": {
+   "renamed": {},
+   "left": []
+  },
+  "inflateGetDictionary": {
+   "renamed": {},
+   "left": []
+  },
+  "inflateGetHeader": {
+   "renamed": {},
+   "left": []
+  },
+  "inflateInit2_": {
+   "renamed": {
+    "sub_180012360": "zcfree",
+    "sub_180012350": "zcalloc"
+   },
+   "left": []
+  },
+  "inflateInit_": {
+   "renamed": {},
+   "left": []
+  },
+  "inflateMark": {
+   "renamed": {},
+   "left": []
+  },
+  "inflatePrime": {
+   "renamed": {},
+   "left": []
+  },
+  "inflateReset": {
+   "renamed": {},
+   "left": []
+  },
+  "inflateReset2": {
+   "renamed": {},
+   "left": []
+  },
+  "inflateResetKeep": {
+   "renamed": {},
+   "left": []
+  },
+  "inflateSetDictionary": {
+   "renamed": {},
+   "left": []
+  },
+  "inflateSync": {
+   "renamed": {},
+   "left": []
+  },
+  "inflateSyncPoint": {
+   "renamed": {},
+   "left": []
+  },
+  "inflateUndermine": {
+   "renamed": {},
+   "left": []
+  },
+  "inflateValidate": {
+   "renamed": {},
+   "left": []
+  },
+  "inflate_fast": {
+   "renamed": {
+    "sub_18000bc40": "copy_back",
+    "sub_18000a860": "inflate_fast"
+   },
+   "left": []
+  },
+  "inflate_fixed": {
+   "renamed": {
+    "sub_18000fd10": "inflate_fixed"
+   },
+   "left": []
+  },
+  "inflate_table": {
+   "renamed": {
+    "sub_18000f430": "inflate_table"
+   },
+   "left": []
+  },
+  "init_block": {
+   "renamed": {
+    "sub_18000fdb0": "init_block"
+   },
+   "left": []
+  },
+  "longest_match": {
+   "renamed": {
+    "sub_180006790": "longest_match"
+   },
+   "left": []
+  },
+  "send_tree": {
+   "renamed": {
+    "sub_180011a80": "send_tree"
+   },
+   "left": []
+  },
+  "slide_hash": {
+   "renamed": {
+    "sub_1800044e0": "slide_hash"
+   },
+   "left": []
+  },
+  "uncompress": {
+   "renamed": {},
+   "left": []
+  },
+  "uncompress2": {
+   "renamed": {},
+   "left": []
+  },
+  "uncompress2_z": {
+   "renamed": {},
+   "left": []
+  },
+  "uncompress_z": {
+   "renamed": {},
+   "left": []
+  },
+  "zError": {
+   "renamed": {},
+   "left": []
+  },
+  "zcalloc": {
+   "renamed": {
+    "sub_180012350": "zcalloc"
+   },
+   "left": []
+  },
+  "zcfree": {
+   "renamed": {
+    "sub_180012360": "zcfree"
+   },
+   "left": []
+  },
+  "zlibCompileFlags": {
+   "renamed": {},
+   "left": []
+  },
+  "zlibVersion": {
+   "renamed": {},
+   "left": []
+  }
+ }
+}

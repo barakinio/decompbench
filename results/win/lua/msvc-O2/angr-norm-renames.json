@@ -1,0 +1,5660 @@
+{
+ "image_base": "0x180000000",
+ "functions": {
+  "GCTM": {
+   "renamed": {
+    "sub_1800173f0": "luaE_warnerror",
+    "sub_18000bd00": "dothecall",
+    "sub_180008c40": "luaD_pcall",
+    "sub_18001ae00": "luaT_gettmbyobj",
+    "sub_18000b2a0": "GCTM"
+   },
+   "left": []
+  },
+  "Hgetlongstr": {
+   "renamed": {
+    "sub_180017eb0": "luaS_eqstr",
+    "sub_180019e70": "mainpositionTV",
+    "sub_180018530": "Hgetlongstr"
+   },
+   "left": []
+  },
+  "LEnum": {
+   "renamed": {
+    "sub_18001c7a0": "LEnum"
+   },
+   "left": []
+  },
+  "LTnum": {
+   "renamed": {
+    "sub_18001c930": "LTnum"
+   },
+   "left": []
+  },
+  "add_value": {
+   "renamed": {
+    "sub_18002e1a0": "push_captures",
+    "sub_18002cf30": "get_onecapture",
+    "sub_18002c6e0": "add_value"
+   },
+   "left": []
+  },
+  "addk": {
+   "renamed": {
+    "sub_18000c150": "luaC_barrier_",
+    "sub_180010bd0": "luaM_growaux_",
+    "sub_1800031d0": "addk"
+   },
+   "left": []
+  },
+  "addliteral": {
+   "renamed": {
+    "sub_18002d530": "lua_number2strx",
+    "sub_18002c9a0": "addliteral"
+   },
+   "left": [
+    "sub_1800126a0"
+   ]
+  },
+  "addstr2buff": {
+   "renamed": {
+    "sub_180010d10": "luaM_realloc_",
+    "sub_180010f00": "addstr2buff"
+   },
+   "left": []
+  },
+  "adjust_assign": {
+   "renamed": {
+    "sub_180005f60": "luaK_reserveregs",
+    "sub_1800062b0": "luaK_setreturns",
+    "sub_1800055b0": "luaK_nil",
+    "sub_180004ae0": "luaK_exp2nextreg",
+    "sub_180004140": "luaK_checkstack",
+    "sub_180012750": "adjust_assign"
+   },
+   "left": []
+  },
+  "adjustlocalvars": {
+   "renamed": {
+    "sub_180013600": "errorlimit",
+    "sub_18000c150": "luaC_barrier_",
+    "sub_180010bd0": "luaM_growaux_",
+    "sub_180012810": "adjustlocalvars"
+   },
+   "left": []
+  },
+  "allocupvalue": {
+   "renamed": {
+    "sub_180010bd0": "luaM_growaux_",
+    "sub_180013600": "errorlimit",
+    "sub_180012a00": "allocupvalue"
+   },
+   "left": []
+  },
+  "anchorstr": {
+   "renamed": {
+    "sub_18000c8b0": "luaC_step",
+    "sub_180019ab0": "luaH_set",
+    "sub_180019110": "luaH_getstr",
+    "sub_18000ee20": "anchorstr"
+   },
+   "left": []
+  },
+  "arith": {
+   "renamed": {
+    "sub_18002cca0": "arith"
+   },
+   "left": []
+  },
+  "arith_add": {
+   "renamed": {
+    "sub_18002cca0": "arith",
+    "sub_18002ae30": "arith_add"
+   },
+   "left": []
+  },
+  "arith_div": {
+   "renamed": {
+    "sub_18002cca0": "arith",
+    "sub_18002aec0": "arith_div"
+   },
+   "left": []
+  },
+  "arith_idiv": {
+   "renamed": {
+    "sub_18002cca0": "arith",
+    "sub_18002aee0": "arith_idiv"
+   },
+   "left": []
+  },
+  "arith_mod": {
+   "renamed": {
+    "sub_18002cca0": "arith",
+    "sub_18002ae80": "arith_mod"
+   },
+   "left": []
+  },
+  "arith_mul": {
+   "renamed": {
+    "sub_18002cca0": "arith",
+    "sub_18002ae60": "arith_mul"
+   },
+   "left": []
+  },
+  "arith_pow": {
+   "renamed": {
+    "sub_18002cca0": "arith",
+    "sub_18002aea0": "arith_pow"
+   },
+   "left": []
+  },
+  "arith_sub": {
+   "renamed": {
+    "sub_18002cca0": "arith",
+    "sub_18002ae40": "arith_sub"
+   },
+   "left": []
+  },
+  "arith_unm": {
+   "renamed": {
+    "sub_18002cca0": "arith",
+    "sub_18002af00": "arith_unm"
+   },
+   "left": []
+  },
+  "atomic": {
+   "renamed": {
+    "sub_180017e10": "luaS_clearcache",
+    "sub_18000b8f0": "clearbyvalues",
+    "sub_18000b830": "clearbykeys",
+    "sub_18000ba40": "convergeephemerons",
+    "sub_18000cf90": "propagateall",
+    "sub_18000ca00": "markbeingfnz",
+    "sub_18000d500": "remarkupvals",
+    "sub_18000cb50": "markmt",
+    "sub_18000d3c0": "reallymarkobject",
+    "sub_18000b400": "atomic"
+   },
+   "left": []
+  },
+  "atomic2gen": {
+   "renamed": {
+    "sub_18000bd80": "finishgencycle",
+    "sub_18000d9f0": "sweep2old",
+    "sub_18000b5b0": "atomic2gen"
+   },
+   "left": []
+  },
+  "aux_lines": {
+   "renamed": {
+    "sub_1800272b0": "io_readline",
+    "sub_180026de0": "aux_lines"
+   },
+   "left": []
+  },
+  "aux_rawset": {
+   "renamed": {
+    "sub_18000c1c0": "luaC_barrierback_",
+    "sub_180019ab0": "luaH_set",
+    "sub_180001200": "index2value",
+    "sub_180001000": "aux_rawset"
+   },
+   "left": []
+  },
+  "auxgetstr": {
+   "renamed": {
+    "sub_180019110": "luaH_getstr",
+    "sub_180020990": "luaV_finishget",
+    "sub_180018040": "luaS_new",
+    "sub_180001080": "auxgetstr"
+   },
+   "left": []
+  },
+  "auxresume": {
+   "renamed": {
+    "sub_1800308a0": "auxresume"
+   },
+   "left": []
+  },
+  "auxsetstr": {
+   "renamed": {
+    "sub_180020ab0": "luaV_finishset",
+    "sub_18000c1c0": "luaC_barrierback_",
+    "sub_1800196f0": "luaH_psetstr",
+    "sub_180018040": "luaS_new",
+    "sub_180001130": "auxsetstr"
+   },
+   "left": []
+  },
+  "auxsort": {
+   "renamed": {
+    "sub_18002a090": "auxsort",
+    "sub_18002a5c0": "sort_comp"
+   },
+   "left": []
+  },
+  "auxstatus": {
+   "renamed": {
+    "sub_1800309a0": "auxstatus"
+   },
+   "left": []
+  },
+  "basicgetobjname": {
+   "renamed": {
+    "sub_18000afa0": "luaF_getlocalname",
+    "sub_180007310": "kname",
+    "sub_1800069a0": "basicgetobjname"
+   },
+   "left": []
+  },
+  "block": {
+   "renamed": {
+    "sub_180014580": "leaveblock",
+    "sub_180016540": "statlist",
+    "sub_180012ae0": "block"
+   },
+   "left": []
+  },
+  "body": {
+   "renamed": {
+    "sub_1800130c0": "close_func",
+    "sub_180004ae0": "luaK_exp2nextreg",
+    "sub_180004250": "luaK_codeABx",
+    "sub_180012f30": "check_match",
+    "sub_180016540": "statlist",
+    "sub_18000f8c0": "luaX_next",
+    "sub_1800135c0": "error_expected",
+    "sub_180005f60": "luaK_reserveregs",
+    "sub_180012810": "adjustlocalvars",
+    "sub_180004220": "luaK_codeABCk",
+    "sub_180014d00": "new_varkind",
+    "sub_18000f890": "luaX_newstring",
+    "sub_180014f00": "open_func",
+    "sub_18000c150": "luaC_barrier_",
+    "sub_18000b100": "luaF_newproto",
+    "sub_180010bd0": "luaM_growaux_",
+    "sub_180012b60": "body"
+   },
+   "left": []
+  },
+  "boxgc": {
+   "renamed": {
+    "sub_180021300": "boxgc"
+   },
+   "left": []
+  },
+  "buildglobal": {
+   "renamed": {
+    "sub_180004e40": "luaK_indexed",
+    "sub_1800049e0": "luaK_exp2anyregup",
+    "sub_180006180": "luaK_semerror",
+    "sub_1800158b0": "singlevaraux",
+    "sub_180012e70": "buildglobal"
+   },
+   "left": []
+  },
+  "byteoffset": {
+   "renamed": {
+    "sub_18002ee00": "byteoffset"
+   },
+   "left": []
+  },
+  "callallpendingfinalizers": {
+   "renamed": {
+    "sub_1800173f0": "luaE_warnerror",
+    "sub_18000bd00": "dothecall",
+    "sub_180008c40": "luaD_pcall",
+    "sub_18001ae00": "luaT_gettmbyobj",
+    "sub_18000b690": "callallpendingfinalizers"
+   },
+   "left": []
+  },
+  "callbinTM": {
+   "renamed": {
+    "sub_1800087b0": "luaD_callnoyield",
+    "sub_1800087a0": "luaD_call",
+    "sub_180018ac0": "luaH_Hgetshortstr",
+    "sub_18001a820": "callbinTM"
+   },
+   "left": []
+  },
+  "ccall": {
+   "renamed": {
+    "sub_18001d4e0": "luaV_execute",
+    "sub_180008ed0": "luaD_precall",
+    "sub_180017110": "luaE_checkcstack",
+    "sub_180009650": "luaD_reallocstack",
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180008310": "ccall"
+   },
+   "left": []
+  },
+  "changedline": {
+   "renamed": {
+    "sub_1800076a0": "luaG_getfuncline",
+    "sub_180006c00": "changedline"
+   },
+   "left": []
+  },
+  "checkHeader": {
+   "renamed": {
+    "sub_18001b900": "error",
+    "sub_18001c770": "numerror",
+    "sub_180021250": "luaZ_read",
+    "sub_18001b870": "checknumsize",
+    "sub_18001b930": "loadByte",
+    "sub_180021160": "luaZ_fill",
+    "sub_18001b7d0": "checkliteral",
+    "sub_18001b4e0": "checkHeader"
+   },
+   "left": []
+  },
+  "check_match": {
+   "renamed": {
+    "sub_180011570": "luaO_pushfstring",
+    "sub_18000f9e0": "luaX_token2str",
+    "sub_1800135c0": "error_expected",
+    "sub_18000f8c0": "luaX_next",
+    "sub_180012f30": "check_match"
+   },
+   "left": []
+  },
+  "check_next1": {
+   "renamed": {
+    "sub_180021160": "luaZ_fill",
+    "sub_18000eec0": "check_next1"
+   },
+   "left": []
+  },
+  "check_readonly": {
+   "renamed": {
+    "sub_180006180": "luaK_semerror",
+    "sub_180012fc0": "check_readonly"
+   },
+   "left": []
+  },
+  "checkcontrol": {
+   "renamed": {
+    "sub_180021360": "checkcontrol"
+   },
+   "left": []
+  },
+  "checkliteral": {
+   "renamed": {
+    "sub_18001b900": "error",
+    "sub_180021250": "luaZ_read",
+    "sub_18001b7d0": "checkliteral"
+   },
+   "left": []
+  },
+  "checknumsize": {
+   "renamed": {
+    "sub_18001c770": "numerror",
+    "sub_18001b900": "error",
+    "sub_180021160": "luaZ_fill",
+    "sub_18001b870": "checknumsize"
+   },
+   "left": []
+  },
+  "checktab": {
+   "renamed": {
+    "sub_18002a460": "checktab"
+   },
+   "left": []
+  },
+  "classend": {
+   "renamed": {
+    "sub_18002ce30": "classend"
+   },
+   "left": []
+  },
+  "clearbykeys": {
+   "renamed": {
+    "sub_18000d3c0": "reallymarkobject",
+    "sub_18000b830": "clearbykeys"
+   },
+   "left": []
+  },
+  "clearbyvalues": {
+   "renamed": {
+    "sub_18000d3c0": "reallymarkobject",
+    "sub_18000b8f0": "clearbyvalues"
+   },
+   "left": []
+  },
+  "close_func": {
+   "renamed": {
+    "sub_18000c8b0": "luaC_step",
+    "sub_180019ab0": "luaH_set",
+    "sub_180010e20": "luaM_shrinkvector_",
+    "sub_180004b90": "luaK_finish",
+    "sub_180014580": "leaveblock",
+    "sub_180005fd0": "luaK_ret",
+    "sub_1800130c0": "close_func"
+   },
+   "left": []
+  },
+  "close_state": {
+   "renamed": {
+    "sub_180017090": "freestack",
+    "sub_180010ba0": "luaM_free_",
+    "sub_18000c3b0": "luaC_freeallobjects",
+    "sub_1800088a0": "luaD_closeprotected",
+    "sub_180016f00": "close_state"
+   },
+   "left": []
+  },
+  "closepaux": {
+   "renamed": {
+    "sub_18000abf0": "luaF_close",
+    "sub_180008420": "closepaux"
+   },
+   "left": []
+  },
+  "codeABRK": {
+   "renamed": {
+    "sub_180004190": "luaK_code",
+    "sub_180004960": "luaK_exp2anyreg",
+    "sub_1800047a0": "luaK_exp2K",
+    "sub_1800032d0": "codeABRK"
+   },
+   "left": []
+  },
+  "codearith": {
+   "renamed": {
+    "sub_180003440": "codebinexpval",
+    "sub_180003e70": "finishbinexpval",
+    "sub_1800047a0": "luaK_exp2K",
+    "sub_180003360": "codearith"
+   },
+   "left": []
+  },
+  "codebinexpval": {
+   "renamed": {
+    "sub_180003e70": "finishbinexpval",
+    "sub_180004960": "luaK_exp2anyreg",
+    "sub_180003440": "codebinexpval"
+   },
+   "left": []
+  },
+  "codeeq": {
+   "renamed": {
+    "sub_180004190": "luaK_code",
+    "sub_180003fc0": "freeregs",
+    "sub_180004960": "luaK_exp2anyreg",
+    "sub_1800047a0": "luaK_exp2K",
+    "sub_180020c30": "luaV_flttointeger",
+    "sub_1800034c0": "codeeq"
+   },
+   "left": []
+  },
+  "codeorder": {
+   "renamed": {
+    "sub_180004190": "luaK_code",
+    "sub_180003fc0": "freeregs",
+    "sub_180004960": "luaK_exp2anyreg",
+    "sub_180020c30": "luaV_flttointeger",
+    "sub_180003640": "codeorder"
+   },
+   "left": []
+  },
+  "codepoint": {
+   "renamed": {
+    "sub_18002ead0": "codepoint"
+   },
+   "left": []
+  },
+  "constfolding": {
+   "renamed": {
+    "sub_180011e60": "luaO_rawarith",
+    "sub_180021080": "luaV_tointegerns",
+    "sub_1800037c0": "constfolding"
+   },
+   "left": []
+  },
+  "constructor": {
+   "renamed": {
+    "sub_180006340": "luaK_settablesize",
+    "sub_1800061d0": "luaK_setlist",
+    "sub_1800062b0": "luaK_setreturns",
+    "sub_180004ae0": "luaK_exp2nextreg",
+    "sub_180012f30": "check_match",
+    "sub_18000f8c0": "luaX_next",
+    "sub_180013600": "errorlimit",
+    "sub_180015020": "recfield",
+    "sub_1800165e0": "subexpr",
+    "sub_18000f870": "luaX_lookahead",
+    "sub_1800135c0": "error_expected",
+    "sub_180005f60": "luaK_reserveregs",
+    "sub_180004190": "luaK_code",
+    "sub_1800043c0": "luaK_codevABCk",
+    "sub_180013290": "constructor"
+   },
+   "left": []
+  },
+  "convergeephemerons": {
+   "renamed": {
+    "sub_18000cf90": "propagateall",
+    "sub_18000e160": "traverseephemeron",
+    "sub_18000ba40": "convergeephemerons"
+   },
+   "left": []
+  },
+  "correctgraylist": {
+   "renamed": {
+    "sub_18000c0c0": "getgclist",
+    "sub_18000bad0": "correctgraylist"
+   },
+   "left": []
+  },
+  "correctstack": {
+   "renamed": {
+    "sub_180008430": "correctstack"
+   },
+   "left": []
+  },
+  "createlabel": {
+   "renamed": {
+    "sub_180014e30": "newlabelentry",
+    "sub_180004d70": "luaK_getlabel",
+    "sub_180013540": "createlabel"
+   },
+   "left": []
+  },
+  "db_debug": {
+   "renamed": {
+    "sub_180025e40": "db_debug"
+   },
+   "left": [
+    "sub_1800215d0"
+   ]
+  },
+  "db_gethook": {
+   "renamed": {
+    "sub_1800260f0": "hookf",
+    "sub_180025cc0": "db_gethook"
+   },
+   "left": []
+  },
+  "db_getinfo": {
+   "renamed": {
+    "sub_180025080": "db_getinfo"
+   },
+   "left": []
+  },
+  "db_getlocal": {
+   "renamed": {
+    "sub_180025530": "db_getlocal"
+   },
+   "left": []
+  },
+  "db_getmetatable": {
+   "renamed": {
+    "sub_180024ee0": "db_getmetatable"
+   },
+   "left": []
+  },
+  "db_getregistry": {
+   "renamed": {
+    "sub_180024ec0": "db_getregistry"
+   },
+   "left": []
+  },
+  "db_getupvalue": {
+   "renamed": {
+    "sub_180025820": "db_getupvalue"
+   },
+   "left": []
+  },
+  "db_getuservalue": {
+   "renamed": {
+    "sub_180024f80": "db_getuservalue"
+   },
+   "left": []
+  },
+  "db_sethook": {
+   "renamed": {
+    "sub_1800260f0": "hookf",
+    "sub_180025ad0": "db_sethook"
+   },
+   "left": []
+  },
+  "db_setlocal": {
+   "renamed": {
+    "sub_1800256b0": "db_setlocal"
+   },
+   "left": []
+  },
+  "db_setmetatable": {
+   "renamed": {
+    "sub_180024f20": "db_setmetatable"
+   },
+   "left": []
+  },
+  "db_setupvalue": {
+   "renamed": {
+    "sub_1800258a0": "db_setupvalue"
+   },
+   "left": []
+  },
+  "db_setuservalue": {
+   "renamed": {
+    "sub_180025000": "db_setuservalue"
+   },
+   "left": []
+  },
+  "db_traceback": {
+   "renamed": {
+    "sub_180026020": "db_traceback"
+   },
+   "left": []
+  },
+  "db_upvalueid": {
+   "renamed": {
+    "sub_180025930": "db_upvalueid"
+   },
+   "left": []
+  },
+  "db_upvaluejoin": {
+   "renamed": {
+    "sub_1800259b0": "db_upvaluejoin"
+   },
+   "left": []
+  },
+  "deletelist": {
+   "renamed": {
+    "sub_18000bb40": "deletelist"
+   },
+   "left": []
+  },
+  "discharge2reg": {
+   "renamed": {
+    "sub_180004190": "luaK_code",
+    "sub_180004350": "luaK_codek",
+    "sub_180006910": "stringK",
+    "sub_180005510": "luaK_intK",
+    "sub_180005690": "luaK_numberK",
+    "sub_180020c30": "luaV_flttointeger",
+    "sub_180004480": "luaK_dischargevars",
+    "sub_180003990": "discharge2reg"
+   },
+   "left": []
+  },
+  "dofilecont": {
+   "renamed": {
+    "sub_180024bf0": "dofilecont"
+   },
+   "left": []
+  },
+  "dothecall": {
+   "renamed": {
+    "sub_1800087b0": "luaD_callnoyield",
+    "sub_18000bd00": "dothecall"
+   },
+   "left": []
+  },
+  "dumpFunction": {
+   "renamed": {
+    "sub_18000a960": "dumpString",
+    "sub_18000aa60": "dumpVarint",
+    "sub_18000a280": "dumpFunction"
+   },
+   "left": []
+  },
+  "dumpHeader": {
+   "renamed": {
+    "sub_18000a700": "dumpHeader"
+   },
+   "left": []
+  },
+  "dumpString": {
+   "renamed": {
+    "sub_180019ab0": "luaH_set",
+    "sub_18000aa60": "dumpVarint",
+    "sub_180019110": "luaH_getstr",
+    "sub_18000a960": "dumpString"
+   },
+   "left": []
+  },
+  "dumpVarint": {
+   "renamed": {
+    "sub_18000aa60": "dumpVarint"
+   },
+   "left": []
+  },
+  "errfile": {
+   "renamed": {
+    "sub_1800213e0": "errfile"
+   },
+   "left": []
+  },
+  "error": {
+   "renamed": {
+    "sub_180009890": "luaD_throw",
+    "sub_180011570": "luaO_pushfstring",
+    "sub_18001b900": "error"
+   },
+   "left": []
+  },
+  "error_expected": {
+   "renamed": {
+    "sub_180011570": "luaO_pushfstring",
+    "sub_18000f9e0": "luaX_token2str",
+    "sub_1800135c0": "error_expected"
+   },
+   "left": []
+  },
+  "errorlimit": {
+   "renamed": {
+    "sub_180011570": "luaO_pushfstring",
+    "sub_180013600": "errorlimit"
+   },
+   "left": []
+  },
+  "exp2RK": {
+   "renamed": {
+    "sub_180004960": "luaK_exp2anyreg",
+    "sub_1800047a0": "luaK_exp2K",
+    "sub_180003c00": "exp2RK"
+   },
+   "left": []
+  },
+  "exp2reg": {
+   "renamed": {
+    "sub_1800065e0": "patchlistaux",
+    "sub_180004190": "luaK_code",
+    "sub_180006540": "need_value",
+    "sub_1800043f0": "luaK_concat",
+    "sub_180003990": "discharge2reg",
+    "sub_180003c50": "exp2reg"
+   },
+   "left": []
+  },
+  "f_call": {
+   "renamed": {
+    "sub_1800087b0": "luaD_callnoyield",
+    "sub_1800011f0": "f_call"
+   },
+   "left": []
+  },
+  "f_close": {
+   "renamed": {
+    "sub_1800262b0": "f_close"
+   },
+   "left": []
+  },
+  "f_flush": {
+   "renamed": {
+    "sub_180026cd0": "f_flush"
+   },
+   "left": []
+  },
+  "f_gc": {
+   "renamed": {
+    "sub_1800263b0": "f_gc"
+   },
+   "left": []
+  },
+  "f_lines": {
+   "renamed": {
+    "sub_180026de0": "aux_lines",
+    "sub_180026800": "f_lines"
+   },
+   "left": []
+  },
+  "f_luaopen": {
+   "renamed": {
+    "sub_18000f7f0": "luaX_init",
+    "sub_18001b0f0": "luaT_init",
+    "sub_180017f70": "luaS_init",
+    "sub_180019cd0": "luaH_setint",
+    "sub_180019190": "luaH_new",
+    "sub_180019790": "luaH_resize",
+    "sub_180017980": "stack_init",
+    "sub_180016fb0": "f_luaopen"
+   },
+   "left": []
+  },
+  "f_newext": {
+   "renamed": {
+    "sub_18000c550": "luaC_newobj",
+    "sub_180017bd0": "f_newext"
+   },
+   "left": []
+  },
+  "f_parser": {
+   "renamed": {
+    "sub_18000c150": "luaC_barrier_",
+    "sub_18000c550": "luaC_newobj",
+    "sub_180009890": "luaD_throw",
+    "sub_180011570": "luaO_pushfstring",
+    "sub_180014a30": "luaY_parser",
+    "sub_18001c630": "luaU_undump",
+    "sub_180021160": "luaZ_fill",
+    "sub_180019190": "luaH_new",
+    "sub_180009650": "luaD_reallocstack",
+    "sub_1800078a0": "luaG_runerror",
+    "sub_1800084a0": "f_parser"
+   },
+   "left": []
+  },
+  "f_read": {
+   "renamed": {
+    "sub_180026e70": "g_read",
+    "sub_1800269e0": "f_read"
+   },
+   "left": []
+  },
+  "f_seek": {
+   "renamed": {
+    "sub_180026b20": "f_seek"
+   },
+   "left": []
+  },
+  "f_setvbuf": {
+   "renamed": {
+    "sub_180026c00": "f_setvbuf"
+   },
+   "left": []
+  },
+  "f_tostring": {
+   "renamed": {
+    "sub_180026250": "f_tostring"
+   },
+   "left": []
+  },
+  "f_write": {
+   "renamed": {
+    "sub_180026ab0": "f_write"
+   },
+   "left": []
+  },
+  "fieldsel": {
+   "renamed": {
+    "sub_180004e40": "luaK_indexed",
+    "sub_18000f8c0": "luaX_next",
+    "sub_1800135c0": "error_expected",
+    "sub_1800049e0": "luaK_exp2anyregup",
+    "sub_180013670": "fieldsel"
+   },
+   "left": []
+  },
+  "findfield": {
+   "renamed": {
+    "sub_1800214a0": "findfield"
+   },
+   "left": []
+  },
+  "finishbinexpneg": {
+   "renamed": {
+    "sub_180003e70": "finishbinexpval",
+    "sub_180003db0": "finishbinexpneg"
+   },
+   "left": []
+  },
+  "finishbinexpval": {
+   "renamed": {
+    "sub_180006800": "savelineinfo",
+    "sub_180004190": "luaK_code",
+    "sub_180003fc0": "freeregs",
+    "sub_180004960": "luaK_exp2anyreg",
+    "sub_180003e70": "finishbinexpval"
+   },
+   "left": []
+  },
+  "finishgencycle": {
+   "renamed": {
+    "sub_18000b690": "callallpendingfinalizers",
+    "sub_1800087c0": "luaD_checkminstack",
+    "sub_1800183f0": "luaS_resize",
+    "sub_18000bad0": "correctgraylist",
+    "sub_18000bd80": "finishgencycle"
+   },
+   "left": []
+  },
+  "finishpcall": {
+   "renamed": {
+    "sub_180024c00": "finishpcall"
+   },
+   "left": []
+  },
+  "forbody": {
+   "renamed": {
+    "sub_180004d30": "luaK_fixline",
+    "sub_180004250": "luaK_codeABx",
+    "sub_180004220": "luaK_codeABCk",
+    "sub_180004d70": "luaK_getlabel",
+    "sub_180014580": "leaveblock",
+    "sub_180012ae0": "block",
+    "sub_180005f60": "luaK_reserveregs",
+    "sub_180012810": "adjustlocalvars",
+    "sub_18000f8c0": "luaX_next",
+    "sub_1800135c0": "error_expected",
+    "sub_180013700": "forbody"
+   },
+   "left": []
+  },
+  "forlist": {
+   "renamed": {
+    "sub_180013700": "forbody",
+    "sub_180004140": "luaK_checkstack",
+    "sub_180012810": "adjustlocalvars",
+    "sub_180005f60": "luaK_reserveregs",
+    "sub_1800062b0": "luaK_setreturns",
+    "sub_1800055b0": "luaK_nil",
+    "sub_180004ae0": "luaK_exp2nextreg",
+    "sub_1800165e0": "subexpr",
+    "sub_18000f8c0": "luaX_next",
+    "sub_1800135c0": "error_expected",
+    "sub_180014d00": "new_varkind",
+    "sub_18000f890": "luaX_newstring",
+    "sub_1800138f0": "forlist"
+   },
+   "left": []
+  },
+  "formatvarinfo": {
+   "renamed": {
+    "sub_180011570": "luaO_pushfstring",
+    "sub_180006df0": "formatvarinfo"
+   },
+   "left": []
+  },
+  "forprep": {
+   "renamed": {
+    "sub_1800078a0": "luaG_runerror",
+    "sub_1800210b0": "luaV_tonumber_",
+    "sub_180012030": "luaO_str2num",
+    "sub_18001caa0": "forprep"
+   },
+   "left": []
+  },
+  "forstat": {
+   "renamed": {
+    "sub_180014580": "leaveblock",
+    "sub_180012f30": "check_match",
+    "sub_1800138f0": "forlist",
+    "sub_180013700": "forbody",
+    "sub_180012810": "adjustlocalvars",
+    "sub_180005f60": "luaK_reserveregs",
+    "sub_1800054b0": "luaK_int",
+    "sub_180004ae0": "luaK_exp2nextreg",
+    "sub_1800165e0": "subexpr",
+    "sub_18000f8c0": "luaX_next",
+    "sub_1800135c0": "error_expected",
+    "sub_180014d00": "new_varkind",
+    "sub_18000f890": "luaX_newstring",
+    "sub_180013b30": "forstat"
+   },
+   "left": []
+  },
+  "freeexp": {
+   "renamed": {
+    "sub_1800149e0": "luaY_nvarstack",
+    "sub_180003f90": "freeexp"
+   },
+   "left": []
+  },
+  "freehash": {
+   "renamed": {
+    "sub_180010ba0": "luaM_free_",
+    "sub_180018670": "freehash"
+   },
+   "left": []
+  },
+  "freelib": {
+   "renamed": {
+    "sub_18002fb40": "freelib"
+   },
+   "left": []
+  },
+  "freeobj": {
+   "renamed": {
+    "sub_180010ba0": "luaM_free_",
+    "sub_180018480": "luaS_sizelngstr",
+    "sub_18000aee0": "luaF_freeproto",
+    "sub_18000b280": "luaF_unlinkupval",
+    "sub_1800171e0": "luaE_freethread",
+    "sub_180018c80": "luaH_free",
+    "sub_1800183b0": "luaS_remove",
+    "sub_18000be50": "freeobj"
+   },
+   "left": []
+  },
+  "freeregs": {
+   "renamed": {
+    "sub_1800149e0": "luaY_nvarstack",
+    "sub_180003fc0": "freeregs"
+   },
+   "left": []
+  },
+  "freestack": {
+   "renamed": {
+    "sub_180010ba0": "luaM_free_",
+    "sub_180017090": "freestack"
+   },
+   "left": []
+  },
+  "fullinc": {
+   "renamed": {
+    "sub_180017310": "luaE_setdebt",
+    "sub_180011240": "luaO_applyparam",
+    "sub_18000c600": "luaC_runtilstate",
+    "sub_18000def0": "sweeptolive",
+    "sub_18000c020": "fullinc"
+   },
+   "left": []
+  },
+  "funcargs": {
+   "renamed": {
+    "sub_180004d30": "luaK_fixline",
+    "sub_180004220": "luaK_codeABCk",
+    "sub_180004ae0": "luaK_exp2nextreg",
+    "sub_18000f8c0": "luaX_next",
+    "sub_180013290": "constructor",
+    "sub_180012f30": "check_match",
+    "sub_1800062b0": "luaK_setreturns",
+    "sub_1800165e0": "subexpr",
+    "sub_180013db0": "funcargs"
+   },
+   "left": []
+  },
+  "funcnamefromcall": {
+   "renamed": {
+    "sub_180006fe0": "getobjname",
+    "sub_180006e10": "funcnamefromcall"
+   },
+   "left": []
+  },
+  "funcstat": {
+   "renamed": {
+    "sub_180004d30": "luaK_fixline",
+    "sub_1800063f0": "luaK_storevar",
+    "sub_180012b60": "body",
+    "sub_180012fc0": "check_readonly",
+    "sub_180004e40": "luaK_indexed",
+    "sub_18000f8c0": "luaX_next",
+    "sub_1800135c0": "error_expected",
+    "sub_1800049e0": "luaK_exp2anyregup",
+    "sub_180015740": "singlevar",
+    "sub_180013f20": "funcstat"
+   },
+   "left": []
+  },
+  "g_read": {
+   "renamed": {
+    "sub_1800276c0": "read_line",
+    "sub_1800277e0": "read_number",
+    "sub_180026e70": "g_read"
+   },
+   "left": []
+  },
+  "generic_reader": {
+   "renamed": {
+    "sub_180024c50": "generic_reader"
+   },
+   "left": []
+  },
+  "genmoveresults": {
+   "renamed": {
+    "sub_1800086b0": "genmoveresults"
+   },
+   "left": []
+  },
+  "get2digits": {
+   "renamed": {
+    "sub_18002cee0": "get2digits"
+   },
+   "left": []
+  },
+  "getF": {
+   "renamed": {
+    "sub_180021620": "getF"
+   },
+   "left": []
+  },
+  "getS": {
+   "renamed": {
+    "sub_1800216b0": "getS"
+   },
+   "left": []
+  },
+  "get_onecapture": {
+   "renamed": {
+    "sub_18002cf30": "get_onecapture"
+   },
+   "left": []
+  },
+  "getcurrentline": {
+   "renamed": {
+    "sub_1800076a0": "luaG_getfuncline",
+    "sub_180006fc0": "getcurrentline"
+   },
+   "left": []
+  },
+  "getfield": {
+   "renamed": {
+    "sub_180029290": "getfield"
+   },
+   "left": []
+  },
+  "getgclist": {
+   "renamed": {
+    "sub_18000c0c0": "getgclist"
+   },
+   "left": []
+  },
+  "getgeneric": {
+   "renamed": {
+    "sub_180017eb0": "luaS_eqstr",
+    "sub_180019e70": "mainpositionTV",
+    "sub_1800186b0": "getgeneric"
+   },
+   "left": []
+  },
+  "gethexa": {
+   "renamed": {
+    "sub_18000f090": "lexerror",
+    "sub_180021160": "luaZ_fill",
+    "sub_1800108f0": "save",
+    "sub_180011550": "luaO_hexavalue",
+    "sub_18000ef20": "gethexa"
+   },
+   "left": []
+  },
+  "getintfromhash": {
+   "renamed": {
+    "sub_1800187f0": "getintfromhash"
+   },
+   "left": []
+  },
+  "getlocalvardesc": {
+   "renamed": {
+    "sub_1800140a0": "getlocalvardesc"
+   },
+   "left": []
+  },
+  "getnum": {
+   "renamed": {
+    "sub_18002cff0": "getnum"
+   },
+   "left": []
+  },
+  "getnumlimit": {
+   "renamed": {
+    "sub_18002d050": "getnumlimit"
+   },
+   "left": []
+  },
+  "getobjname": {
+   "renamed": {
+    "sub_180007310": "kname",
+    "sub_1800069a0": "basicgetobjname",
+    "sub_180007270": "isEnv",
+    "sub_180006fe0": "getobjname"
+   },
+   "left": []
+  },
+  "getoption": {
+   "renamed": {
+    "sub_18002d050": "getnumlimit",
+    "sub_18002cff0": "getnum",
+    "sub_18002d0e0": "getoption"
+   },
+   "left": []
+  },
+  "getvarattribute": {
+   "renamed": {
+    "sub_180006180": "luaK_semerror",
+    "sub_18000f8c0": "luaX_next",
+    "sub_1800135c0": "error_expected",
+    "sub_1800140c0": "getvarattribute"
+   },
+   "left": []
+  },
+  "globalstatfunc": {
+   "renamed": {
+    "sub_1800135c0": "error_expected",
+    "sub_180004d30": "luaK_fixline",
+    "sub_1800063f0": "luaK_storevar",
+    "sub_180004270": "luaK_codecheckglobal",
+    "sub_180012e70": "buildglobal",
+    "sub_180012b60": "body",
+    "sub_180014d00": "new_varkind",
+    "sub_18000f8c0": "luaX_next",
+    "sub_180014390": "initglobal",
+    "sub_180006180": "luaK_semerror",
+    "sub_1800140c0": "getvarattribute",
+    "sub_180014190": "globalstatfunc"
+   },
+   "left": []
+  },
+  "gmatch": {
+   "renamed": {
+    "sub_18002d430": "gmatch_aux",
+    "sub_18002af40": "gmatch"
+   },
+   "left": []
+  },
+  "gmatch_aux": {
+   "renamed": {
+    "sub_18002cf30": "get_onecapture",
+    "sub_18002d7f0": "match",
+    "sub_18002d430": "gmatch_aux"
+   },
+   "left": []
+  },
+  "hookf": {
+   "renamed": {
+    "sub_1800260f0": "hookf"
+   },
+   "left": []
+  },
+  "inclinenumber": {
+   "renamed": {
+    "sub_18000f090": "lexerror",
+    "sub_180021160": "luaZ_fill",
+    "sub_18000efe0": "inclinenumber"
+   },
+   "left": []
+  },
+  "index2value": {
+   "renamed": {
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "initglobal": {
+   "renamed": {
+    "sub_180012750": "adjust_assign",
+    "sub_1800165e0": "subexpr",
+    "sub_180004ae0": "luaK_exp2nextreg",
+    "sub_18000f8c0": "luaX_next",
+    "sub_1800063f0": "luaK_storevar",
+    "sub_180004270": "luaK_codecheckglobal",
+    "sub_180012e70": "buildglobal",
+    "sub_180014390": "initglobal",
+    "sub_180017220": "luaE_incCstack"
+   },
+   "left": []
+  },
+  "insertkey": {
+   "renamed": {
+    "sub_180019e70": "mainpositionTV",
+    "sub_1800188b0": "insertkey"
+   },
+   "left": []
+  },
+  "intarith": {
+   "renamed": {
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180011010": "intarith"
+   },
+   "left": []
+  },
+  "internshrstr": {
+   "renamed": {
+    "sub_18000c550": "luaC_newobj",
+    "sub_1800184a0": "tablerehash",
+    "sub_180010d10": "luaM_realloc_",
+    "sub_180009890": "luaD_throw",
+    "sub_18000c480": "luaC_fullgc",
+    "sub_180017c30": "internshrstr"
+   },
+   "left": []
+  },
+  "io_close": {
+   "renamed": {
+    "sub_180026320": "io_close"
+   },
+   "left": []
+  },
+  "io_fclose": {
+   "renamed": {
+    "sub_1800271b0": "io_fclose"
+   },
+   "left": []
+  },
+  "io_flush": {
+   "renamed": {
+    "sub_180026d50": "io_flush"
+   },
+   "left": []
+  },
+  "io_input": {
+   "renamed": {
+    "sub_180027b20": "tofile",
+    "sub_180027610": "opencheck",
+    "sub_1800266e0": "io_input"
+   },
+   "left": []
+  },
+  "io_lines": {
+   "renamed": {
+    "sub_180026de0": "aux_lines",
+    "sub_180027610": "opencheck",
+    "sub_180026850": "io_lines"
+   },
+   "left": []
+  },
+  "io_noclose": {
+   "renamed": {
+    "sub_180027210": "io_noclose"
+   },
+   "left": []
+  },
+  "io_open": {
+   "renamed": {
+    "sub_1800271b0": "io_fclose",
+    "sub_180026410": "io_open"
+   },
+   "left": []
+  },
+  "io_output": {
+   "renamed": {
+    "sub_180027b20": "tofile",
+    "sub_180027610": "opencheck",
+    "sub_180026770": "io_output"
+   },
+   "left": []
+  },
+  "io_pclose": {
+   "renamed": {
+    "sub_180027260": "io_pclose"
+   },
+   "left": []
+  },
+  "io_popen": {
+   "renamed": {
+    "sub_180027260": "io_pclose",
+    "sub_180026550": "io_popen"
+   },
+   "left": []
+  },
+  "io_read": {
+   "renamed": {
+    "sub_180026e70": "g_read",
+    "sub_180026970": "io_read"
+   },
+   "left": []
+  },
+  "io_readline": {
+   "renamed": {
+    "sub_180026e70": "g_read",
+    "sub_1800272b0": "io_readline"
+   },
+   "left": []
+  },
+  "io_tmpfile": {
+   "renamed": {
+    "sub_1800271b0": "io_fclose",
+    "sub_180026650": "io_tmpfile"
+   },
+   "left": []
+  },
+  "io_type": {
+   "renamed": {
+    "sub_1800261e0": "io_type"
+   },
+   "left": []
+  },
+  "io_write": {
+   "renamed": {
+    "sub_180026a40": "io_write"
+   },
+   "left": []
+  },
+  "ipairsaux": {
+   "renamed": {
+    "sub_180024d30": "ipairsaux"
+   },
+   "left": []
+  },
+  "isEnv": {
+   "renamed": {
+    "sub_1800069a0": "basicgetobjname",
+    "sub_180007270": "isEnv"
+   },
+   "left": []
+  },
+  "iter_aux": {
+   "renamed": {
+    "sub_18002f1d0": "utf8_decode",
+    "sub_18002f050": "iter_aux"
+   },
+   "left": []
+  },
+  "iter_auxlax": {
+   "renamed": {
+    "sub_18002f050": "iter_aux",
+    "sub_18002f130": "iter_auxlax"
+   },
+   "left": []
+  },
+  "iter_auxstrict": {
+   "renamed": {
+    "sub_18002f050": "iter_aux",
+    "sub_18002f140": "iter_auxstrict"
+   },
+   "left": []
+  },
+  "iter_codes": {
+   "renamed": {
+    "sub_18002efc0": "iter_codes"
+   },
+   "left": []
+  },
+  "jumponcond": {
+   "renamed": {
+    "sub_180004190": "luaK_code",
+    "sub_1800149e0": "luaY_nvarstack",
+    "sub_180003990": "discharge2reg",
+    "sub_180005f60": "luaK_reserveregs",
+    "sub_180004040": "jumponcond"
+   },
+   "left": []
+  },
+  "jumpscopeerror": {
+   "renamed": {
+    "sub_180006180": "luaK_semerror",
+    "sub_1800140a0": "getlocalvardesc",
+    "sub_180014510": "jumpscopeerror"
+   },
+   "left": []
+  },
+  "kname": {
+   "renamed": {
+    "sub_180007310": "kname"
+   },
+   "left": []
+  },
+  "l_str2int": {
+   "renamed": {
+    "sub_1800110d0": "l_str2int"
+   },
+   "left": []
+  },
+  "l_strcmp": {
+   "renamed": {
+    "sub_18001ce20": "l_strcmp"
+   },
+   "left": []
+  },
+  "leaveblock": {
+   "renamed": {
+    "sub_180016ed0": "undefgoto",
+    "sub_180015b00": "solvegotos",
+    "sub_180014e30": "newlabelentry",
+    "sub_180004d70": "luaK_getlabel",
+    "sub_180004220": "luaK_codeABCk",
+    "sub_180014580": "leaveblock"
+   },
+   "left": []
+  },
+  "lexerror": {
+   "renamed": {
+    "sub_180009890": "luaD_throw",
+    "sub_180011570": "luaO_pushfstring",
+    "sub_180010ad0": "txtToken",
+    "sub_180007350": "luaG_addinfo",
+    "sub_18000f090": "lexerror"
+   },
+   "left": []
+  },
+  "ll_loadlib": {
+   "renamed": {
+    "sub_18002fc20": "lookforfunc",
+    "sub_18002f2b0": "ll_loadlib"
+   },
+   "left": []
+  },
+  "ll_require": {
+   "renamed": {
+    "sub_18002f7f0": "ll_require"
+   },
+   "left": []
+  },
+  "ll_searchpath": {
+   "renamed": {
+    "sub_180030020": "searchpath",
+    "sub_18002f350": "ll_searchpath"
+   },
+   "left": []
+  },
+  "llex": {
+   "renamed": {
+    "sub_180021160": "luaZ_fill",
+    "sub_18000ee20": "anchorstr",
+    "sub_180018230": "luaS_newlstr",
+    "sub_18000f090": "lexerror",
+    "sub_180010d90": "luaM_saferealloc_",
+    "sub_18000f100": "llex"
+   },
+   "left": []
+  },
+  "loadByte": {
+   "renamed": {
+    "sub_18001b900": "error",
+    "sub_180021160": "luaZ_fill",
+    "sub_18001b930": "loadByte"
+   },
+   "left": []
+  },
+  "loadConstants": {
+   "renamed": {
+    "sub_18001b900": "error",
+    "sub_180021250": "luaZ_read",
+    "sub_18001c1a0": "loadString",
+    "sub_18001c580": "loadVarint",
+    "sub_180021160": "luaZ_fill",
+    "sub_180010c60": "luaM_malloc_",
+    "sub_18001b990": "loadConstants"
+   },
+   "left": []
+  },
+  "loadFunction": {
+   "renamed": {
+    "sub_18001b900": "error",
+    "sub_18001c1a0": "loadString",
+    "sub_18001c580": "loadVarint",
+    "sub_180010c60": "luaM_malloc_",
+    "sub_180021250": "luaZ_read",
+    "sub_1800211c0": "luaZ_getaddr",
+    "sub_18001be70": "loadFunction",
+    "sub_18000c150": "luaC_barrier_",
+    "sub_18000b100": "luaF_newproto",
+    "sub_18001c400": "loadUpvalues",
+    "sub_18001b990": "loadConstants",
+    "sub_180021160": "luaZ_fill"
+   },
+   "left": []
+  },
+  "loadString": {
+   "renamed": {
+    "sub_18000c1c0": "luaC_barrierback_",
+    "sub_180019cd0": "luaH_setint",
+    "sub_18001b900": "error",
+    "sub_180021250": "luaZ_read",
+    "sub_18000c150": "luaC_barrier_",
+    "sub_180017e60": "luaS_createlngstrobj",
+    "sub_180018160": "luaS_newextlstr",
+    "sub_1800211c0": "luaZ_getaddr",
+    "sub_180018230": "luaS_newlstr",
+    "sub_180018df0": "luaH_getint",
+    "sub_18001c580": "loadVarint",
+    "sub_18001c1a0": "loadString"
+   },
+   "left": []
+  },
+  "loadUpvalues": {
+   "renamed": {
+    "sub_18001b900": "error",
+    "sub_180021160": "luaZ_fill",
+    "sub_180010c60": "luaM_malloc_",
+    "sub_18001c580": "loadVarint",
+    "sub_18001c400": "loadUpvalues"
+   },
+   "left": []
+  },
+  "loadVarint": {
+   "renamed": {
+    "sub_18001b900": "error",
+    "sub_180021160": "luaZ_fill",
+    "sub_18001c580": "loadVarint"
+   },
+   "left": []
+  },
+  "load_aux": {
+   "renamed": {
+    "sub_180024d80": "load_aux"
+   },
+   "left": []
+  },
+  "loadfunc": {
+   "renamed": {
+    "sub_18002fc20": "lookforfunc",
+    "sub_18002fb60": "loadfunc"
+   },
+   "left": []
+  },
+  "localstat": {
+   "renamed": {
+    "sub_180004220": "luaK_codeABCk",
+    "sub_180012810": "adjustlocalvars",
+    "sub_180005f60": "luaK_reserveregs",
+    "sub_1800062b0": "luaK_setreturns",
+    "sub_1800055b0": "luaK_nil",
+    "sub_180004ae0": "luaK_exp2nextreg",
+    "sub_180004140": "luaK_checkstack",
+    "sub_180004a00": "luaK_exp2const",
+    "sub_1800165e0": "subexpr",
+    "sub_18000f8c0": "luaX_next",
+    "sub_180006180": "luaK_semerror",
+    "sub_180014d00": "new_varkind",
+    "sub_1800140c0": "getvarattribute",
+    "sub_1800135c0": "error_expected",
+    "sub_180014720": "localstat"
+   },
+   "left": []
+  },
+  "lookforfunc": {
+   "renamed": {
+    "sub_18002ff80": "pusherror",
+    "sub_18002fb40": "freelib",
+    "sub_18002fc20": "lookforfunc"
+   },
+   "left": []
+  },
+  "luaB_assert": {
+   "renamed": {
+    "sub_1800248c0": "luaB_assert"
+   },
+   "left": []
+  },
+  "luaB_auxwrap": {
+   "renamed": {
+    "sub_1800308a0": "auxresume",
+    "sub_180030a30": "luaB_auxwrap"
+   },
+   "left": []
+  },
+  "luaB_close": {
+   "renamed": {
+    "sub_1800309a0": "auxstatus",
+    "sub_180030760": "luaB_close"
+   },
+   "left": []
+  },
+  "luaB_cocreate": {
+   "renamed": {
+    "sub_180030550": "luaB_cocreate"
+   },
+   "left": []
+  },
+  "luaB_collectgarbage": {
+   "renamed": {
+    "sub_180024300": "luaB_collectgarbage"
+   },
+   "left": []
+  },
+  "luaB_coresume": {
+   "renamed": {
+    "sub_1800308a0": "auxresume",
+    "sub_1800304a0": "luaB_coresume"
+   },
+   "left": []
+  },
+  "luaB_corunning": {
+   "renamed": {
+    "sub_180030730": "luaB_corunning"
+   },
+   "left": []
+  },
+  "luaB_costatus": {
+   "renamed": {
+    "sub_1800309a0": "auxstatus",
+    "sub_180030650": "luaB_costatus"
+   },
+   "left": []
+  },
+  "luaB_cowrap": {
+   "renamed": {
+    "sub_180030a30": "luaB_auxwrap",
+    "sub_1800305b0": "luaB_cowrap"
+   },
+   "left": []
+  },
+  "luaB_dofile": {
+   "renamed": {
+    "sub_180024bf0": "dofilecont",
+    "sub_180024830": "luaB_dofile"
+   },
+   "left": []
+  },
+  "luaB_error": {
+   "renamed": {
+    "sub_180024010": "luaB_error"
+   },
+   "left": []
+  },
+  "luaB_getmetatable": {
+   "renamed": {
+    "sub_180024090": "luaB_getmetatable"
+   },
+   "left": []
+  },
+  "luaB_ipairs": {
+   "renamed": {
+    "sub_180024d30": "ipairsaux",
+    "sub_180024600": "luaB_ipairs"
+   },
+   "left": []
+  },
+  "luaB_load": {
+   "renamed": {
+    "sub_180024d80": "load_aux",
+    "sub_180024c50": "generic_reader",
+    "sub_180024710": "luaB_load"
+   },
+   "left": []
+  },
+  "luaB_loadfile": {
+   "renamed": {
+    "sub_180024d80": "load_aux",
+    "sub_180024650": "luaB_loadfile"
+   },
+   "left": []
+  },
+  "luaB_next": {
+   "renamed": {
+    "sub_180024500": "luaB_next"
+   },
+   "left": []
+  },
+  "luaB_pairs": {
+   "renamed": {
+    "sub_180024e70": "pairscont",
+    "sub_180024500": "luaB_next",
+    "sub_180024560": "luaB_pairs"
+   },
+   "left": []
+  },
+  "luaB_pcall": {
+   "renamed": {
+    "sub_180024c00": "finishpcall",
+    "sub_180024a60": "luaB_pcall"
+   },
+   "left": []
+  },
+  "luaB_print": {
+   "renamed": {
+    "sub_180023c80": "luaB_print"
+   },
+   "left": []
+  },
+  "luaB_rawequal": {
+   "renamed": {
+    "sub_1800241a0": "luaB_rawequal"
+   },
+   "left": []
+  },
+  "luaB_rawget": {
+   "renamed": {
+    "sub_180024250": "luaB_rawget"
+   },
+   "left": []
+  },
+  "luaB_rawlen": {
+   "renamed": {
+    "sub_1800241f0": "luaB_rawlen"
+   },
+   "left": []
+  },
+  "luaB_rawset": {
+   "renamed": {
+    "sub_1800242a0": "luaB_rawset"
+   },
+   "left": []
+  },
+  "luaB_select": {
+   "renamed": {
+    "sub_1800249a0": "luaB_select"
+   },
+   "left": []
+  },
+  "luaB_setmetatable": {
+   "renamed": {
+    "sub_1800240f0": "luaB_setmetatable"
+   },
+   "left": []
+  },
+  "luaB_tonumber": {
+   "renamed": {
+    "sub_180023e20": "luaB_tonumber"
+   },
+   "left": []
+  },
+  "luaB_tostring": {
+   "renamed": {
+    "sub_180024bc0": "luaB_tostring"
+   },
+   "left": []
+  },
+  "luaB_type": {
+   "renamed": {
+    "sub_1800244a0": "luaB_type"
+   },
+   "left": []
+  },
+  "luaB_warn": {
+   "renamed": {
+    "sub_180023d70": "luaB_warn"
+   },
+   "left": []
+  },
+  "luaB_xpcall": {
+   "renamed": {
+    "sub_180024c00": "finishpcall",
+    "sub_180024b00": "luaB_xpcall"
+   },
+   "left": []
+  },
+  "luaB_yield": {
+   "renamed": {
+    "sub_180030620": "luaB_yield"
+   },
+   "left": []
+  },
+  "luaB_yieldable": {
+   "renamed": {
+    "sub_1800306c0": "luaB_yieldable"
+   },
+   "left": []
+  },
+  "luaC_barrier_": {
+   "renamed": {
+    "sub_18000d3c0": "reallymarkobject",
+    "sub_18000c150": "luaC_barrier_"
+   },
+   "left": []
+  },
+  "luaC_barrierback_": {
+   "renamed": {
+    "sub_18000c0c0": "getgclist",
+    "sub_18000c1c0": "luaC_barrierback_"
+   },
+   "left": []
+  },
+  "luaC_changemode": {
+   "renamed": {
+    "sub_18000ce20": "minor2inc",
+    "sub_180011240": "luaO_applyparam",
+    "sub_180017310": "luaE_setdebt",
+    "sub_18000b5b0": "atomic2gen",
+    "sub_18000b400": "atomic",
+    "sub_18000c600": "luaC_runtilstate",
+    "sub_18000c220": "luaC_changemode"
+   },
+   "left": []
+  },
+  "luaC_checkfinalizer": {
+   "renamed": {
+    "sub_18000def0": "sweeptolive",
+    "sub_18001adc0": "luaT_gettm",
+    "sub_18000c250": "luaC_checkfinalizer"
+   },
+   "left": []
+  },
+  "luaC_fix": {
+   "renamed": {
+    "sub_18000c380": "luaC_fix"
+   },
+   "left": []
+  },
+  "luaC_freeallobjects": {
+   "renamed": {
+    "sub_18000bb40": "deletelist",
+    "sub_18000b690": "callallpendingfinalizers",
+    "sub_18000ce20": "minor2inc",
+    "sub_18000c3b0": "luaC_freeallobjects"
+   },
+   "left": []
+  },
+  "luaC_fullgc": {
+   "renamed": {
+    "sub_18000c020": "fullinc",
+    "sub_180011240": "luaO_applyparam",
+    "sub_180017310": "luaE_setdebt",
+    "sub_18000b5b0": "atomic2gen",
+    "sub_18000b400": "atomic",
+    "sub_18000c600": "luaC_runtilstate",
+    "sub_18000ce20": "minor2inc",
+    "sub_18000c480": "luaC_fullgc"
+   },
+   "left": []
+  },
+  "luaC_newobj": {
+   "renamed": {
+    "sub_180010c60": "luaM_malloc_",
+    "sub_18000c550": "luaC_newobj"
+   },
+   "left": []
+  },
+  "luaC_newobjdt": {
+   "renamed": {
+    "sub_180010c60": "luaM_malloc_",
+    "sub_18000c5a0": "luaC_newobjdt"
+   },
+   "left": []
+  },
+  "luaC_runtilstate": {
+   "renamed": {
+    "sub_18000ca00": "markbeingfnz",
+    "sub_18000cb50": "markmt",
+    "sub_18000d3c0": "reallymarkobject",
+    "sub_18000b2a0": "GCTM",
+    "sub_1800087c0": "luaD_checkminstack",
+    "sub_1800183f0": "luaS_resize",
+    "sub_18000dc50": "sweeplist",
+    "sub_18000dea0": "sweepstep",
+    "sub_18000def0": "sweeptolive",
+    "sub_180011240": "luaO_applyparam",
+    "sub_180017310": "luaE_setdebt",
+    "sub_18000b5b0": "atomic2gen",
+    "sub_18000b400": "atomic",
+    "sub_18000d1b0": "propagatemark",
+    "sub_18000c600": "luaC_runtilstate"
+   },
+   "left": []
+  },
+  "luaC_step": {
+   "renamed": {
+    "sub_180017310": "luaE_setdebt",
+    "sub_180011240": "luaO_applyparam",
+    "sub_18000d6c0": "singlestep",
+    "sub_18000e990": "youngcollection",
+    "sub_18000c8b0": "luaC_step"
+   },
+   "left": []
+  },
+  "luaD_anchorobj": {
+   "renamed": {
+    "sub_180019ab0": "luaH_set",
+    "sub_180008760": "luaD_anchorobj"
+   },
+   "left": []
+  },
+  "luaD_call": {
+   "renamed": {
+    "sub_180008310": "ccall",
+    "sub_1800087a0": "luaD_call"
+   },
+   "left": []
+  },
+  "luaD_callnoyield": {
+   "renamed": {
+    "sub_180008310": "ccall",
+    "sub_1800087b0": "luaD_callnoyield"
+   },
+   "left": []
+  },
+  "luaD_checkminstack": {
+   "renamed": {
+    "sub_180009650": "luaD_reallocstack",
+    "sub_180017150": "luaE_extendCI",
+    "sub_1800087c0": "luaD_checkminstack"
+   },
+   "left": []
+  },
+  "luaD_closeprotected": {
+   "renamed": {
+    "sub_180008420": "closepaux",
+    "sub_1800095a0": "luaD_rawrunprotected",
+    "sub_1800088a0": "luaD_closeprotected"
+   },
+   "left": []
+  },
+  "luaD_growstack": {
+   "renamed": {
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180009650": "luaD_reallocstack",
+    "sub_180008980": "luaD_growstack"
+   },
+   "left": []
+  },
+  "luaD_hook": {
+   "renamed": {
+    "sub_180009650": "luaD_reallocstack",
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180008a30": "luaD_hook"
+   },
+   "left": []
+  },
+  "luaD_hookcall": {
+   "renamed": {
+    "sub_180008a30": "luaD_hook",
+    "sub_180008be0": "luaD_hookcall"
+   },
+   "left": []
+  },
+  "luaD_pcall": {
+   "renamed": {
+    "sub_1800097f0": "luaD_shrinkstack",
+    "sub_180008420": "closepaux",
+    "sub_1800095a0": "luaD_rawrunprotected",
+    "sub_180008c40": "luaD_pcall"
+   },
+   "left": []
+  },
+  "luaD_poscall": {
+   "renamed": {
+    "sub_1800086b0": "genmoveresults",
+    "sub_180009e00": "rethook",
+    "sub_18000abf0": "luaF_close",
+    "sub_180008d70": "luaD_poscall"
+   },
+   "left": []
+  },
+  "luaD_precall": {
+   "renamed": {
+    "sub_180017150": "luaE_extendCI",
+    "sub_180009650": "luaD_reallocstack",
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180009ec0": "tryfuncTM",
+    "sub_180009bf0": "precallC",
+    "sub_180008ed0": "luaD_precall"
+   },
+   "left": []
+  },
+  "luaD_pretailcall": {
+   "renamed": {
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180009650": "luaD_reallocstack",
+    "sub_180009ec0": "tryfuncTM",
+    "sub_180009bf0": "precallC",
+    "sub_180009110": "luaD_pretailcall"
+   },
+   "left": []
+  },
+  "luaD_protectedparser": {
+   "renamed": {
+    "sub_180010ba0": "luaM_free_",
+    "sub_180010d90": "luaM_saferealloc_",
+    "sub_1800097f0": "luaD_shrinkstack",
+    "sub_180008420": "closepaux",
+    "sub_1800095a0": "luaD_rawrunprotected",
+    "sub_1800093c0": "luaD_protectedparser"
+   },
+   "left": []
+  },
+  "luaD_rawrunprotected": {
+   "renamed": {
+    "sub_1800095a0": "luaD_rawrunprotected"
+   },
+   "left": []
+  },
+  "luaD_reallocstack": {
+   "renamed": {
+    "sub_180008430": "correctstack",
+    "sub_180009890": "luaD_throw",
+    "sub_180010d10": "luaM_realloc_",
+    "sub_180009650": "luaD_reallocstack"
+   },
+   "left": []
+  },
+  "luaD_seterrorobj": {
+   "renamed": {
+    "sub_1800097a0": "luaD_seterrorobj"
+   },
+   "left": []
+  },
+  "luaD_shrinkstack": {
+   "renamed": {
+    "sub_180010ba0": "luaM_free_",
+    "sub_180009650": "luaD_reallocstack",
+    "sub_1800097f0": "luaD_shrinkstack"
+   },
+   "left": []
+  },
+  "luaD_throw": {
+   "renamed": {
+    "sub_180017260": "luaE_resetthread",
+    "sub_180009890": "luaD_throw"
+   },
+   "left": []
+  },
+  "luaD_throwbaselevel": {
+   "renamed": {
+    "sub_180009890": "luaD_throw",
+    "sub_180009940": "luaD_throwbaselevel"
+   },
+   "left": []
+  },
+  "luaE_checkcstack": {
+   "renamed": {
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180017110": "luaE_checkcstack"
+   },
+   "left": []
+  },
+  "luaE_extendCI": {
+   "renamed": {
+    "sub_180009890": "luaD_throw",
+    "sub_180010d10": "luaM_realloc_",
+    "sub_180017150": "luaE_extendCI"
+   },
+   "left": []
+  },
+  "luaE_freethread": {
+   "renamed": {
+    "sub_180010ba0": "luaM_free_",
+    "sub_180017090": "freestack",
+    "sub_18000ada0": "luaF_closeupval",
+    "sub_1800171e0": "luaE_freethread"
+   },
+   "left": []
+  },
+  "luaE_incCstack": {
+   "renamed": {
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180017220": "luaE_incCstack"
+   },
+   "left": []
+  },
+  "luaE_resetthread": {
+   "renamed": {
+    "sub_180009650": "luaD_reallocstack",
+    "sub_1800097a0": "luaD_seterrorobj",
+    "sub_1800088a0": "luaD_closeprotected",
+    "sub_180017260": "luaE_resetthread"
+   },
+   "left": []
+  },
+  "luaE_setdebt": {
+   "renamed": {
+    "sub_180017310": "luaE_setdebt"
+   },
+   "left": []
+  },
+  "luaE_warnerror": {
+   "renamed": {
+    "sub_1800173f0": "luaE_warnerror"
+   },
+   "left": []
+  },
+  "luaE_warning": {
+   "renamed": {
+    "sub_180017500": "luaE_warning"
+   },
+   "left": []
+  },
+  "luaF_close": {
+   "renamed": {
+    "sub_1800087b0": "luaD_callnoyield",
+    "sub_1800087a0": "luaD_call",
+    "sub_18001ae00": "luaT_gettmbyobj",
+    "sub_1800097a0": "luaD_seterrorobj",
+    "sub_18000c150": "luaC_barrier_",
+    "sub_18000abf0": "luaF_close"
+   },
+   "left": []
+  },
+  "luaF_closeupval": {
+   "renamed": {
+    "sub_18000c150": "luaC_barrier_",
+    "sub_18000ada0": "luaF_closeupval"
+   },
+   "left": []
+  },
+  "luaF_findupval": {
+   "renamed": {
+    "sub_18000c550": "luaC_newobj",
+    "sub_18000ae40": "luaF_findupval"
+   },
+   "left": []
+  },
+  "luaF_freeproto": {
+   "renamed": {
+    "sub_180010ba0": "luaM_free_",
+    "sub_18000aee0": "luaF_freeproto"
+   },
+   "left": []
+  },
+  "luaF_getlocalname": {
+   "renamed": {
+    "sub_18000afa0": "luaF_getlocalname"
+   },
+   "left": []
+  },
+  "luaF_newCclosure": {
+   "renamed": {
+    "sub_18000c550": "luaC_newobj",
+    "sub_18000b080": "luaF_newCclosure"
+   },
+   "left": []
+  },
+  "luaF_newLclosure": {
+   "renamed": {
+    "sub_18000c550": "luaC_newobj",
+    "sub_18000b0b0": "luaF_newLclosure"
+   },
+   "left": []
+  },
+  "luaF_newproto": {
+   "renamed": {
+    "sub_18000c550": "luaC_newobj",
+    "sub_18000b100": "luaF_newproto"
+   },
+   "left": []
+  },
+  "luaF_newtbcupval": {
+   "renamed": {
+    "sub_1800078a0": "luaG_runerror",
+    "sub_18001ae00": "luaT_gettmbyobj",
+    "sub_18000b160": "luaF_newtbcupval"
+   },
+   "left": []
+  },
+  "luaF_unlinkupval": {
+   "renamed": {
+    "sub_18000b280": "luaF_unlinkupval"
+   },
+   "left": []
+  },
+  "luaG_addinfo": {
+   "renamed": {
+    "sub_180011570": "luaO_pushfstring",
+    "sub_180011350": "luaO_chunkid",
+    "sub_180007350": "luaG_addinfo"
+   },
+   "left": []
+  },
+  "luaG_callerror": {
+   "renamed": {
+    "sub_1800081d0": "varinfo",
+    "sub_180006df0": "formatvarinfo",
+    "sub_180006e10": "funcnamefromcall",
+    "sub_1800073e0": "luaG_callerror"
+   },
+   "left": []
+  },
+  "luaG_concaterror": {
+   "renamed": {
+    "sub_180007440": "luaG_concaterror"
+   },
+   "left": []
+  },
+  "luaG_errnnil": {
+   "renamed": {
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180007310": "kname",
+    "sub_180007470": "luaG_errnnil"
+   },
+   "left": []
+  },
+  "luaG_errormsg": {
+   "renamed": {
+    "sub_180009890": "luaD_throw",
+    "sub_180018230": "luaS_newlstr",
+    "sub_1800087b0": "luaD_callnoyield",
+    "sub_1800074c0": "luaG_errormsg"
+   },
+   "left": []
+  },
+  "luaG_findlocal": {
+   "renamed": {
+    "sub_18000afa0": "luaF_getlocalname",
+    "sub_180007560": "luaG_findlocal"
+   },
+   "left": []
+  },
+  "luaG_getfuncline": {
+   "renamed": {
+    "sub_1800076a0": "luaG_getfuncline"
+   },
+   "left": []
+  },
+  "luaG_opinterror": {
+   "renamed": {
+    "sub_180007820": "luaG_opinterror"
+   },
+   "left": []
+  },
+  "luaG_ordererror": {
+   "renamed": {
+    "sub_1800078a0": "luaG_runerror",
+    "sub_18001b160": "luaT_objtypename",
+    "sub_180007840": "luaG_ordererror"
+   },
+   "left": []
+  },
+  "luaG_runerror": {
+   "renamed": {
+    "sub_1800074c0": "luaG_errormsg",
+    "sub_180007350": "luaG_addinfo",
+    "sub_180006fc0": "getcurrentline",
+    "sub_180009890": "luaD_throw",
+    "sub_1800115b0": "luaO_pushvfstring",
+    "sub_18000c8b0": "luaC_step",
+    "sub_1800078a0": "luaG_runerror"
+   },
+   "left": []
+  },
+  "luaG_tointerror": {
+   "renamed": {
+    "sub_1800081d0": "varinfo",
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180007940": "luaG_tointerror"
+   },
+   "left": []
+  },
+  "luaG_tracecall": {
+   "renamed": {
+    "sub_180008be0": "luaD_hookcall",
+    "sub_180007990": "luaG_tracecall"
+   },
+   "left": []
+  },
+  "luaG_traceexec": {
+   "renamed": {
+    "sub_180009890": "luaD_throw",
+    "sub_1800076a0": "luaG_getfuncline",
+    "sub_180008a30": "luaD_hook",
+    "sub_180006c00": "changedline",
+    "sub_180012700": "luaP_isIT",
+    "sub_1800079e0": "luaG_traceexec"
+   },
+   "left": []
+  },
+  "luaH_Hgetshortstr": {
+   "renamed": {
+    "sub_180018ac0": "luaH_Hgetshortstr"
+   },
+   "left": []
+  },
+  "luaH_finishset": {
+   "renamed": {
+    "sub_1800191d0": "luaH_newkey",
+    "sub_180018390": "luaS_normstr",
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180020c30": "luaV_flttointeger",
+    "sub_180018b10": "luaH_finishset"
+   },
+   "left": []
+  },
+  "luaH_free": {
+   "renamed": {
+    "sub_180010ba0": "luaM_free_",
+    "sub_180018c80": "luaH_free"
+   },
+   "left": []
+  },
+  "luaH_get": {
+   "renamed": {
+    "sub_180018ac0": "luaH_Hgetshortstr",
+    "sub_1800186b0": "getgeneric",
+    "sub_180018df0": "luaH_getint",
+    "sub_180020c30": "luaV_flttointeger",
+    "sub_180018d10": "luaH_get"
+   },
+   "left": []
+  },
+  "luaH_getint": {
+   "renamed": {
+    "sub_1800187f0": "getintfromhash",
+    "sub_180018df0": "luaH_getint"
+   },
+   "left": []
+  },
+  "luaH_getn": {
+   "renamed": {
+    "sub_1800187f0": "getintfromhash",
+    "sub_180011320": "luaO_ceillog2",
+    "sub_180018e60": "luaH_getn"
+   },
+   "left": []
+  },
+  "luaH_getshortstr": {
+   "renamed": {
+    "sub_1800190a0": "luaH_getshortstr"
+   },
+   "left": []
+  },
+  "luaH_getstr": {
+   "renamed": {
+    "sub_180018530": "Hgetlongstr",
+    "sub_180019110": "luaH_getstr"
+   },
+   "left": []
+  },
+  "luaH_new": {
+   "renamed": {
+    "sub_18000c550": "luaC_newobj",
+    "sub_180019190": "luaH_new"
+   },
+   "left": []
+  },
+  "luaH_newkey": {
+   "renamed": {
+    "sub_18000c1c0": "luaC_barrierback_",
+    "sub_1800188b0": "insertkey",
+    "sub_18001a100": "rehash",
+    "sub_1800191d0": "luaH_newkey"
+   },
+   "left": []
+  },
+  "luaH_next": {
+   "renamed": {
+    "sub_1800078a0": "luaG_runerror",
+    "sub_1800186b0": "getgeneric",
+    "sub_1800192b0": "luaH_next"
+   },
+   "left": []
+  },
+  "luaH_pset": {
+   "renamed": {
+    "sub_1800195c0": "luaH_psetshortstr",
+    "sub_1800186b0": "getgeneric",
+    "sub_18001a030": "psetint",
+    "sub_180020c30": "luaV_flttointeger",
+    "sub_180019400": "luaH_pset"
+   },
+   "left": []
+  },
+  "luaH_psetint": {
+   "renamed": {
+    "sub_1800187f0": "getintfromhash",
+    "sub_180019550": "luaH_psetint"
+   },
+   "left": []
+  },
+  "luaH_psetshortstr": {
+   "renamed": {
+    "sub_1800188b0": "insertkey",
+    "sub_1800195c0": "luaH_psetshortstr"
+   },
+   "left": []
+  },
+  "luaH_psetstr": {
+   "renamed": {
+    "sub_180018530": "Hgetlongstr",
+    "sub_1800195c0": "luaH_psetshortstr",
+    "sub_1800196f0": "luaH_psetstr"
+   },
+   "left": []
+  },
+  "luaH_resize": {
+   "renamed": {
+    "sub_180010ba0": "luaM_free_",
+    "sub_1800188b0": "insertkey",
+    "sub_180009890": "luaD_throw",
+    "sub_180018670": "freehash",
+    "sub_18001a5f0": "resizearray",
+    "sub_18001a360": "reinsertOldSlice",
+    "sub_18001a730": "setnodevector",
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180019790": "luaH_resize"
+   },
+   "left": []
+  },
+  "luaH_resizearray": {
+   "renamed": {
+    "sub_180019790": "luaH_resize",
+    "sub_180019a80": "luaH_resizearray"
+   },
+   "left": []
+  },
+  "luaH_set": {
+   "renamed": {
+    "sub_1800191d0": "luaH_newkey",
+    "sub_180018390": "luaS_normstr",
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180020c30": "luaV_flttointeger",
+    "sub_1800186b0": "getgeneric",
+    "sub_18001a030": "psetint",
+    "sub_1800195c0": "luaH_psetshortstr",
+    "sub_180019ab0": "luaH_set"
+   },
+   "left": []
+  },
+  "luaH_setint": {
+   "renamed": {
+    "sub_18000c1c0": "luaC_barrierback_",
+    "sub_1800188b0": "insertkey",
+    "sub_18001a100": "rehash",
+    "sub_1800187f0": "getintfromhash",
+    "sub_180019cd0": "luaH_setint"
+   },
+   "left": []
+  },
+  "luaK_checkstack": {
+   "renamed": {
+    "sub_1800149c0": "luaY_checklimit",
+    "sub_180004140": "luaK_checkstack"
+   },
+   "left": []
+  },
+  "luaK_code": {
+   "renamed": {
+    "sub_180006800": "savelineinfo",
+    "sub_180010bd0": "luaM_growaux_",
+    "sub_180004190": "luaK_code"
+   },
+   "left": []
+  },
+  "luaK_codeABCk": {
+   "renamed": {
+    "sub_180004190": "luaK_code",
+    "sub_180004220": "luaK_codeABCk"
+   },
+   "left": []
+  },
+  "luaK_codeABx": {
+   "renamed": {
+    "sub_180004190": "luaK_code",
+    "sub_180004250": "luaK_codeABx"
+   },
+   "left": []
+  },
+  "luaK_codecheckglobal": {
+   "renamed": {
+    "sub_1800149e0": "luaY_nvarstack",
+    "sub_180006800": "savelineinfo",
+    "sub_180004190": "luaK_code",
+    "sub_180004960": "luaK_exp2anyreg",
+    "sub_180004270": "luaK_codecheckglobal"
+   },
+   "left": []
+  },
+  "luaK_codek": {
+   "renamed": {
+    "sub_180004190": "luaK_code",
+    "sub_180004350": "luaK_codek"
+   },
+   "left": []
+  },
+  "luaK_codevABCk": {
+   "renamed": {
+    "sub_180004190": "luaK_code",
+    "sub_1800043c0": "luaK_codevABCk"
+   },
+   "left": []
+  },
+  "luaK_concat": {
+   "renamed": {
+    "sub_1800043f0": "luaK_concat"
+   },
+   "left": []
+  },
+  "luaK_dischargevars": {
+   "renamed": {
+    "sub_180004190": "luaK_code",
+    "sub_1800149e0": "luaY_nvarstack",
+    "sub_180003fc0": "freeregs",
+    "sub_180004480": "luaK_dischargevars"
+   },
+   "left": []
+  },
+  "luaK_exp2K": {
+   "renamed": {
+    "sub_180006910": "stringK",
+    "sub_180005510": "luaK_intK",
+    "sub_180005690": "luaK_numberK",
+    "sub_180019ab0": "luaH_set",
+    "sub_1800031d0": "addk",
+    "sub_180018d10": "luaH_get",
+    "sub_1800047a0": "luaK_exp2K"
+   },
+   "left": []
+  },
+  "luaK_exp2anyreg": {
+   "renamed": {
+    "sub_180004ae0": "luaK_exp2nextreg",
+    "sub_180003c50": "exp2reg",
+    "sub_1800149e0": "luaY_nvarstack",
+    "sub_180004480": "luaK_dischargevars",
+    "sub_180004960": "luaK_exp2anyreg"
+   },
+   "left": []
+  },
+  "luaK_exp2anyregup": {
+   "renamed": {
+    "sub_180004960": "luaK_exp2anyreg",
+    "sub_1800049e0": "luaK_exp2anyregup"
+   },
+   "left": []
+  },
+  "luaK_exp2const": {
+   "renamed": {
+    "sub_180004a00": "luaK_exp2const"
+   },
+   "left": []
+  },
+  "luaK_exp2nextreg": {
+   "renamed": {
+    "sub_180003c50": "exp2reg",
+    "sub_1800149c0": "luaY_checklimit",
+    "sub_1800149e0": "luaY_nvarstack",
+    "sub_180004480": "luaK_dischargevars",
+    "sub_180004ae0": "luaK_exp2nextreg"
+   },
+   "left": []
+  },
+  "luaK_exp2val": {
+   "renamed": {
+    "sub_180004960": "luaK_exp2anyreg",
+    "sub_180004480": "luaK_dischargevars",
+    "sub_180004b70": "luaK_exp2val"
+   },
+   "left": []
+  },
+  "luaK_finish": {
+   "renamed": {
+    "sub_180004b90": "luaK_finish"
+   },
+   "left": []
+  },
+  "luaK_fixline": {
+   "renamed": {
+    "sub_180006800": "savelineinfo",
+    "sub_180004d30": "luaK_fixline"
+   },
+   "left": []
+  },
+  "luaK_getlabel": {
+   "renamed": {
+    "sub_180004d70": "luaK_getlabel"
+   },
+   "left": []
+  },
+  "luaK_goiftrue": {
+   "renamed": {
+    "sub_1800065e0": "patchlistaux",
+    "sub_1800043f0": "luaK_concat",
+    "sub_180004040": "jumponcond",
+    "sub_1800065a0": "negatecondition",
+    "sub_180004480": "luaK_dischargevars",
+    "sub_180004d80": "luaK_goiftrue"
+   },
+   "left": []
+  },
+  "luaK_indexed": {
+   "renamed": {
+    "sub_180003c50": "exp2reg",
+    "sub_1800149e0": "luaY_nvarstack",
+    "sub_1800149c0": "luaY_checklimit",
+    "sub_180004480": "luaK_dischargevars",
+    "sub_180004960": "luaK_exp2anyreg",
+    "sub_180006910": "stringK",
+    "sub_180004e40": "luaK_indexed"
+   },
+   "left": []
+  },
+  "luaK_infix": {
+   "renamed": {
+    "sub_180004ae0": "luaK_exp2nextreg",
+    "sub_180003c50": "exp2reg",
+    "sub_1800149e0": "luaY_nvarstack",
+    "sub_180004480": "luaK_dischargevars",
+    "sub_1800065e0": "patchlistaux",
+    "sub_180004040": "jumponcond",
+    "sub_1800043f0": "luaK_concat",
+    "sub_180020c30": "luaV_flttointeger",
+    "sub_180003c00": "exp2RK",
+    "sub_180005130": "luaK_infix"
+   },
+   "left": []
+  },
+  "luaK_int": {
+   "renamed": {
+    "sub_180004190": "luaK_code",
+    "sub_180005510": "luaK_intK",
+    "sub_180004350": "luaK_codek",
+    "sub_1800054b0": "luaK_int"
+   },
+   "left": []
+  },
+  "luaK_intK": {
+   "renamed": {
+    "sub_180019ab0": "luaH_set",
+    "sub_1800031d0": "addk",
+    "sub_180018d10": "luaH_get",
+    "sub_180005510": "luaK_intK"
+   },
+   "left": []
+  },
+  "luaK_jump": {
+   "renamed": {
+    "sub_180004190": "luaK_code",
+    "sub_1800055a0": "luaK_jump"
+   },
+   "left": []
+  },
+  "luaK_nil": {
+   "renamed": {
+    "sub_180004190": "luaK_code",
+    "sub_1800055b0": "luaK_nil"
+   },
+   "left": []
+  },
+  "luaK_numberK": {
+   "renamed": {
+    "sub_1800031d0": "addk",
+    "sub_18001d210": "luaV_equalobj",
+    "sub_180019ab0": "luaH_set",
+    "sub_180018d10": "luaH_get",
+    "sub_180020c30": "luaV_flttointeger",
+    "sub_180005690": "luaK_numberK"
+   },
+   "left": []
+  },
+  "luaK_patchlist": {
+   "renamed": {
+    "sub_1800065e0": "patchlistaux",
+    "sub_180005800": "luaK_patchlist"
+   },
+   "left": []
+  },
+  "luaK_patchtohere": {
+   "renamed": {
+    "sub_1800065e0": "patchlistaux",
+    "sub_180005820": "luaK_patchtohere"
+   },
+   "left": []
+  },
+  "luaK_posfix": {
+   "renamed": {
+    "sub_180003640": "codeorder",
+    "sub_1800043f0": "luaK_concat",
+    "sub_1800034c0": "codeeq",
+    "sub_180006800": "savelineinfo",
+    "sub_1800149e0": "luaY_nvarstack",
+    "sub_180004190": "luaK_code",
+    "sub_180004ae0": "luaK_exp2nextreg",
+    "sub_1800037c0": "constfolding",
+    "sub_180004480": "luaK_dischargevars",
+    "sub_180005850": "luaK_posfix"
+   },
+   "left": []
+  },
+  "luaK_prefix": {
+   "renamed": {
+    "sub_180006800": "savelineinfo",
+    "sub_180004190": "luaK_code",
+    "sub_1800149e0": "luaY_nvarstack",
+    "sub_180004960": "luaK_exp2anyreg",
+    "sub_1800037c0": "constfolding",
+    "sub_180006750": "removevalues",
+    "sub_1800065a0": "negatecondition",
+    "sub_180003990": "discharge2reg",
+    "sub_180005f60": "luaK_reserveregs",
+    "sub_180004480": "luaK_dischargevars",
+    "sub_180005d70": "luaK_prefix"
+   },
+   "left": []
+  },
+  "luaK_reserveregs": {
+   "renamed": {
+    "sub_1800149c0": "luaY_checklimit",
+    "sub_180005f60": "luaK_reserveregs"
+   },
+   "left": []
+  },
+  "luaK_ret": {
+   "renamed": {
+    "sub_180004190": "luaK_code",
+    "sub_1800149c0": "luaY_checklimit",
+    "sub_180005fd0": "luaK_ret"
+   },
+   "left": []
+  },
+  "luaK_self": {
+   "renamed": {
+    "sub_1800149e0": "luaY_nvarstack",
+    "sub_180004190": "luaK_code",
+    "sub_180004960": "luaK_exp2anyreg",
+    "sub_1800047a0": "luaK_exp2K",
+    "sub_1800149c0": "luaY_checklimit",
+    "sub_180006050": "luaK_self"
+   },
+   "left": []
+  },
+  "luaK_semerror": {
+   "renamed": {
+    "sub_180009890": "luaD_throw",
+    "sub_1800115b0": "luaO_pushvfstring",
+    "sub_180006180": "luaK_semerror"
+   },
+   "left": []
+  },
+  "luaK_setlist": {
+   "renamed": {
+    "sub_180004190": "luaK_code",
+    "sub_1800061d0": "luaK_setlist"
+   },
+   "left": []
+  },
+  "luaK_setoneret": {
+   "renamed": {
+    "sub_180006260": "luaK_setoneret"
+   },
+   "left": []
+  },
+  "luaK_setreturns": {
+   "renamed": {
+    "sub_180005f60": "luaK_reserveregs",
+    "sub_1800149c0": "luaY_checklimit",
+    "sub_1800062b0": "luaK_setreturns"
+   },
+   "left": []
+  },
+  "luaK_settablesize": {
+   "renamed": {
+    "sub_180011320": "luaO_ceillog2",
+    "sub_180006340": "luaK_settablesize"
+   },
+   "left": []
+  },
+  "luaK_storevar": {
+   "renamed": {
+    "sub_1800149e0": "luaY_nvarstack",
+    "sub_1800032d0": "codeABRK",
+    "sub_180004190": "luaK_code",
+    "sub_180004960": "luaK_exp2anyreg",
+    "sub_180003c50": "exp2reg",
+    "sub_180003f90": "freeexp",
+    "sub_1800063f0": "luaK_storevar"
+   },
+   "left": []
+  },
+  "luaK_vapar2local": {
+   "renamed": {
+    "sub_180006530": "luaK_vapar2local"
+   },
+   "left": []
+  },
+  "luaL_addgsub": {
+   "renamed": {
+    "sub_1800236b0": "prepbuffsize"
+   },
+   "left": []
+  },
+  "luaL_addlstring": {
+   "renamed": {
+    "sub_1800236b0": "prepbuffsize"
+   },
+   "left": []
+  },
+  "luaL_addstring": {
+   "renamed": {
+    "sub_1800236b0": "prepbuffsize"
+   },
+   "left": []
+  },
+  "luaL_addvalue": {
+   "renamed": {
+    "sub_1800236b0": "prepbuffsize"
+   },
+   "left": []
+  },
+  "luaL_alloc": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_argerror": {
+   "renamed": {
+    "sub_1800238d0": "pushglobalfuncname"
+   },
+   "left": []
+  },
+  "luaL_buffinit": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_buffinitsize": {
+   "renamed": {
+    "sub_1800236b0": "prepbuffsize"
+   },
+   "left": []
+  },
+  "luaL_callmeta": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_checkany": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_checkinteger": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_checklstring": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_checknumber": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_checkoption": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_checkstack": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_checktype": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_checkudata": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_checkversion_": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_error": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_execresult": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_fileresult": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_getmetafield": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_getsubtable": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_gsub": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_len": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_loadbufferx": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_loadfilex": {
+   "renamed": {
+    "sub_1800213e0": "errfile",
+    "sub_180021620": "getF",
+    "sub_180023aa0": "skipcomment"
+   },
+   "left": []
+  },
+  "luaL_loadstring": {
+   "renamed": {
+    "sub_1800216b0": "getS"
+   },
+   "left": []
+  },
+  "luaL_makeseed": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_newmetatable": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_newstate": {
+   "renamed": {
+    "sub_180023c00": "warnfon",
+    "sub_180023640": "panic"
+   },
+   "left": []
+  },
+  "luaL_openselectedlibs": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_optinteger": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_optlstring": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_optnumber": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_prepbuffsize": {
+   "renamed": {
+    "sub_1800236b0": "prepbuffsize"
+   },
+   "left": []
+  },
+  "luaL_pushresult": {
+   "renamed": {
+    "sub_180023a00": "resizebox"
+   },
+   "left": []
+  },
+  "luaL_pushresultsize": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_ref": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_requiref": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_setfuncs": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_setmetatable": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_testudata": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_tolstring": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_traceback": {
+   "renamed": {
+    "sub_1800236b0": "prepbuffsize",
+    "sub_1800238d0": "pushglobalfuncname"
+   },
+   "left": []
+  },
+  "luaL_typeerror": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_unref": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_where": {
+   "renamed": {},
+   "left": []
+  },
+  "luaM_free_": {
+   "renamed": {
+    "sub_180010ba0": "luaM_free_"
+   },
+   "left": []
+  },
+  "luaM_growaux_": {
+   "renamed": {
+    "sub_180010d90": "luaM_saferealloc_",
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180010bd0": "luaM_growaux_"
+   },
+   "left": []
+  },
+  "luaM_malloc_": {
+   "renamed": {
+    "sub_180009890": "luaD_throw",
+    "sub_18000c480": "luaC_fullgc",
+    "sub_180010c60": "luaM_malloc_"
+   },
+   "left": []
+  },
+  "luaM_realloc_": {
+   "renamed": {
+    "sub_180010e80": "tryagain",
+    "sub_180010d10": "luaM_realloc_"
+   },
+   "left": []
+  },
+  "luaM_saferealloc_": {
+   "renamed": {
+    "sub_180009890": "luaD_throw",
+    "sub_180010e80": "tryagain",
+    "sub_180010d90": "luaM_saferealloc_"
+   },
+   "left": []
+  },
+  "luaM_shrinkvector_": {
+   "renamed": {
+    "sub_180010d90": "luaM_saferealloc_",
+    "sub_180010e20": "luaM_shrinkvector_"
+   },
+   "left": []
+  },
+  "luaO_applyparam": {
+   "renamed": {
+    "sub_180011240": "luaO_applyparam"
+   },
+   "left": []
+  },
+  "luaO_arith": {
+   "renamed": {
+    "sub_18001b1f0": "luaT_trybinTM",
+    "sub_180011e60": "luaO_rawarith",
+    "sub_1800112b0": "luaO_arith"
+   },
+   "left": []
+  },
+  "luaO_ceillog2": {
+   "renamed": {
+    "sub_180011320": "luaO_ceillog2"
+   },
+   "left": []
+  },
+  "luaO_chunkid": {
+   "renamed": {
+    "sub_180011350": "luaO_chunkid"
+   },
+   "left": []
+  },
+  "luaO_codeparam": {
+   "renamed": {
+    "sub_1800114e0": "luaO_codeparam"
+   },
+   "left": []
+  },
+  "luaO_hexavalue": {
+   "renamed": {
+    "sub_180011550": "luaO_hexavalue"
+   },
+   "left": []
+  },
+  "luaO_pushfstring": {
+   "renamed": {
+    "sub_180009890": "luaD_throw",
+    "sub_1800115b0": "luaO_pushvfstring",
+    "sub_180011570": "luaO_pushfstring"
+   },
+   "left": []
+  },
+  "luaO_pushvfstring": {
+   "renamed": {
+    "sub_180010ba0": "luaM_free_",
+    "sub_180012620": "pushbuff",
+    "sub_1800095a0": "luaD_rawrunprotected",
+    "sub_180010d10": "luaM_realloc_",
+    "sub_180010f00": "addstr2buff",
+    "sub_1800115b0": "luaO_pushvfstring"
+   },
+   "left": []
+  },
+  "luaO_rawarith": {
+   "renamed": {
+    "sub_180011010": "intarith",
+    "sub_180012580": "numarith",
+    "sub_180021080": "luaV_tointegerns",
+    "sub_180011e60": "luaO_rawarith"
+   },
+   "left": []
+  },
+  "luaO_str2num": {
+   "renamed": {
+    "sub_1800123a0": "lua_strx2number",
+    "sub_1800110d0": "l_str2int",
+    "sub_180012030": "luaO_str2num"
+   },
+   "left": []
+  },
+  "luaO_tostring": {
+   "renamed": {
+    "sub_180012280": "luaO_tostringbuff",
+    "sub_180018230": "luaS_newlstr",
+    "sub_180012210": "luaO_tostring"
+   },
+   "left": []
+  },
+  "luaO_tostringbuff": {
+   "renamed": {
+    "sub_180012280": "luaO_tostringbuff"
+   },
+   "left": [
+    "sub_1800126a0"
+   ]
+  },
+  "luaO_utf8esc": {
+   "renamed": {
+    "sub_180012340": "luaO_utf8esc"
+   },
+   "left": []
+  },
+  "luaP_isIT": {
+   "renamed": {
+    "sub_180012700": "luaP_isIT"
+   },
+   "left": []
+  },
+  "luaS_clearcache": {
+   "renamed": {
+    "sub_180017e10": "luaS_clearcache"
+   },
+   "left": []
+  },
+  "luaS_createlngstrobj": {
+   "renamed": {
+    "sub_18000c550": "luaC_newobj",
+    "sub_180017e60": "luaS_createlngstrobj"
+   },
+   "left": []
+  },
+  "luaS_eqstr": {
+   "renamed": {
+    "sub_180017eb0": "luaS_eqstr"
+   },
+   "left": []
+  },
+  "luaS_hashlongstr": {
+   "renamed": {
+    "sub_180017f10": "luaS_hashlongstr"
+   },
+   "left": []
+  },
+  "luaS_init": {
+   "renamed": {
+    "sub_18000c380": "luaC_fix",
+    "sub_180017c30": "internshrstr",
+    "sub_180010c60": "luaM_malloc_",
+    "sub_180017f70": "luaS_init"
+   },
+   "left": []
+  },
+  "luaS_new": {
+   "renamed": {
+    "sub_18000c550": "luaC_newobj",
+    "sub_180017c30": "internshrstr",
+    "sub_180018040": "luaS_new"
+   },
+   "left": []
+  },
+  "luaS_newextlstr": {
+   "renamed": {
+    "sub_180009890": "luaD_throw",
+    "sub_1800095a0": "luaD_rawrunprotected",
+    "sub_18000c550": "luaC_newobj",
+    "sub_180018160": "luaS_newextlstr"
+   },
+   "left": []
+  },
+  "luaS_newlstr": {
+   "renamed": {
+    "sub_18000c550": "luaC_newobj",
+    "sub_180017c30": "internshrstr",
+    "sub_180018230": "luaS_newlstr"
+   },
+   "left": []
+  },
+  "luaS_newudata": {
+   "renamed": {
+    "sub_18000c550": "luaC_newobj",
+    "sub_1800182d0": "luaS_newudata"
+   },
+   "left": []
+  },
+  "luaS_normstr": {
+   "renamed": {
+    "sub_180017c30": "internshrstr",
+    "sub_180018390": "luaS_normstr"
+   },
+   "left": []
+  },
+  "luaS_remove": {
+   "renamed": {
+    "sub_1800183b0": "luaS_remove"
+   },
+   "left": []
+  },
+  "luaS_resize": {
+   "renamed": {
+    "sub_1800184a0": "tablerehash",
+    "sub_180010d10": "luaM_realloc_",
+    "sub_1800183f0": "luaS_resize"
+   },
+   "left": []
+  },
+  "luaS_sizelngstr": {
+   "renamed": {
+    "sub_180018480": "luaS_sizelngstr"
+   },
+   "left": []
+  },
+  "luaT_adjustvarargs": {
+   "renamed": {
+    "sub_180008980": "luaD_growstack",
+    "sub_18000c8b0": "luaC_step",
+    "sub_180019cd0": "luaH_setint",
+    "sub_180019ab0": "luaH_set",
+    "sub_180018040": "luaS_new",
+    "sub_180019790": "luaH_resize",
+    "sub_180019190": "luaH_new",
+    "sub_18001a9a0": "luaT_adjustvarargs"
+   },
+   "left": []
+  },
+  "luaT_callTM": {
+   "renamed": {
+    "sub_1800087a0": "luaD_call",
+    "sub_1800087b0": "luaD_callnoyield",
+    "sub_18001ab90": "luaT_callTM"
+   },
+   "left": []
+  },
+  "luaT_callTMres": {
+   "renamed": {
+    "sub_1800087b0": "luaD_callnoyield",
+    "sub_1800087a0": "luaD_call",
+    "sub_18001ac00": "luaT_callTMres"
+   },
+   "left": []
+  },
+  "luaT_callorderTM": {
+   "renamed": {
+    "sub_180007840": "luaG_ordererror",
+    "sub_18001a820": "callbinTM",
+    "sub_18001aca0": "luaT_callorderTM"
+   },
+   "left": []
+  },
+  "luaT_callorderiTM": {
+   "renamed": {
+    "sub_180007840": "luaG_ordererror",
+    "sub_18001a820": "callbinTM",
+    "sub_18001ad10": "luaT_callorderiTM"
+   },
+   "left": []
+  },
+  "luaT_gettm": {
+   "renamed": {
+    "sub_180018ac0": "luaH_Hgetshortstr",
+    "sub_18001adc0": "luaT_gettm"
+   },
+   "left": []
+  },
+  "luaT_gettmbyobj": {
+   "renamed": {
+    "sub_180018ac0": "luaH_Hgetshortstr",
+    "sub_18001ae00": "luaT_gettmbyobj"
+   },
+   "left": []
+  },
+  "luaT_getvararg": {
+   "renamed": {
+    "sub_180021080": "luaV_tointegerns",
+    "sub_18001ae60": "luaT_getvararg"
+   },
+   "left": []
+  },
+  "luaT_getvarargs": {
+   "renamed": {
+    "sub_180018df0": "luaH_getint",
+    "sub_180008980": "luaD_growstack",
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180018040": "luaS_new",
+    "sub_1800190a0": "luaH_getshortstr",
+    "sub_18001af30": "luaT_getvarargs"
+   },
+   "left": []
+  },
+  "luaT_init": {
+   "renamed": {
+    "sub_18000c380": "luaC_fix",
+    "sub_180018040": "luaS_new",
+    "sub_18001b0f0": "luaT_init"
+   },
+   "left": []
+  },
+  "luaT_objtypename": {
+   "renamed": {
+    "sub_180018040": "luaS_new",
+    "sub_180018ac0": "luaH_Hgetshortstr",
+    "sub_18001b160": "luaT_objtypename"
+   },
+   "left": []
+  },
+  "luaT_trybinTM": {
+   "renamed": {
+    "sub_180007820": "luaG_opinterror",
+    "sub_180007940": "luaG_tointerror",
+    "sub_18001a820": "callbinTM",
+    "sub_18001b1f0": "luaT_trybinTM"
+   },
+   "left": []
+  },
+  "luaT_trybinassocTM": {
+   "renamed": {
+    "sub_18001b1f0": "luaT_trybinTM",
+    "sub_18001b2c0": "luaT_trybinassocTM"
+   },
+   "left": []
+  },
+  "luaT_trybiniTM": {
+   "renamed": {
+    "sub_180007820": "luaG_opinterror",
+    "sub_180007940": "luaG_tointerror",
+    "sub_18001a820": "callbinTM",
+    "sub_18001b2f0": "luaT_trybiniTM"
+   },
+   "left": []
+  },
+  "luaT_tryconcatTM": {
+   "renamed": {
+    "sub_180007440": "luaG_concaterror",
+    "sub_18001a820": "callbinTM",
+    "sub_18001b480": "luaT_tryconcatTM"
+   },
+   "left": []
+  },
+  "luaU_dump": {
+   "renamed": {
+    "sub_18000a280": "dumpFunction",
+    "sub_18000a700": "dumpHeader",
+    "sub_180019190": "luaH_new",
+    "sub_18000ab00": "luaU_dump"
+   },
+   "left": []
+  },
+  "luaU_undump": {
+   "renamed": {
+    "sub_18001b900": "error",
+    "sub_18001be70": "loadFunction",
+    "sub_18000c150": "luaC_barrier_",
+    "sub_18000b100": "luaF_newproto",
+    "sub_180008760": "luaD_anchorobj",
+    "sub_18000b0b0": "luaF_newLclosure",
+    "sub_180021160": "luaZ_fill",
+    "sub_18001b4e0": "checkHeader",
+    "sub_18001c630": "luaU_undump"
+   },
+   "left": []
+  },
+  "luaV_concat": {
+   "renamed": {
+    "sub_18001b480": "luaT_tryconcatTM",
+    "sub_180017e60": "luaS_createlngstrobj",
+    "sub_180018230": "luaS_newlstr",
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180012210": "luaO_tostring",
+    "sub_18001cef0": "luaV_concat"
+   },
+   "left": []
+  },
+  "luaV_equalobj": {
+   "renamed": {
+    "sub_180017eb0": "luaS_eqstr",
+    "sub_18001adc0": "luaT_gettm",
+    "sub_18001ac00": "luaT_callTMres",
+    "sub_18001d210": "luaV_equalobj"
+   },
+   "left": []
+  },
+  "luaV_execute": {
+   "renamed": {
+    "sub_1800087a0": "luaD_call",
+    "sub_18000b160": "luaF_newtbcupval",
+    "sub_180008be0": "luaD_hookcall",
+    "sub_18001a9a0": "luaT_adjustvarargs",
+    "sub_180007470": "luaG_errnnil",
+    "sub_18001ae60": "luaT_getvararg",
+    "sub_18001af30": "luaT_getvarargs",
+    "sub_18000c8b0": "luaC_step",
+    "sub_18000c150": "luaC_barrier_",
+    "sub_18000ae40": "luaF_findupval",
+    "sub_18000b0b0": "luaF_newLclosure",
+    "sub_18000c1c0": "luaC_barrierback_",
+    "sub_180019a80": "luaH_resizearray",
+    "sub_18001caa0": "forprep",
+    "sub_180008d70": "luaD_poscall",
+    "sub_18000abf0": "luaF_close",
+    "sub_180009110": "luaD_pretailcall",
+    "sub_18000ada0": "luaF_closeupval",
+    "sub_180008ed0": "luaD_precall",
+    "sub_18001ad10": "luaT_callorderiTM",
+    "sub_18001d210": "luaV_equalobj",
+    "sub_18001aca0": "luaT_callorderTM",
+    "sub_18001ce20": "l_strcmp",
+    "sub_18001c7a0": "LEnum",
+    "sub_18001c930": "LTnum",
+    "sub_18001cef0": "luaV_concat",
+    "sub_18001ac00": "luaT_callTMres",
+    "sub_18001ae00": "luaT_gettmbyobj",
+    "sub_180018e60": "luaH_getn",
+    "sub_18001adc0": "luaT_gettm",
+    "sub_18001b1f0": "luaT_trybinTM",
+    "sub_18001b2c0": "luaT_trybinassocTM",
+    "sub_18001b2f0": "luaT_trybiniTM",
+    "sub_1800078a0": "luaG_runerror",
+    "sub_1800190a0": "luaH_getshortstr",
+    "sub_180019790": "luaH_resize",
+    "sub_180019190": "luaH_new",
+    "sub_180020ab0": "luaV_finishset",
+    "sub_1800195c0": "luaH_psetshortstr",
+    "sub_180019550": "luaH_psetint",
+    "sub_180019400": "luaH_pset",
+    "sub_180020990": "luaV_finishget",
+    "sub_180018df0": "luaH_getint",
+    "sub_180018d10": "luaH_get",
+    "sub_1800079e0": "luaG_traceexec",
+    "sub_180007990": "luaG_tracecall",
+    "sub_18001d4e0": "luaV_execute"
+   },
+   "left": []
+  },
+  "luaV_finishOp": {
+   "renamed": {
+    "sub_18001cef0": "luaV_concat",
+    "sub_1800207f0": "luaV_finishOp"
+   },
+   "left": []
+  },
+  "luaV_finishget": {
+   "renamed": {
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180018d10": "luaH_get",
+    "sub_18001ac00": "luaT_callTMres",
+    "sub_18001adc0": "luaT_gettm",
+    "sub_18001ae00": "luaT_gettmbyobj",
+    "sub_180020990": "luaV_finishget"
+   },
+   "left": []
+  },
+  "luaV_finishset": {
+   "renamed": {
+    "sub_18000c1c0": "luaC_barrierback_",
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180019400": "luaH_pset",
+    "sub_18001ab90": "luaT_callTM",
+    "sub_18001ae00": "luaT_gettmbyobj",
+    "sub_180018b10": "luaH_finishset",
+    "sub_18001adc0": "luaT_gettm",
+    "sub_180020ab0": "luaV_finishset"
+   },
+   "left": []
+  },
+  "luaV_flttointeger": {
+   "renamed": {
+    "sub_180020c30": "luaV_flttointeger"
+   },
+   "left": []
+  },
+  "luaV_objlen": {
+   "renamed": {
+    "sub_18001ac00": "luaT_callTMres",
+    "sub_18001ae00": "luaT_gettmbyobj",
+    "sub_180018e60": "luaH_getn",
+    "sub_18001adc0": "luaT_gettm",
+    "sub_180020e80": "luaV_objlen"
+   },
+   "left": []
+  },
+  "luaV_tointeger": {
+   "renamed": {
+    "sub_180020c30": "luaV_flttointeger",
+    "sub_180012030": "luaO_str2num",
+    "sub_180020fc0": "luaV_tointeger"
+   },
+   "left": []
+  },
+  "luaV_tointegerns": {
+   "renamed": {
+    "sub_180020c30": "luaV_flttointeger",
+    "sub_180021080": "luaV_tointegerns"
+   },
+   "left": []
+  },
+  "luaV_tonumber_": {
+   "renamed": {
+    "sub_180012030": "luaO_str2num",
+    "sub_1800210b0": "luaV_tonumber_"
+   },
+   "left": []
+  },
+  "luaX_init": {
+   "renamed": {
+    "sub_18000c380": "luaC_fix",
+    "sub_180018040": "luaS_new",
+    "sub_180018230": "luaS_newlstr",
+    "sub_18000f7f0": "luaX_init"
+   },
+   "left": []
+  },
+  "luaX_lookahead": {
+   "renamed": {
+    "sub_18000f100": "llex",
+    "sub_18000f870": "luaX_lookahead"
+   },
+   "left": []
+  },
+  "luaX_newstring": {
+   "renamed": {
+    "sub_180018230": "luaS_newlstr",
+    "sub_18000ee20": "anchorstr",
+    "sub_18000f890": "luaX_newstring"
+   },
+   "left": []
+  },
+  "luaX_next": {
+   "renamed": {
+    "sub_18000f100": "llex",
+    "sub_18000f8c0": "luaX_next"
+   },
+   "left": []
+  },
+  "luaX_setinput": {
+   "renamed": {
+    "sub_180010d90": "luaM_saferealloc_",
+    "sub_180018230": "luaS_newlstr",
+    "sub_18000f900": "luaX_setinput"
+   },
+   "left": []
+  },
+  "luaX_token2str": {
+   "renamed": {
+    "sub_180011570": "luaO_pushfstring",
+    "sub_18000f9e0": "luaX_token2str"
+   },
+   "left": []
+  },
+  "luaY_checklimit": {
+   "renamed": {
+    "sub_180013600": "errorlimit",
+    "sub_1800149c0": "luaY_checklimit"
+   },
+   "left": []
+  },
+  "luaY_nvarstack": {
+   "renamed": {
+    "sub_1800149e0": "luaY_nvarstack"
+   },
+   "left": []
+  },
+  "luaY_parser": {
+   "renamed": {
+    "sub_1800135c0": "error_expected",
+    "sub_1800130c0": "close_func",
+    "sub_180015de0": "statement",
+    "sub_18000f8c0": "luaX_next",
+    "sub_18000c150": "luaC_barrier_",
+    "sub_180012a00": "allocupvalue",
+    "sub_180004220": "luaK_codeABCk",
+    "sub_180008760": "luaD_anchorobj",
+    "sub_180019190": "luaH_new",
+    "sub_18000f900": "luaX_setinput",
+    "sub_180018040": "luaS_new",
+    "sub_18000b100": "luaF_newproto",
+    "sub_18000b0b0": "luaF_newLclosure",
+    "sub_180014a30": "luaY_parser"
+   },
+   "left": []
+  },
+  "luaZ_fill": {
+   "renamed": {
+    "sub_180021160": "luaZ_fill"
+   },
+   "left": []
+  },
+  "luaZ_getaddr": {
+   "renamed": {
+    "sub_1800211c0": "luaZ_getaddr"
+   },
+   "left": []
+  },
+  "luaZ_init": {
+   "renamed": {
+    "sub_180021230": "luaZ_init"
+   },
+   "left": []
+  },
+  "luaZ_read": {
+   "renamed": {
+    "sub_180021250": "luaZ_read"
+   },
+   "left": []
+  },
+  "lua_absindex": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_arith": {
+   "renamed": {
+    "sub_1800112b0": "luaO_arith"
+   },
+   "left": []
+  },
+  "lua_atpanic": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_callk": {
+   "renamed": {
+    "sub_1800087b0": "luaD_callnoyield",
+    "sub_1800087a0": "luaD_call"
+   },
+   "left": []
+  },
+  "lua_checkstack": {
+   "renamed": {
+    "sub_180008980": "luaD_growstack"
+   },
+   "left": []
+  },
+  "lua_close": {
+   "renamed": {
+    "sub_180016f00": "close_state"
+   },
+   "left": []
+  },
+  "lua_closeslot": {
+   "renamed": {
+    "sub_18000abf0": "luaF_close"
+   },
+   "left": []
+  },
+  "lua_closethread": {
+   "renamed": {
+    "sub_180009940": "luaD_throwbaselevel",
+    "sub_180009650": "luaD_reallocstack",
+    "sub_1800097a0": "luaD_seterrorobj",
+    "sub_1800088a0": "luaD_closeprotected"
+   },
+   "left": []
+  },
+  "lua_compare": {
+   "renamed": {
+    "sub_18001aca0": "luaT_callorderTM",
+    "sub_18001ce20": "l_strcmp",
+    "sub_18001c7a0": "LEnum",
+    "sub_18001c930": "LTnum",
+    "sub_18001d210": "luaV_equalobj",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_concat": {
+   "renamed": {
+    "sub_18000c8b0": "luaC_step",
+    "sub_18001cef0": "luaV_concat",
+    "sub_180018230": "luaS_newlstr"
+   },
+   "left": []
+  },
+  "lua_copy": {
+   "renamed": {
+    "sub_18000c150": "luaC_barrier_",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_createtable": {
+   "renamed": {
+    "sub_18000c8b0": "luaC_step",
+    "sub_180019790": "luaH_resize",
+    "sub_180019190": "luaH_new"
+   },
+   "left": []
+  },
+  "lua_dump": {
+   "renamed": {
+    "sub_18000ab00": "luaU_dump"
+   },
+   "left": []
+  },
+  "lua_error": {
+   "renamed": {
+    "sub_1800074c0": "luaG_errormsg",
+    "sub_180009890": "luaD_throw"
+   },
+   "left": []
+  },
+  "lua_gc": {
+   "renamed": {
+    "sub_1800114e0": "luaO_codeparam",
+    "sub_180011240": "luaO_applyparam",
+    "sub_18000c220": "luaC_changemode",
+    "sub_18000c8b0": "luaC_step",
+    "sub_180017310": "luaE_setdebt",
+    "sub_18000c480": "luaC_fullgc"
+   },
+   "left": []
+  },
+  "lua_getallocf": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_getfield": {
+   "renamed": {
+    "sub_180001080": "auxgetstr",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_getglobal": {
+   "renamed": {
+    "sub_180001080": "auxgetstr",
+    "sub_180018df0": "luaH_getint"
+   },
+   "left": []
+  },
+  "lua_gethook": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_gethookcount": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_gethookmask": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_geti": {
+   "renamed": {
+    "sub_180020990": "luaV_finishget",
+    "sub_180018df0": "luaH_getint",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_getinfo": {
+   "renamed": {
+    "sub_180019cd0": "luaH_setint",
+    "sub_1800076a0": "luaG_getfuncline",
+    "sub_180019190": "luaH_new"
+   },
+   "left": []
+  },
+  "lua_getiuservalue": {
+   "renamed": {
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_getlocal": {
+   "renamed": {
+    "sub_18000afa0": "luaF_getlocalname",
+    "sub_180007560": "luaG_findlocal"
+   },
+   "left": []
+  },
+  "lua_getmetatable": {
+   "renamed": {
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_getstack": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_gettable": {
+   "renamed": {
+    "sub_180020990": "luaV_finishget",
+    "sub_180018d10": "luaH_get",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_gettop": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_getupvalue": {
+   "renamed": {
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_iscfunction": {
+   "renamed": {
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_isinteger": {
+   "renamed": {
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_isnumber": {
+   "renamed": {
+    "sub_1800210b0": "luaV_tonumber_",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_isstring": {
+   "renamed": {
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_isuserdata": {
+   "renamed": {
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_isyieldable": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_len": {
+   "renamed": {
+    "sub_180020e80": "luaV_objlen",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_load": {
+   "renamed": {
+    "sub_18000c150": "luaC_barrier_",
+    "sub_180018df0": "luaH_getint",
+    "sub_1800093c0": "luaD_protectedparser",
+    "sub_180021230": "luaZ_init",
+    "sub_18000c8b0": "luaC_step"
+   },
+   "left": []
+  },
+  "lua_newstate": {
+   "renamed": {
+    "sub_180016f00": "close_state",
+    "sub_180016fb0": "f_luaopen",
+    "sub_1800095a0": "luaD_rawrunprotected",
+    "sub_1800114e0": "luaO_codeparam"
+   },
+   "left": []
+  },
+  "lua_newthread": {
+   "renamed": {
+    "sub_180017980": "stack_init",
+    "sub_18000c5a0": "luaC_newobjdt",
+    "sub_18000c8b0": "luaC_step"
+   },
+   "left": []
+  },
+  "lua_newuserdatauv": {
+   "renamed": {
+    "sub_18000c8b0": "luaC_step",
+    "sub_1800182d0": "luaS_newudata"
+   },
+   "left": []
+  },
+  "lua_next": {
+   "renamed": {
+    "sub_1800192b0": "luaH_next",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_number2strx": {
+   "renamed": {
+    "sub_18002d530": "lua_number2strx"
+   },
+   "left": [
+    "sub_1800126a0"
+   ]
+  },
+  "lua_numbertocstring": {
+   "renamed": {
+    "sub_180012280": "luaO_tostringbuff",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_pcallk": {
+   "renamed": {
+    "sub_1800011f0": "f_call",
+    "sub_180008c40": "luaD_pcall",
+    "sub_1800087a0": "luaD_call"
+   },
+   "left": []
+  },
+  "lua_pushboolean": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_pushcclosure": {
+   "renamed": {
+    "sub_18000c8b0": "luaC_step",
+    "sub_18000b080": "luaF_newCclosure"
+   },
+   "left": []
+  },
+  "lua_pushexternalstring": {
+   "renamed": {
+    "sub_18000c8b0": "luaC_step",
+    "sub_180018160": "luaS_newextlstr"
+   },
+   "left": []
+  },
+  "lua_pushfstring": {
+   "renamed": {
+    "sub_18000c8b0": "luaC_step",
+    "sub_180009890": "luaD_throw",
+    "sub_1800115b0": "luaO_pushvfstring"
+   },
+   "left": []
+  },
+  "lua_pushinteger": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_pushlightuserdata": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_pushlstring": {
+   "renamed": {
+    "sub_18000c8b0": "luaC_step",
+    "sub_180018230": "luaS_newlstr",
+    "sub_180018040": "luaS_new"
+   },
+   "left": []
+  },
+  "lua_pushnil": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_pushnumber": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_pushstring": {
+   "renamed": {
+    "sub_18000c8b0": "luaC_step",
+    "sub_180018040": "luaS_new"
+   },
+   "left": []
+  },
+  "lua_pushthread": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_pushvalue": {
+   "renamed": {
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_pushvfstring": {
+   "renamed": {
+    "sub_18000c8b0": "luaC_step",
+    "sub_1800115b0": "luaO_pushvfstring"
+   },
+   "left": []
+  },
+  "lua_rawequal": {
+   "renamed": {
+    "sub_18001d210": "luaV_equalobj",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_rawget": {
+   "renamed": {
+    "sub_180018d10": "luaH_get",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_rawgeti": {
+   "renamed": {
+    "sub_180018df0": "luaH_getint",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_rawgetp": {
+   "renamed": {
+    "sub_180018d10": "luaH_get",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_rawlen": {
+   "renamed": {
+    "sub_180018e60": "luaH_getn",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_rawset": {
+   "renamed": {
+    "sub_180001000": "aux_rawset"
+   },
+   "left": []
+  },
+  "lua_rawseti": {
+   "renamed": {
+    "sub_18000c1c0": "luaC_barrierback_",
+    "sub_180019cd0": "luaH_setint",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_rawsetp": {
+   "renamed": {
+    "sub_18000c1c0": "luaC_barrierback_",
+    "sub_180019ab0": "luaH_set",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_resume": {
+   "renamed": {
+    "sub_180018040": "luaS_new",
+    "sub_1800095a0": "luaD_rawrunprotected",
+    "sub_1800097a0": "luaD_seterrorobj",
+    "sub_180009d50": "resume"
+   },
+   "left": []
+  },
+  "lua_rotate": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_setallocf": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_setfield": {
+   "renamed": {
+    "sub_180001130": "auxsetstr",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_setglobal": {
+   "renamed": {
+    "sub_180001130": "auxsetstr",
+    "sub_180018df0": "luaH_getint"
+   },
+   "left": []
+  },
+  "lua_sethook": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_seti": {
+   "renamed": {
+    "sub_18000c1c0": "luaC_barrierback_",
+    "sub_180019550": "luaH_psetint",
+    "sub_180020ab0": "luaV_finishset",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_setiuservalue": {
+   "renamed": {
+    "sub_18000c1c0": "luaC_barrierback_",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_setlocal": {
+   "renamed": {
+    "sub_180007560": "luaG_findlocal"
+   },
+   "left": []
+  },
+  "lua_setmetatable": {
+   "renamed": {
+    "sub_18000c250": "luaC_checkfinalizer",
+    "sub_18000c150": "luaC_barrier_",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_settable": {
+   "renamed": {
+    "sub_18000c1c0": "luaC_barrierback_",
+    "sub_180019400": "luaH_pset",
+    "sub_180020ab0": "luaV_finishset",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_settop": {
+   "renamed": {
+    "sub_18000abf0": "luaF_close"
+   },
+   "left": []
+  },
+  "lua_setupvalue": {
+   "renamed": {
+    "sub_18000c150": "luaC_barrier_",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_setwarnf": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_status": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_stringtonumber": {
+   "renamed": {
+    "sub_180012030": "luaO_str2num"
+   },
+   "left": []
+  },
+  "lua_strx2number": {
+   "renamed": {
+    "sub_1800123a0": "lua_strx2number"
+   },
+   "left": []
+  },
+  "lua_toboolean": {
+   "renamed": {
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_tocfunction": {
+   "renamed": {
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_toclose": {
+   "renamed": {
+    "sub_18000b160": "luaF_newtbcupval"
+   },
+   "left": []
+  },
+  "lua_tointegerx": {
+   "renamed": {
+    "sub_180020fc0": "luaV_tointeger",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_tolstring": {
+   "renamed": {
+    "sub_180001200": "index2value",
+    "sub_18000c8b0": "luaC_step",
+    "sub_180012210": "luaO_tostring"
+   },
+   "left": []
+  },
+  "lua_tonumberx": {
+   "renamed": {
+    "sub_1800210b0": "luaV_tonumber_",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_topointer": {
+   "renamed": {
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_tothread": {
+   "renamed": {
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_touserdata": {
+   "renamed": {
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_type": {
+   "renamed": {
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_typename": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_upvalueid": {
+   "renamed": {
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_upvaluejoin": {
+   "renamed": {
+    "sub_18000c150": "luaC_barrier_",
+    "sub_180001200": "index2value"
+   },
+   "left": []
+  },
+  "lua_version": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_warning": {
+   "renamed": {
+    "sub_180017500": "luaE_warning"
+   },
+   "left": []
+  },
+  "lua_xmove": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_yieldk": {
+   "renamed": {
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180009890": "luaD_throw"
+   },
+   "left": []
+  },
+  "luaopen_base": {
+   "renamed": {},
+   "left": []
+  },
+  "luaopen_coroutine": {
+   "renamed": {},
+   "left": []
+  },
+  "luaopen_debug": {
+   "renamed": {},
+   "left": []
+  },
+  "luaopen_io": {
+   "renamed": {
+    "sub_180027210": "io_noclose"
+   },
+   "left": []
+  },
+  "luaopen_math": {
+   "renamed": {
+    "sub_1800288a0": "setseed"
+   },
+   "left": []
+  },
+  "luaopen_os": {
+   "renamed": {},
+   "left": []
+  },
+  "luaopen_package": {
+   "renamed": {
+    "sub_1800301f0": "setpath"
+   },
+   "left": []
+  },
+  "luaopen_string": {
+   "renamed": {},
+   "left": []
+  },
+  "luaopen_table": {
+   "renamed": {},
+   "left": []
+  },
+  "luaopen_utf8": {
+   "renamed": {},
+   "left": []
+  },
+  "mainpositionTV": {
+   "renamed": {
+    "sub_180017f10": "luaS_hashlongstr",
+    "sub_180019e70": "mainpositionTV"
+   },
+   "left": []
+  },
+  "markbeingfnz": {
+   "renamed": {
+    "sub_18000cea0": "objsize",
+    "sub_18000ca00": "markbeingfnz"
+   },
+   "left": []
+  },
+  "markmt": {
+   "renamed": {
+    "sub_18000cea0": "objsize",
+    "sub_18000cb50": "markmt"
+   },
+   "left": []
+  },
+  "markold": {
+   "renamed": {
+    "sub_18000cea0": "objsize",
+    "sub_18000ccb0": "markold"
+   },
+   "left": []
+  },
+  "match": {
+   "renamed": {
+    "sub_18002d7f0": "match",
+    "sub_18002dd60": "match_class",
+    "sub_18002ded0": "matchbracketclass",
+    "sub_18002ce30": "classend",
+    "sub_18002e250": "start_capture"
+   },
+   "left": []
+  },
+  "match_class": {
+   "renamed": {
+    "sub_18002dd60": "match_class"
+   },
+   "left": []
+  },
+  "matchbracketclass": {
+   "renamed": {
+    "sub_18002ded0": "matchbracketclass"
+   },
+   "left": []
+  },
+  "math_abs": {
+   "renamed": {
+    "sub_180027b80": "math_abs"
+   },
+   "left": []
+  },
+  "math_acos": {
+   "renamed": {
+    "sub_180027cb0": "math_acos"
+   },
+   "left": []
+  },
+  "math_asin": {
+   "renamed": {
+    "sub_180027c80": "math_asin"
+   },
+   "left": []
+  },
+  "math_atan": {
+   "renamed": {
+    "sub_180027ce0": "math_atan"
+   },
+   "left": []
+  },
+  "math_ceil": {
+   "renamed": {
+    "sub_180027e20": "math_ceil"
+   },
+   "left": []
+  },
+  "math_cos": {
+   "renamed": {
+    "sub_180027c20": "math_cos"
+   },
+   "left": []
+  },
+  "math_deg": {
+   "renamed": {
+    "sub_1800281d0": "math_deg"
+   },
+   "left": []
+  },
+  "math_exp": {
+   "renamed": {
+    "sub_1800281a0": "math_exp"
+   },
+   "left": []
+  },
+  "math_floor": {
+   "renamed": {
+    "sub_180027da0": "math_floor"
+   },
+   "left": []
+  },
+  "math_fmod": {
+   "renamed": {
+    "sub_180027ea0": "math_fmod"
+   },
+   "left": []
+  },
+  "math_frexp": {
+   "renamed": {
+    "sub_180028250": "math_frexp"
+   },
+   "left": []
+  },
+  "math_ldexp": {
+   "renamed": {
+    "sub_1800282a0": "math_ldexp"
+   },
+   "left": []
+  },
+  "math_log": {
+   "renamed": {
+    "sub_180028100": "math_log"
+   },
+   "left": []
+  },
+  "math_max": {
+   "renamed": {
+    "sub_180028390": "math_max"
+   },
+   "left": []
+  },
+  "math_min": {
+   "renamed": {
+    "sub_1800282f0": "math_min"
+   },
+   "left": []
+  },
+  "math_modf": {
+   "renamed": {
+    "sub_180027fa0": "math_modf"
+   },
+   "left": []
+  },
+  "math_rad": {
+   "renamed": {
+    "sub_180028210": "math_rad"
+   },
+   "left": []
+  },
+  "math_random": {
+   "renamed": {
+    "sub_1800284a0": "math_random"
+   },
+   "left": []
+  },
+  "math_randomseed": {
+   "renamed": {
+    "sub_1800288a0": "setseed",
+    "sub_180028690": "math_randomseed"
+   },
+   "left": []
+  },
+  "math_sin": {
+   "renamed": {
+    "sub_180027bf0": "math_sin"
+   },
+   "left": []
+  },
+  "math_sqrt": {
+   "renamed": {
+    "sub_180028070": "math_sqrt"
+   },
+   "left": []
+  },
+  "math_tan": {
+   "renamed": {
+    "sub_180027c50": "math_tan"
+   },
+   "left": []
+  },
+  "math_toint": {
+   "renamed": {
+    "sub_180027d40": "math_toint"
+   },
+   "left": []
+  },
+  "math_type": {
+   "renamed": {
+    "sub_180028430": "math_type"
+   },
+   "left": []
+  },
+  "math_ult": {
+   "renamed": {
+    "sub_1800280b0": "math_ult"
+   },
+   "left": []
+  },
+  "minor2inc": {
+   "renamed": {
+    "sub_180011240": "luaO_applyparam",
+    "sub_180017310": "luaE_setdebt",
+    "sub_18000def0": "sweeptolive",
+    "sub_18000ce20": "minor2inc"
+   },
+   "left": []
+  },
+  "need_value": {
+   "renamed": {
+    "sub_180006540": "need_value"
+   },
+   "left": []
+  },
+  "negatecondition": {
+   "renamed": {
+    "sub_1800065a0": "negatecondition"
+   },
+   "left": []
+  },
+  "new_varkind": {
+   "renamed": {
+    "sub_180010bd0": "luaM_growaux_",
+    "sub_180014d00": "new_varkind"
+   },
+   "left": []
+  },
+  "newgotoentry": {
+   "renamed": {
+    "sub_180014e30": "newlabelentry",
+    "sub_180004220": "luaK_codeABCk",
+    "sub_1800055a0": "luaK_jump",
+    "sub_180014da0": "newgotoentry"
+   },
+   "left": []
+  },
+  "newlabelentry": {
+   "renamed": {
+    "sub_180010bd0": "luaM_growaux_",
+    "sub_180014e30": "newlabelentry"
+   },
+   "left": []
+  },
+  "numarith": {
+   "renamed": {
+    "sub_180012580": "numarith"
+   },
+   "left": []
+  },
+  "numerror": {
+   "renamed": {
+    "sub_180011570": "luaO_pushfstring",
+    "sub_18001b900": "error",
+    "sub_18001c770": "numerror"
+   },
+   "left": []
+  },
+  "objsize": {
+   "renamed": {
+    "sub_180018480": "luaS_sizelngstr",
+    "sub_18000cea0": "objsize"
+   },
+   "left": []
+  },
+  "open_func": {
+   "renamed": {
+    "sub_180008760": "luaD_anchorobj",
+    "sub_180019190": "luaH_new",
+    "sub_18000c150": "luaC_barrier_",
+    "sub_180014f00": "open_func"
+   },
+   "left": []
+  },
+  "opencheck": {
+   "renamed": {
+    "sub_1800271b0": "io_fclose",
+    "sub_180027610": "opencheck"
+   },
+   "left": []
+  },
+  "os_clock": {
+   "renamed": {
+    "sub_180028d10": "os_clock"
+   },
+   "left": []
+  },
+  "os_date": {
+   "renamed": {
+    "sub_1800293d0": "setallfields",
+    "sub_180028d50": "os_date"
+   },
+   "left": []
+  },
+  "os_difftime": {
+   "renamed": {
+    "sub_180029150": "os_difftime"
+   },
+   "left": []
+  },
+  "os_execute": {
+   "renamed": {
+    "sub_180028b10": "os_execute"
+   },
+   "left": []
+  },
+  "os_exit": {
+   "renamed": {
+    "sub_180029210": "os_exit"
+   },
+   "left": []
+  },
+  "os_getenv": {
+   "renamed": {
+    "sub_180028cd0": "os_getenv"
+   },
+   "left": []
+  },
+  "os_remove": {
+   "renamed": {
+    "sub_180028b80": "os_remove"
+   },
+   "left": []
+  },
+  "os_rename": {
+   "renamed": {
+    "sub_180028be0": "os_rename"
+   },
+   "left": []
+  },
+  "os_setlocale": {
+   "renamed": {
+    "sub_1800291a0": "os_setlocale"
+   },
+   "left": []
+  },
+  "os_time": {
+   "renamed": {
+    "sub_1800293d0": "setallfields",
+    "sub_180029290": "getfield",
+    "sub_180028fc0": "os_time"
+   },
+   "left": []
+  },
+  "os_tmpname": {
+   "renamed": {
+    "sub_180028c60": "os_tmpname"
+   },
+   "left": []
+  },
+  "packint": {
+   "renamed": {
+    "sub_18002e0c0": "packint"
+   },
+   "left": []
+  },
+  "pairscont": {
+   "renamed": {
+    "sub_180024e70": "pairscont"
+   },
+   "left": []
+  },
+  "panic": {
+   "renamed": {
+    "sub_180023640": "panic"
+   },
+   "left": [
+    "sub_1800215d0"
+   ]
+  },
+  "patchlistaux": {
+   "renamed": {
+    "sub_1800065e0": "patchlistaux"
+   },
+   "left": []
+  },
+  "precallC": {
+   "renamed": {
+    "sub_180008d70": "luaD_poscall",
+    "sub_180008a30": "luaD_hook",
+    "sub_180017150": "luaE_extendCI",
+    "sub_180009650": "luaD_reallocstack",
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180009bf0": "precallC"
+   },
+   "left": []
+  },
+  "prepbuffsize": {
+   "renamed": {
+    "sub_180023a00": "resizebox",
+    "sub_1800236b0": "prepbuffsize"
+   },
+   "left": []
+  },
+  "propagateall": {
+   "renamed": {
+    "sub_18000c0c0": "getgclist",
+    "sub_18000cf90": "propagateall"
+   },
+   "left": []
+  },
+  "propagatemark": {
+   "renamed": {
+    "sub_18000d3c0": "reallymarkobject",
+    "sub_18000e3c0": "traverseproto",
+    "sub_18000e700": "traversethread",
+    "sub_18000c0c0": "getgclist",
+    "sub_18000e4f0": "traversetable",
+    "sub_18000d1b0": "propagatemark"
+   },
+   "left": []
+  },
+  "psetint": {
+   "renamed": {
+    "sub_1800187f0": "getintfromhash",
+    "sub_18001a030": "psetint"
+   },
+   "left": []
+  },
+  "push_captures": {
+   "renamed": {
+    "sub_18002cf30": "get_onecapture",
+    "sub_18002e1a0": "push_captures"
+   },
+   "left": []
+  },
+  "pushbuff": {
+   "renamed": {
+    "sub_180018230": "luaS_newlstr",
+    "sub_180009890": "luaD_throw",
+    "sub_180012620": "pushbuff"
+   },
+   "left": []
+  },
+  "pusherror": {
+   "renamed": {
+    "sub_18002ff80": "pusherror"
+   },
+   "left": []
+  },
+  "pushglobalfuncname": {
+   "renamed": {
+    "sub_1800214a0": "findfield",
+    "sub_1800238d0": "pushglobalfuncname"
+   },
+   "left": []
+  },
+  "read_line": {
+   "renamed": {
+    "sub_1800276c0": "read_line"
+   },
+   "left": []
+  },
+  "read_long_string": {
+   "renamed": {
+    "sub_180011570": "luaO_pushfstring",
+    "sub_18000f090": "lexerror",
+    "sub_180018230": "luaS_newlstr",
+    "sub_18000ee20": "anchorstr",
+    "sub_180021160": "luaZ_fill",
+    "sub_1800108f0": "save",
+    "sub_180010980": "skip_sep",
+    "sub_18000efe0": "inclinenumber",
+    "sub_180010d90": "luaM_saferealloc_",
+    "sub_18000fa40": "read_long_string"
+   },
+   "left": []
+  },
+  "read_number": {
+   "renamed": {
+    "sub_1800277e0": "read_number"
+   },
+   "left": []
+  },
+  "read_numeral": {
+   "renamed": {
+    "sub_18000f090": "lexerror",
+    "sub_180012030": "luaO_str2num",
+    "sub_1800108f0": "save",
+    "sub_180021160": "luaZ_fill",
+    "sub_180010d90": "luaM_saferealloc_",
+    "sub_18000fc90": "read_numeral"
+   },
+   "left": []
+  },
+  "read_string": {
+   "renamed": {
+    "sub_180018230": "luaS_newlstr",
+    "sub_18000ee20": "anchorstr",
+    "sub_180021160": "luaZ_fill",
+    "sub_1800108f0": "save",
+    "sub_18000f090": "lexerror",
+    "sub_180010d90": "luaM_saferealloc_",
+    "sub_18000ff20": "read_string"
+   },
+   "left": []
+  },
+  "readutf8esc": {
+   "renamed": {
+    "sub_18000f090": "lexerror",
+    "sub_180021160": "luaZ_fill",
+    "sub_1800108f0": "save",
+    "sub_180011550": "luaO_hexavalue",
+    "sub_180010d90": "luaM_saferealloc_",
+    "sub_18000ef20": "gethexa",
+    "sub_180010630": "readutf8esc"
+   },
+   "left": []
+  },
+  "reallymarkobject": {
+   "renamed": {
+    "sub_18000d3c0": "reallymarkobject",
+    "sub_18000cea0": "objsize",
+    "sub_18000c0c0": "getgclist"
+   },
+   "left": []
+  },
+  "recfield": {
+   "renamed": {
+    "sub_1800063f0": "luaK_storevar",
+    "sub_1800165e0": "subexpr",
+    "sub_180004e40": "luaK_indexed",
+    "sub_18000f8c0": "luaX_next",
+    "sub_1800135c0": "error_expected",
+    "sub_180004b70": "luaK_exp2val",
+    "sub_180015020": "recfield"
+   },
+   "left": []
+  },
+  "rehash": {
+   "renamed": {
+    "sub_180019790": "luaH_resize",
+    "sub_180011320": "luaO_ceillog2",
+    "sub_18001a100": "rehash"
+   },
+   "left": []
+  },
+  "reinsertOldSlice": {
+   "renamed": {
+    "sub_180019e70": "mainpositionTV",
+    "sub_18001a360": "reinsertOldSlice"
+   },
+   "left": []
+  },
+  "remarkupvals": {
+   "renamed": {
+    "sub_18000cea0": "objsize",
+    "sub_18000d500": "remarkupvals"
+   },
+   "left": []
+  },
+  "removevalues": {
+   "renamed": {
+    "sub_180006750": "removevalues"
+   },
+   "left": []
+  },
+  "repeatstat": {
+   "renamed": {
+    "sub_180014580": "leaveblock",
+    "sub_180005800": "luaK_patchlist",
+    "sub_180005820": "luaK_patchtohere",
+    "sub_1800055a0": "luaK_jump",
+    "sub_180004220": "luaK_codeABCk",
+    "sub_180004d80": "luaK_goiftrue",
+    "sub_1800165e0": "subexpr",
+    "sub_180012f30": "check_match",
+    "sub_180016540": "statlist",
+    "sub_18000f8c0": "luaX_next",
+    "sub_180004d70": "luaK_getlabel",
+    "sub_180015140": "repeatstat"
+   },
+   "left": []
+  },
+  "resizearray": {
+   "renamed": {
+    "sub_180010ba0": "luaM_free_",
+    "sub_180010d10": "luaM_realloc_",
+    "sub_18001a5f0": "resizearray"
+   },
+   "left": []
+  },
+  "resizebox": {
+   "renamed": {
+    "sub_180023a00": "resizebox"
+   },
+   "left": []
+  },
+  "restassign": {
+   "renamed": {
+    "sub_1800063f0": "luaK_storevar",
+    "sub_180006260": "luaK_setoneret",
+    "sub_180012750": "adjust_assign",
+    "sub_1800165e0": "subexpr",
+    "sub_180004ae0": "luaK_exp2nextreg",
+    "sub_18000f8c0": "luaX_next",
+    "sub_1800135c0": "error_expected",
+    "sub_180015350": "restassign",
+    "sub_180017220": "luaE_incCstack",
+    "sub_180005f60": "luaK_reserveregs",
+    "sub_180004220": "luaK_codeABCk",
+    "sub_180016b40": "suffixedexp",
+    "sub_180012fc0": "check_readonly"
+   },
+   "left": []
+  },
+  "resume": {
+   "renamed": {
+    "sub_180008d70": "luaD_poscall",
+    "sub_1800097f0": "luaD_shrinkstack",
+    "sub_18000abf0": "luaF_close",
+    "sub_18001d4e0": "luaV_execute",
+    "sub_1800207f0": "luaV_finishOp",
+    "sub_180008310": "ccall",
+    "sub_180009d50": "resume"
+   },
+   "left": []
+  },
+  "rethook": {
+   "renamed": {
+    "sub_180008a30": "luaD_hook",
+    "sub_180009e00": "rethook"
+   },
+   "left": []
+  },
+  "retstat": {
+   "renamed": {
+    "sub_18000f8c0": "luaX_next",
+    "sub_180005fd0": "luaK_ret",
+    "sub_180004ae0": "luaK_exp2nextreg",
+    "sub_180004960": "luaK_exp2anyreg",
+    "sub_1800062b0": "luaK_setreturns",
+    "sub_1800165e0": "subexpr",
+    "sub_1800155b0": "retstat"
+   },
+   "left": []
+  },
+  "save": {
+   "renamed": {
+    "sub_18000f090": "lexerror",
+    "sub_180010d90": "luaM_saferealloc_",
+    "sub_1800108f0": "save"
+   },
+   "left": []
+  },
+  "savelineinfo": {
+   "renamed": {
+    "sub_180010bd0": "luaM_growaux_",
+    "sub_180006800": "savelineinfo"
+   },
+   "left": []
+  },
+  "searcher_C": {
+   "renamed": {
+    "sub_18002fb60": "loadfunc",
+    "sub_180030020": "searchpath",
+    "sub_18002f500": "searcher_C"
+   },
+   "left": []
+  },
+  "searcher_Croot": {
+   "renamed": {
+    "sub_18002fb60": "loadfunc",
+    "sub_180030020": "searchpath",
+    "sub_18002f5e0": "searcher_Croot"
+   },
+   "left": []
+  },
+  "searcher_Lua": {
+   "renamed": {
+    "sub_180030020": "searchpath",
+    "sub_18002f420": "searcher_Lua"
+   },
+   "left": []
+  },
+  "searcher_preload": {
+   "renamed": {
+    "sub_18002f760": "searcher_preload"
+   },
+   "left": []
+  },
+  "searchpath": {
+   "renamed": {
+    "sub_180030020": "searchpath"
+   },
+   "left": []
+  },
+  "setallfields": {
+   "renamed": {
+    "sub_1800293d0": "setallfields"
+   },
+   "left": []
+  },
+  "setnodevector": {
+   "renamed": {
+    "sub_180010c60": "luaM_malloc_",
+    "sub_1800078a0": "luaG_runerror",
+    "sub_180011320": "luaO_ceillog2",
+    "sub_18001a730": "setnodevector"
+   },
+   "left": []
+  },
+  "setpath": {
+   "renamed": {
+    "sub_1800301f0": "setpath"
+   },
+   "left": []
+  },
+  "setseed": {
+   "renamed": {
+    "sub_1800288a0": "setseed"
+   },
+   "left": []
+  },
+  "singlestep": {
+   "renamed": {
+    "sub_18000ca00": "markbeingfnz",
+    "sub_18000cb50": "markmt",
+    "sub_18000d3c0": "reallymarkobject",
+    "sub_18000b2a0": "GCTM",
+    "sub_1800087c0": "luaD_checkminstack",
+    "sub_1800183f0": "luaS_resize",
+    "sub_18000dc50": "sweeplist",
+    "sub_18000dea0": "sweepstep",
+    "sub_18000def0": "sweeptolive",
+    "sub_180011240": "luaO_applyparam",
+    "sub_180017310": "luaE_setdebt",
+    "sub_18000b5b0": "atomic2gen",
+    "sub_18000b400": "atomic",
+    "sub_18000d1b0": "propagatemark",
+    "sub_18000d6c0": "singlestep"
+   },
+   "left": []
+  },
+  "singlevar": {
+   "renamed": {
+    "sub_180004e40": "luaK_indexed",
+    "sub_1800049e0": "luaK_exp2anyregup",
+    "sub_180006180": "luaK_semerror",
+    "sub_1800158b0": "singlevaraux",
+    "sub_18000f8c0": "luaX_next",
+    "sub_1800135c0": "error_expected",
+    "sub_180015740": "singlevar"
+   },
+   "left": []
+  },
+  "singlevaraux": {
+   "renamed": {
+    "sub_18000c150": "luaC_barrier_",
+    "sub_180012a00": "allocupvalue",
+    "sub_1800158b0": "singlevaraux",
+    "sub_180006530": "luaK_vapar2local"
+   },
+   "left": []
+  },
+  "skip_sep": {
+   "renamed": {
+    "sub_180021160": "luaZ_fill",
+    "sub_18000f090": "lexerror",
+    "sub_180010d90": "luaM_saferealloc_",
+    "sub_1800108f0": "save",
+    "sub_180010980": "skip_sep"
+   },
+   "left": []
+  },
+  "skipcomment": {
+   "renamed": {
+    "sub_180023aa0": "skipcomment"
+   },
+   "left": []
+  },
+  "solvegotos": {
+   "renamed": {
+    "sub_180005800": "luaK_patchlist",
+    "sub_180014510": "jumpscopeerror",
+    "sub_180015b00": "solvegotos"
+   },
+   "left": []
+  },
+  "sort": {
+   "renamed": {
+    "sub_18002a090": "auxsort",
+    "sub_180029f40": "sort"
+   },
+   "left": []
+  },
+  "sort_comp": {
+   "renamed": {
+    "sub_18002a5c0": "sort_comp"
+   },
+   "left": []
+  },
+  "stack_init": {
+   "renamed": {
+    "sub_180010c60": "luaM_malloc_",
+    "sub_180017980": "stack_init"
+   },
+   "left": []
+  },
+  "start_capture": {
+   "renamed": {
+    "sub_18002d7f0": "match",
+    "sub_18002e250": "start_capture"
+   },
+   "left": []
+  },
+  "statement": {
+   "renamed": {
+    "sub_180015350": "restassign",
+    "sub_180016b40": "suffixedexp",
+    "sub_18000f870": "luaX_lookahead",
+    "sub_180013540": "createlabel",
+    "sub_180006180": "luaK_semerror",
+    "sub_180015de0": "statement",
+    "sub_18000f8c0": "luaX_next",
+    "sub_1800135c0": "error_expected",
+    "sub_1800165a0": "str_checkname",
+    "sub_180005820": "luaK_patchtohere",
+    "sub_180014580": "leaveblock",
+    "sub_180012f30": "check_match",
+    "sub_1800055a0": "luaK_jump",
+    "sub_180005800": "luaK_patchlist",
+    "sub_180012ae0": "block",
+    "sub_180004d80": "luaK_goiftrue",
+    "sub_1800165e0": "subexpr",
+    "sub_180004d70": "luaK_getlabel",
+    "sub_1800155b0": "retstat",
+    "sub_180015140": "repeatstat",
+    "sub_180014720": "localstat",
+    "sub_180012b60": "body",
+    "sub_180012810": "adjustlocalvars",
+    "sub_180014d00": "new_varkind",
+    "sub_1800043f0": "luaK_concat",
+    "sub_180016e10": "test_then_block",
+    "sub_180014da0": "newgotoentry",
+    "sub_180014190": "globalstatfunc",
+    "sub_180013f20": "funcstat",
+    "sub_180013b30": "forstat",
+    "sub_180017220": "luaE_incCstack"
+   },
+   "left": []
+  },
+  "statlist": {
+   "renamed": {
+    "sub_180015de0": "statement",
+    "sub_180016540": "statlist"
+   },
+   "left": []
+  },
+  "str_byte": {
+   "renamed": {
+    "sub_18002ab50": "str_byte"
+   },
+   "left": []
+  },
+  "str_char": {
+   "renamed": {
+    "sub_18002ac80": "str_char"
+   },
+   "left": []
+  },
+  "str_checkname": {
+   "renamed": {
+    "sub_18000f8c0": "luaX_next",
+    "sub_1800135c0": "error_expected",
+    "sub_1800165a0": "str_checkname"
+   },
+   "left": []
+  },
+  "str_dump": {
+   "renamed": {
+    "sub_18002e8d0": "writer",
+    "sub_18002ad60": "str_dump"
+   },
+   "left": []
+  },
+  "str_find": {
+   "renamed": {
+    "sub_18002e2e0": "str_find_aux",
+    "sub_18002af20": "str_find"
+   },
+   "left": []
+  },
+  "str_find_aux": {
+   "renamed": {
+    "sub_18002d7f0": "match",
+    "sub_18002e2e0": "str_find_aux"
+   },
+   "left": []
+  },
+  "str_format": {
+   "renamed": {
+    "sub_18002cee0": "get2digits",
+    "sub_18002c9a0": "addliteral",
+    "sub_18002d530": "lua_number2strx",
+    "sub_18002b290": "str_format"
+   },
+   "left": [
+    "sub_1800126a0"
+   ]
+  },
+  "str_gsub": {
+   "renamed": {
+    "sub_18002c6e0": "add_value",
+    "sub_18002d7f0": "match",
+    "sub_18002b040": "str_gsub"
+   },
+   "left": []
+  },
+  "str_len": {
+   "renamed": {
+    "sub_18002a680": "str_len"
+   },
+   "left": []
+  },
+  "str_lower": {
+   "renamed": {
+    "sub_18002a840": "str_lower"
+   },
+   "left": []
+  },
+  "str_match": {
+   "renamed": {
+    "sub_18002e2e0": "str_find_aux",
+    "sub_18002af30": "str_match"
+   },
+   "left": []
+  },
+  "str_pack": {
+   "renamed": {
+    "sub_18002e0c0": "packint",
+    "sub_18002d0e0": "getoption",
+    "sub_18002ba60": "str_pack"
+   },
+   "left": []
+  },
+  "str_packsize": {
+   "renamed": {
+    "sub_18002d0e0": "getoption",
+    "sub_18002c0e0": "str_packsize"
+   },
+   "left": []
+  },
+  "str_rep": {
+   "renamed": {
+    "sub_18002a9c0": "str_rep"
+   },
+   "left": []
+  },
+  "str_reverse": {
+   "renamed": {
+    "sub_18002a7a0": "str_reverse"
+   },
+   "left": []
+  },
+  "str_sub": {
+   "renamed": {
+    "sub_18002a6b0": "str_sub"
+   },
+   "left": []
+  },
+  "str_unpack": {
+   "renamed": {
+    "sub_18002e740": "unpackint",
+    "sub_18002d0e0": "getoption",
+    "sub_18002c280": "str_unpack"
+   },
+   "left": []
+  },
+  "str_upper": {
+   "renamed": {
+    "sub_18002a900": "str_upper"
+   },
+   "left": []
+  },
+  "stringK": {
+   "renamed": {
+    "sub_180019ab0": "luaH_set",
+    "sub_1800031d0": "addk",
+    "sub_180018d10": "luaH_get",
+    "sub_180006910": "stringK"
+   },
+   "left": []
+  },
+  "subexpr": {
+   "renamed": {
+    "sub_180005d70": "luaK_prefix",
+    "sub_1800165e0": "subexpr",
+    "sub_18000f8c0": "luaX_next",
+    "sub_180016b40": "suffixedexp",
+    "sub_180017220": "luaE_incCstack"
+   },
+   "left": []
+  },
+  "suffixedexp": {
+   "renamed": {
+    "sub_180004e40": "luaK_indexed",
+    "sub_18000f8c0": "luaX_next",
+    "sub_1800135c0": "error_expected",
+    "sub_180004b70": "luaK_exp2val",
+    "sub_1800165e0": "subexpr",
+    "sub_1800049e0": "luaK_exp2anyregup",
+    "sub_180006050": "luaK_self",
+    "sub_180013670": "fieldsel",
+    "sub_180013db0": "funcargs",
+    "sub_180004ae0": "luaK_exp2nextreg",
+    "sub_180015740": "singlevar",
+    "sub_180004480": "luaK_dischargevars",
+    "sub_180012f30": "check_match",
+    "sub_180016b40": "suffixedexp"
+   },
+   "left": []
+  },
+  "sweep2old": {
+   "renamed": {
+    "sub_18000d9f0": "sweep2old"
+   },
+   "left": []
+  },
+  "sweeplist": {
+   "renamed": {
+    "sub_18000dc50": "sweeplist"
+   },
+   "left": []
+  },
+  "sweepstep": {
+   "renamed": {
+    "sub_18000dc50": "sweeplist",
+    "sub_18000dea0": "sweepstep"
+   },
+   "left": []
+  },
+  "sweeptolive": {
+   "renamed": {
+    "sub_18000be50": "freeobj",
+    "sub_18000def0": "sweeptolive"
+   },
+   "left": []
+  },
+  "tablerehash": {
+   "renamed": {
+    "sub_1800184a0": "tablerehash"
+   },
+   "left": []
+  },
+  "tconcat": {
+   "renamed": {
+    "sub_180029ad0": "tconcat"
+   },
+   "left": []
+  },
+  "tcreate": {
+   "renamed": {
+    "sub_180029520": "tcreate"
+   },
+   "left": []
+  },
+  "test_then_block": {
+   "renamed": {
+    "sub_180005820": "luaK_patchtohere",
+    "sub_1800055a0": "luaK_jump",
+    "sub_1800043f0": "luaK_concat",
+    "sub_180012ae0": "block",
+    "sub_18000f8c0": "luaX_next",
+    "sub_1800135c0": "error_expected",
+    "sub_180004d80": "luaK_goiftrue",
+    "sub_1800165e0": "subexpr",
+    "sub_180016e10": "test_then_block"
+   },
+   "left": []
+  },
+  "tinsert": {
+   "renamed": {
+    "sub_1800295b0": "tinsert"
+   },
+   "left": []
+  },
+  "tmove": {
+   "renamed": {
+    "sub_18002a460": "checktab",
+    "sub_1800298d0": "tmove"
+   },
+   "left": []
+  },
+  "tofile": {
+   "renamed": {
+    "sub_180027b20": "tofile"
+   },
+   "left": []
+  },
+  "tpack": {
+   "renamed": {
+    "sub_180029d10": "tpack"
+   },
+   "left": []
+  },
+  "traversearray": {
+   "renamed": {
+    "sub_18000cea0": "objsize",
+    "sub_18000dfb0": "traversearray"
+   },
+   "left": []
+  },
+  "traverseephemeron": {
+   "renamed": {
+    "sub_18000c0c0": "getgclist",
+    "sub_18000d3c0": "reallymarkobject",
+    "sub_18000dfb0": "traversearray",
+    "sub_18000e160": "traverseephemeron"
+   },
+   "left": []
+  },
+  "traverseproto": {
+   "renamed": {
+    "sub_18000d3c0": "reallymarkobject",
+    "sub_18000e3c0": "traverseproto"
+   },
+   "left": []
+  },
+  "traversetable": {
+   "renamed": {
+    "sub_18000c0c0": "getgclist",
+    "sub_18000d3c0": "reallymarkobject",
+    "sub_18000dfb0": "traversearray",
+    "sub_18000e160": "traverseephemeron",
+    "sub_18000e840": "traverseweakvalue",
+    "sub_18001adc0": "luaT_gettm",
+    "sub_18000e4f0": "traversetable"
+   },
+   "left": []
+  },
+  "traversethread": {
+   "renamed": {
+    "sub_1800097f0": "luaD_shrinkstack",
+    "sub_18000d3c0": "reallymarkobject",
+    "sub_18000e700": "traversethread"
+   },
+   "left": []
+  },
+  "traverseweakvalue": {
+   "renamed": {
+    "sub_18000c0c0": "getgclist",
+    "sub_18000d3c0": "reallymarkobject",
+    "sub_18000e840": "traverseweakvalue"
+   },
+   "left": []
+  },
+  "tremove": {
+   "renamed": {
+    "sub_180029740": "tremove"
+   },
+   "left": []
+  },
+  "tryagain": {
+   "renamed": {
+    "sub_18000c480": "luaC_fullgc",
+    "sub_180010e80": "tryagain"
+   },
+   "left": []
+  },
+  "tryfuncTM": {
+   "renamed": {
+    "sub_1800078a0": "luaG_runerror",
+    "sub_1800073e0": "luaG_callerror",
+    "sub_18001ae00": "luaT_gettmbyobj",
+    "sub_180009ec0": "tryfuncTM"
+   },
+   "left": []
+  },
+  "tunpack": {
+   "renamed": {
+    "sub_180029dc0": "tunpack"
+   },
+   "left": []
+  },
+  "txtToken": {
+   "renamed": {
+    "sub_180011570": "luaO_pushfstring",
+    "sub_1800108f0": "save",
+    "sub_180010ad0": "txtToken"
+   },
+   "left": []
+  },
+  "undefgoto": {
+   "renamed": {
+    "sub_180006180": "luaK_semerror",
+    "sub_180016ed0": "undefgoto"
+   },
+   "left": []
+  },
+  "unpackint": {
+   "renamed": {
+    "sub_18002e740": "unpackint"
+   },
+   "left": []
+  },
+  "utf8_decode": {
+   "renamed": {
+    "sub_18002f1d0": "utf8_decode"
+   },
+   "left": []
+  },
+  "utfchar": {
+   "renamed": {
+    "sub_18002ece0": "utfchar"
+   },
+   "left": []
+  },
+  "utflen": {
+   "renamed": {
+    "sub_18002f1d0": "utf8_decode",
+    "sub_18002e960": "utflen"
+   },
+   "left": []
+  },
+  "varinfo": {
+   "renamed": {
+    "sub_180011570": "luaO_pushfstring",
+    "sub_180006fe0": "getobjname",
+    "sub_1800081d0": "varinfo"
+   },
+   "left": []
+  },
+  "warnfcont": {
+   "renamed": {
+    "sub_180023b40": "warnfcont"
+   },
+   "left": [
+    "sub_1800215d0"
+   ]
+  },
+  "warnfoff": {
+   "renamed": {
+    "sub_180021360": "checkcontrol",
+    "sub_180023bf0": "warnfoff"
+   },
+   "left": []
+  },
+  "warnfon": {
+   "renamed": {
+    "sub_180023b40": "warnfcont",
+    "sub_180021360": "checkcontrol",
+    "sub_180023c00": "warnfon"
+   },
+   "left": [
+    "sub_1800215d0"
+   ]
+  },
+  "writer": {
+   "renamed": {
+    "sub_18002e8d0": "writer"
+   },
+   "left": []
+  },
+  "youngcollection": {
+   "renamed": {
+    "sub_18000bd80": "finishgencycle",
+    "sub_18000ce20": "minor2inc",
+    "sub_180011240": "luaO_applyparam",
+    "sub_18000cea0": "objsize",
+    "sub_18000be50": "freeobj",
+    "sub_18000b400": "atomic",
+    "sub_18000ccb0": "markold",
+    "sub_18000e990": "youngcollection"
+   },
+   "left": []
+  }
+ }
+}
