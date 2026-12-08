@@ -1,0 +1,79 @@
+{
+ "label": "gpt62i-chat-blind",
+ "task": "chat-blind-s100-1",
+ "runner": "chat",
+ "condition": "blind",
+ "project": "lua",
+ "config": "msvc-O2",
+ "sample": 100,
+ "seed": 1,
+ "decompiler": "ghidra",
+ "date": "2026-12-08",
+ "chat": {
+  "batches": [
+   {
+    "prompt": "prompt-01.md",
+    "ids": 20,
+    "returned": 20,
+    "model": "GPT-6.2 Instant",
+    "seconds": 38.0,
+    "input_tokens_est": 6057,
+    "output_tokens_est": 2408
+   },
+   {
+    "prompt": "prompt-02.md",
+    "ids": 24,
+    "returned": 24,
+    "model": "GPT-6.2 Instant",
+    "seconds": 44.0,
+    "input_tokens_est": 6215,
+    "output_tokens_est": 3034
+   },
+   {
+    "prompt": "prompt-03.md",
+    "ids": 7,
+    "returned": 7,
+    "model": "GPT-6.2 Instant",
+    "seconds": 35.0,
+    "input_tokens_est": 4939,
+    "output_tokens_est": 2745
+   },
+   {
+    "prompt": "prompt-04.md",
+    "ids": 11,
+    "returned": 11,
+    "model": "GPT-6.2 Instant",
+    "seconds": 33.0,
+    "input_tokens_est": 6135,
+    "output_tokens_est": 2303
+   },
+   {
+    "prompt": "prompt-05.md",
+    "ids": 20,
+    "returned": 20,
+    "model": "GPT-6.2 Instant",
+    "seconds": 41.0,
+    "input_tokens_est": 6327,
+    "output_tokens_est": 3206
+   },
+   {
+    "prompt": "prompt-06.md",
+    "ids": 18,
+    "returned": 18,
+    "model": "GPT-6.2 Instant",
+    "seconds": 28.0,
+    "input_tokens_est": 4612,
+    "output_tokens_est": 1851
+   }
+  ],
+  "models": [
+   "GPT-6.2 Instant"
+  ],
+  "seconds": 219.0,
+  "input_tokens_est": 34285,
+  "output_tokens_est": 15547,
+  "token_counts": "estimated as characters / 4"
+ },
+ "functions": 100,
+ "returned_code": 100
+}
