@@ -1,0 +1,2202 @@
+[
+ {
+  "name": "LEnum",
+  "similarity": 0.5758,
+  "source": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 17
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 7,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 32
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "adjustlocalvars",
+  "similarity": 0.86,
+  "source": {
+   "loops": 1,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 12
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 11
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "atomic2gen",
+  "similarity": 0.7832,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 17
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 18
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "auxresume",
+  "similarity": 0.9274,
+  "source": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 22
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 22
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "auxstatus",
+  "similarity": 0.8857,
+  "source": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 20
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 19
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "basicgetobjname",
+  "similarity": 0.6647,
+  "source": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 29
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 33
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "block",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 8
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 7
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "byteoffset",
+  "similarity": 0.7577,
+  "source": {
+   "loops": 6,
+   "branches": 7,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 48
+  },
+  "candidate": {
+   "loops": 6,
+   "branches": 9,
+   "gotos": 0,
+   "casts": 6,
+   "lines": 56
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "checkcontrol",
+  "similarity": 0.863,
+  "source": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 11
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 9
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "correctgraylist",
+  "similarity": 0.6986,
+  "source": {
+   "loops": 1,
+   "branches": 4,
+   "gotos": 4,
+   "casts": 0,
+   "lines": 28
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 24
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "dumpFunction",
+  "similarity": 0.7937,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 13
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 16
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "errorlimit",
+  "similarity": 0.6429,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 11
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 12
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "f_gc",
+  "similarity": 0.8723,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 6
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 6
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "f_luaopen",
+  "similarity": 0.4786,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 12
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 20
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "f_tostring",
+  "similarity": 0.8868,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 8
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 8
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "formatvarinfo",
+  "similarity": 0.7805,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 7
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 4
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "freeexp",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 4
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 4
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "get2digits",
+  "similarity": 0.8261,
+  "source": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 7
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 8
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "io_input",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "io_type",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 12
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 12
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "leaveblock",
+  "similarity": 0.9205,
+  "source": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 18
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 18
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "ll_searchpath",
+  "similarity": 0.7045,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 12
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 13
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaB_costatus",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 5
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 5
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaB_loadfile",
+  "similarity": 0.6703,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 7
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 12
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaB_pcall",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 8
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 9
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaB_rawget",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 7
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 7
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaB_type",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 6
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 6
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaB_xpcall",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 10
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 10
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaB_yieldable",
+  "similarity": 0.8205,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 5
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 5
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaC_runtilstate",
+  "similarity": 0.1114,
+  "source": {
+   "loops": 1,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 6
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 9,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 91
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaD_precall",
+  "similarity": 0.7322,
+  "source": {
+   "loops": 1,
+   "branches": 1,
+   "gotos": 1,
+   "casts": 0,
+   "lines": 32
+  },
+  "candidate": {
+   "loops": 2,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 43
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaE_freethread",
+  "similarity": 0.75,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 8
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 6
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaF_protosize",
+  "similarity": 0.6695,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 13
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 7,
+   "lines": 17
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaG_errormsg",
+  "similarity": 0.9084,
+  "source": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 15
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 13
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaG_tointerror",
+  "similarity": 0.98,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 6
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 8
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaH_get",
+  "similarity": 0.9153,
+  "source": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 23
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 24
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaH_new",
+  "similarity": 0.9143,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 10
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 10
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaH_setint",
+  "similarity": 0.7921,
+  "source": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 13
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 18
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 1
+  }
+ },
+ {
+  "name": "luaK_exp2nextreg",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 6
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 6
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaK_patchlist",
+  "similarity": 0.7429,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 4
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaL_callmeta",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 8
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 9
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaL_checknumber",
+  "similarity": 0.8667,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 7
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 7
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaL_checkudata",
+  "similarity": 0.8222,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 5
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 7
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaL_getmetafield",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 14
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 15
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaL_gsub",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 8
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 8
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaL_optinteger",
+  "similarity": 0.8333,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 4
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaL_prepbuffsize",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaL_pushresult",
+  "similarity": 0.92,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 22
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 22
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaL_unref",
+  "similarity": 0.8657,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 10
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 9
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaO_ceillog2",
+  "similarity": 0.1107,
+  "source": {
+   "loops": 1,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 16
+  },
+  "candidate": {
+   "loops": 2,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 13
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaO_codeparam",
+  "similarity": 0.6559,
+  "source": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 16
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 12
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaO_tostring",
+  "similarity": 0.9524,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 5
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 5
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaS_newlstr",
+  "similarity": 0.8571,
+  "source": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 12
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 12
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaS_sizelngstr",
+  "similarity": 0.5283,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 13
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 9
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaT_adjustvarargs",
+  "similarity": 0.4329,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 18
+  },
+  "candidate": {
+   "loops": 2,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 38
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaT_getvararg",
+  "similarity": 0.6978,
+  "source": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 20
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 18
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaT_trybinTM",
+  "similarity": 0.949,
+  "source": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 17
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 22
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaV_finishget",
+  "similarity": 0.8214,
+  "source": {
+   "loops": 1,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 33
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 27
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaV_tointeger",
+  "similarity": 0.6176,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 6
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 9
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaX_init",
+  "similarity": 1.0,
+  "source": {
+   "loops": 1,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 10
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 10
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaY_nvarstack",
+  "similarity": 0.2206,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 9
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "lua_atpanic",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 8
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 8
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "lua_checkstack",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 15
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 15
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "lua_copy",
+  "similarity": 0.9789,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 13
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 12
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "lua_gc",
+  "similarity": 0.809,
+  "source": {
+   "loops": 0,
+   "branches": 8,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 79
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 8,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 81
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "lua_getallocf",
+  "similarity": 0.9636,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 8
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 9
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "lua_gethookmask",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 3
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "lua_getinfo",
+  "similarity": 0.2214,
+  "source": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 29
+  },
+  "candidate": {
+   "loops": 2,
+   "branches": 21,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 137
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "lua_getiuservalue",
+  "similarity": 0.9769,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 18
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 18
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "lua_len",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 8
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 8
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "lua_numbertocstring",
+  "similarity": 0.9492,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 10
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 10
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "lua_pushvfstring",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 9
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 9
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "lua_rawseti",
+  "similarity": 0.8,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 10
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 13
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "lua_setfield",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 4
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 4
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "lua_seti",
+  "similarity": 0.992,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 17
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 18
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "lua_toclose",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 9
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 9
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "lua_upvaluejoin",
+  "similarity": 0.9762,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 9
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 9
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaopen_math",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 13
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 1,
+   "lines": 13
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaopen_package",
+  "similarity": 0.654,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 24
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 35
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "luaopen_table",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 4
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 4
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "mainpositionTV",
+  "similarity": 0.6765,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 36
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 2,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 27
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "math_floor",
+  "similarity": 0.9804,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 9
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 10
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "math_modf",
+  "similarity": 0.9565,
+  "source": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 15
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 14
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "newlabelentry",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 13
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 13
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "os_rename",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 6
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 6
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "precallC",
+  "similarity": 0.7303,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 19
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 20
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "propagateall",
+  "similarity": 0.0891,
+  "source": {
+   "loops": 1,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 4
+  },
+  "candidate": {
+   "loops": 4,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 45
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "read_string",
+  "similarity": 0.6012,
+  "source": {
+   "loops": 2,
+   "branches": 3,
+   "gotos": 14,
+   "casts": 0,
+   "lines": 61
+  },
+  "candidate": {
+   "loops": 4,
+   "branches": 7,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 96
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "readutf8esc",
+  "similarity": 0.5824,
+  "source": {
+   "loops": 1,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 16
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 6,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 30
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "removevalues",
+  "similarity": 0.2735,
+  "source": {
+   "loops": 1,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 4
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 16
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "restassign",
+  "similarity": 0.3678,
+  "source": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 28
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 10,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 65
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "retstat",
+  "similarity": 0.6341,
+  "source": {
+   "loops": 0,
+   "branches": 4,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 30
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 5,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 33
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "setnodevector",
+  "similarity": 0.6934,
+  "source": {
+   "loops": 1,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 30
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 31
+  },
+  "parse_errors": {
+   "source": 2,
+   "candidate": 1
+  }
+ },
+ {
+  "name": "setseed",
+  "similarity": 0.8065,
+  "source": {
+   "loops": 1,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 12
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 13
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "sort_comp",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 14
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 15
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "sweep2old",
+  "similarity": 0.7721,
+  "source": {
+   "loops": 1,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 23
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 24
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "tinsert",
+  "similarity": 0.8906,
+  "source": {
+   "loops": 1,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 28
+  },
+  "candidate": {
+   "loops": 1,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 2,
+   "lines": 28
+  },
+  "parse_errors": {
+   "source": 1,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "traverseproto",
+  "similarity": 1.0,
+  "source": {
+   "loops": 4,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 13
+  },
+  "candidate": {
+   "loops": 4,
+   "branches": 0,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 15
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "txtToken",
+  "similarity": 1.0,
+  "source": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 10
+  },
+  "candidate": {
+   "loops": 0,
+   "branches": 1,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 14
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ },
+ {
+  "name": "varinfo",
+  "similarity": 0.48,
+  "source": {
+   "loops": 0,
+   "branches": 3,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 14
+  },
+  "candidate": {
+   "loops": 2,
+   "branches": 6,
+   "gotos": 0,
+   "casts": 0,
+   "lines": 32
+  },
+  "parse_errors": {
+   "source": 0,
+   "candidate": 0
+  }
+ }
+]
