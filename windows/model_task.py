@@ -203,10 +203,18 @@ def make(a):
 
 
 def parse_reply(text):
-    """{id: code} from a chat reply: '### id' headings, each followed by a C code block."""
+    """{id: code} from a chat reply: '### id' headings, each followed by a C code block.
+
+    Markdown copied out of a chat app may bold the heading (### **id**), escape
+    underscores in it (\\_tr_align) and drop the fence's language tag: all accepted.
+    Only the heading is unescaped; the code block is taken as it is.
+    """
     out = {}
-    for m in re.finditer(r"^###\s*(\S+)\s*\n+```[a-zA-Z]*\s*\n(.*?)```", text, re.M | re.S):
-        out[m.group(1)] = m.group(2).strip() + "\n"
+    for m in re.finditer(r"^###[ \t]*(.+?)[ \t]*\n+```[a-zA-Z]*[ \t]*\n(.*?)^```", text,
+                         re.M | re.S):
+        ident = re.sub(r"^(\*\*|__)(.*)\1$", r"\2", m.group(1).strip()).strip()
+        ident = re.sub(r"\\([\\`*_{}\[\]()#+\-.!<>])", r"\1", ident)
+        out[ident] = m.group(2).strip() + "\n"
     return out
 
 
