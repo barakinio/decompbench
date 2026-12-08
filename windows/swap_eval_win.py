@@ -118,18 +118,30 @@ def _build_and_test(proj, config, rec, code, run_tests, w, out):
     out["links"] = True
     if not run_tests:
         return out
-    try:
-        p = subprocess.run(proj.test_cmd(w, sys.executable), capture_output=True, text=True,
-                           timeout=300)
-        rc, log = p.returncode, p.stdout + p.stderr
-    except subprocess.TimeoutExpired:
-        rc, log = 1, "test suite timed out"
+    rc, log = run_tree(proj.test_cmd(w, sys.executable), 300)
     out["tests_pass"] = rc == 0
     if rc != 0:
         # A wrong DLL is a harness failure, not a candidate failure: say so plainly.
         out["error"] = ("harness: " if "FAIL harness:" in log else "tests failed: ") \
             + scrub(log, w)[-1500:]
     return out
+
+
+def run_tree(cmd, timeout):
+    """Run the test suite; on timeout kill its whole process tree, not just the runner.
+
+    subprocess.run kills only the direct child: a test program the runner started would
+    keep running (and keep its .exe locked, so the temp directory cannot be removed).
+    """
+    p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
+                         encoding="utf-8", errors="replace", stdin=subprocess.DEVNULL)
+    try:
+        out, err = p.communicate(timeout=timeout)
+        return p.returncode, out + err
+    except subprocess.TimeoutExpired:
+        subprocess.run(["taskkill", "/F", "/T", "/PID", str(p.pid)], capture_output=True)
+        p.communicate()
+        return 1, "test suite timed out"
 
 
 def evaluate_build_only(proj, config, rec, code):
