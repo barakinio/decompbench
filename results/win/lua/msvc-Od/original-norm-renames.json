@@ -1,0 +1,4521 @@
+{
+ "image_base": "0x180000000",
+ "functions": {
+  "GCTM": {
+   "renamed": {},
+   "left": []
+  },
+  "Hgetlongstr": {
+   "renamed": {},
+   "left": []
+  },
+  "Hgetstr": {
+   "renamed": {},
+   "left": []
+  },
+  "I2d": {
+   "renamed": {},
+   "left": []
+  },
+  "LEfloatint": {
+   "renamed": {},
+   "left": []
+  },
+  "LEintfloat": {
+   "renamed": {},
+   "left": []
+  },
+  "LEnum": {
+   "renamed": {},
+   "left": []
+  },
+  "LTfloatint": {
+   "renamed": {},
+   "left": []
+  },
+  "LTintfloat": {
+   "renamed": {},
+   "left": []
+  },
+  "LTnum": {
+   "renamed": {},
+   "left": []
+  },
+  "add_s": {
+   "renamed": {},
+   "left": []
+  },
+  "add_value": {
+   "renamed": {},
+   "left": []
+  },
+  "adddigit": {
+   "renamed": {},
+   "left": []
+  },
+  "addfield": {
+   "renamed": {},
+   "left": []
+  },
+  "addk": {
+   "renamed": {},
+   "left": []
+  },
+  "addlenmod": {
+   "renamed": {},
+   "left": []
+  },
+  "addliteral": {
+   "renamed": {},
+   "left": []
+  },
+  "addnum2buff": {
+   "renamed": {},
+   "left": []
+  },
+  "addprototype": {
+   "renamed": {},
+   "left": []
+  },
+  "addquoted": {
+   "renamed": {},
+   "left": []
+  },
+  "addstr2buff": {
+   "renamed": {},
+   "left": []
+  },
+  "addtoclib": {
+   "renamed": {},
+   "left": []
+  },
+  "adjust_assign": {
+   "renamed": {},
+   "left": []
+  },
+  "adjustlocalvars": {
+   "renamed": {},
+   "left": []
+  },
+  "allocupvalue": {
+   "renamed": {},
+   "left": []
+  },
+  "anchorstr": {
+   "renamed": {},
+   "left": []
+  },
+  "arith": {
+   "renamed": {},
+   "left": []
+  },
+  "arith_add": {
+   "renamed": {},
+   "left": []
+  },
+  "arith_div": {
+   "renamed": {},
+   "left": []
+  },
+  "arith_idiv": {
+   "renamed": {},
+   "left": []
+  },
+  "arith_mod": {
+   "renamed": {},
+   "left": []
+  },
+  "arith_mul": {
+   "renamed": {},
+   "left": []
+  },
+  "arith_pow": {
+   "renamed": {},
+   "left": []
+  },
+  "arith_sub": {
+   "renamed": {},
+   "left": []
+  },
+  "arith_unm": {
+   "renamed": {},
+   "left": []
+  },
+  "arraykeyisempty": {
+   "renamed": {},
+   "left": []
+  },
+  "atomic": {
+   "renamed": {},
+   "left": []
+  },
+  "atomic2gen": {
+   "renamed": {},
+   "left": []
+  },
+  "aux_close": {
+   "renamed": {},
+   "left": []
+  },
+  "aux_flush": {
+   "renamed": {},
+   "left": []
+  },
+  "aux_lines": {
+   "renamed": {},
+   "left": []
+  },
+  "aux_rawset": {
+   "renamed": {},
+   "left": []
+  },
+  "aux_upvalue": {
+   "renamed": {},
+   "left": []
+  },
+  "auxgetinfo": {
+   "renamed": {},
+   "left": []
+  },
+  "auxgetstr": {
+   "renamed": {},
+   "left": []
+  },
+  "auxresume": {
+   "renamed": {},
+   "left": []
+  },
+  "auxsetstr": {
+   "renamed": {},
+   "left": []
+  },
+  "auxsort": {
+   "renamed": {},
+   "left": []
+  },
+  "auxstatus": {
+   "renamed": {},
+   "left": []
+  },
+  "auxupvalue": {
+   "renamed": {},
+   "left": []
+  },
+  "b_str2int": {
+   "renamed": {},
+   "left": []
+  },
+  "basicgetobjname": {
+   "renamed": {},
+   "left": []
+  },
+  "binopr2TM": {
+   "renamed": {},
+   "left": []
+  },
+  "binopr2op": {
+   "renamed": {},
+   "left": []
+  },
+  "binsearch": {
+   "renamed": {},
+   "left": []
+  },
+  "block": {
+   "renamed": {},
+   "left": []
+  },
+  "block_follow": {
+   "renamed": {},
+   "left": []
+  },
+  "body": {
+   "renamed": {},
+   "left": []
+  },
+  "boolF": {
+   "renamed": {},
+   "left": []
+  },
+  "boolT": {
+   "renamed": {},
+   "left": []
+  },
+  "boxgc": {
+   "renamed": {},
+   "left": []
+  },
+  "breakstat": {
+   "renamed": {},
+   "left": []
+  },
+  "buildglobal": {
+   "renamed": {},
+   "left": []
+  },
+  "buildhiddenargs": {
+   "renamed": {},
+   "left": []
+  },
+  "buildvar": {
+   "renamed": {},
+   "left": []
+  },
+  "byteoffset": {
+   "renamed": {},
+   "left": []
+  },
+  "callallpendingfinalizers": {
+   "renamed": {},
+   "left": []
+  },
+  "callbinTM": {
+   "renamed": {},
+   "left": []
+  },
+  "callclosemethod": {
+   "renamed": {},
+   "left": []
+  },
+  "capture_to_close": {
+   "renamed": {},
+   "left": []
+  },
+  "ccall": {
+   "renamed": {},
+   "left": []
+  },
+  "changedline": {
+   "renamed": {},
+   "left": []
+  },
+  "check": {
+   "renamed": {},
+   "left": []
+  },
+  "checkHeader": {
+   "renamed": {},
+   "left": []
+  },
+  "checkSizes": {
+   "renamed": {},
+   "left": []
+  },
+  "check_capture": {
+   "renamed": {},
+   "left": []
+  },
+  "check_conflict": {
+   "renamed": {},
+   "left": []
+  },
+  "check_match": {
+   "renamed": {},
+   "left": []
+  },
+  "check_next1": {
+   "renamed": {},
+   "left": []
+  },
+  "check_next2": {
+   "renamed": {},
+   "left": []
+  },
+  "check_readonly": {
+   "renamed": {},
+   "left": []
+  },
+  "checkbuffer": {
+   "renamed": {},
+   "left": []
+  },
+  "checkclib": {
+   "renamed": {},
+   "left": []
+  },
+  "checkclosemth": {
+   "renamed": {},
+   "left": []
+  },
+  "checkcontrol": {
+   "renamed": {},
+   "left": []
+  },
+  "checkfield": {
+   "renamed": {},
+   "left": []
+  },
+  "checkformat": {
+   "renamed": {},
+   "left": []
+  },
+  "checkglobal": {
+   "renamed": {},
+   "left": []
+  },
+  "checkliteral": {
+   "renamed": {},
+   "left": []
+  },
+  "checkload": {
+   "renamed": {},
+   "left": []
+  },
+  "checkmajorminor": {
+   "renamed": {},
+   "left": []
+  },
+  "checkminormajor": {
+   "renamed": {},
+   "left": []
+  },
+  "checkmode": {
+   "renamed": {},
+   "left": []
+  },
+  "checknext": {
+   "renamed": {},
+   "left": []
+  },
+  "checknumformat": {
+   "renamed": {},
+   "left": []
+  },
+  "checknumsize": {
+   "renamed": {},
+   "left": []
+  },
+  "checkoption": {
+   "renamed": {},
+   "left": []
+  },
+  "checkpointer": {
+   "renamed": {},
+   "left": []
+  },
+  "checkrange": {
+   "renamed": {},
+   "left": []
+  },
+  "checkrepeated": {
+   "renamed": {},
+   "left": []
+  },
+  "checkstack": {
+   "renamed": {},
+   "left": []
+  },
+  "checktab": {
+   "renamed": {},
+   "left": []
+  },
+  "checktoclose": {
+   "renamed": {},
+   "left": []
+  },
+  "checkupval": {
+   "renamed": {},
+   "left": []
+  },
+  "choosePivot": {
+   "renamed": {},
+   "left": []
+  },
+  "classend": {
+   "renamed": {},
+   "left": []
+  },
+  "clearNewSlice": {
+   "renamed": {},
+   "left": []
+  },
+  "clearbuff": {
+   "renamed": {},
+   "left": []
+  },
+  "clearbykeys": {
+   "renamed": {},
+   "left": []
+  },
+  "clearbyvalues": {
+   "renamed": {},
+   "left": []
+  },
+  "cleargraylists": {
+   "renamed": {},
+   "left": []
+  },
+  "clearkey": {
+   "renamed": {},
+   "left": []
+  },
+  "close_func": {
+   "renamed": {},
+   "left": []
+  },
+  "close_state": {
+   "renamed": {},
+   "left": []
+  },
+  "closegoto": {
+   "renamed": {},
+   "left": []
+  },
+  "closelistfield": {
+   "renamed": {},
+   "left": []
+  },
+  "closepaux": {
+   "renamed": {},
+   "left": []
+  },
+  "codeABRK": {
+   "renamed": {},
+   "left": []
+  },
+  "codeAsBx": {
+   "renamed": {},
+   "left": []
+  },
+  "code_loadbool": {
+   "renamed": {},
+   "left": []
+  },
+  "codearith": {
+   "renamed": {},
+   "left": []
+  },
+  "codebinK": {
+   "renamed": {},
+   "left": []
+  },
+  "codebinNoK": {
+   "renamed": {},
+   "left": []
+  },
+  "codebinexpval": {
+   "renamed": {},
+   "left": []
+  },
+  "codebini": {
+   "renamed": {},
+   "left": []
+  },
+  "codebitwise": {
+   "renamed": {},
+   "left": []
+  },
+  "codeclosure": {
+   "renamed": {},
+   "left": []
+  },
+  "codecommutative": {
+   "renamed": {},
+   "left": []
+  },
+  "codeconcat": {
+   "renamed": {},
+   "left": []
+  },
+  "codeeq": {
+   "renamed": {},
+   "left": []
+  },
+  "codeextraarg": {
+   "renamed": {},
+   "left": []
+  },
+  "codename": {
+   "renamed": {},
+   "left": []
+  },
+  "codenot": {
+   "renamed": {},
+   "left": []
+  },
+  "codeorder": {
+   "renamed": {},
+   "left": []
+  },
+  "codepoint": {
+   "renamed": {},
+   "left": []
+  },
+  "codesJ": {
+   "renamed": {},
+   "left": []
+  },
+  "codestring": {
+   "renamed": {},
+   "left": []
+  },
+  "codeunexpval": {
+   "renamed": {},
+   "left": []
+  },
+  "collectvalidlines": {
+   "renamed": {},
+   "left": []
+  },
+  "computesizes": {
+   "renamed": {},
+   "left": []
+  },
+  "concretesize": {
+   "renamed": {},
+   "left": []
+  },
+  "cond": {
+   "renamed": {},
+   "left": []
+  },
+  "condjump": {
+   "renamed": {},
+   "left": []
+  },
+  "const2exp": {
+   "renamed": {},
+   "left": []
+  },
+  "const2val": {
+   "renamed": {},
+   "left": []
+  },
+  "constfolding": {
+   "renamed": {},
+   "left": []
+  },
+  "constructor": {
+   "renamed": {},
+   "left": []
+  },
+  "convergeephemerons": {
+   "renamed": {},
+   "left": []
+  },
+  "copy2buff": {
+   "renamed": {},
+   "left": []
+  },
+  "copywithendian": {
+   "renamed": {},
+   "left": []
+  },
+  "correctgraylist": {
+   "renamed": {},
+   "left": []
+  },
+  "correctgraylists": {
+   "renamed": {},
+   "left": []
+  },
+  "correctpointers": {
+   "renamed": {},
+   "left": []
+  },
+  "correctstack": {
+   "renamed": {},
+   "left": []
+  },
+  "countint": {
+   "renamed": {},
+   "left": []
+  },
+  "createlabel": {
+   "renamed": {},
+   "left": []
+  },
+  "createlibstr": {
+   "renamed": {},
+   "left": []
+  },
+  "createmeta": {
+   "renamed": {},
+   "left": []
+  },
+  "createmetatable": {
+   "renamed": {},
+   "left": []
+  },
+  "createsearcherstable": {
+   "renamed": {},
+   "left": []
+  },
+  "createstdfile": {
+   "renamed": {},
+   "left": []
+  },
+  "createstrobj": {
+   "renamed": {},
+   "left": []
+  },
+  "createvarargtab": {
+   "renamed": {},
+   "left": []
+  },
+  "currentpc": {
+   "renamed": {},
+   "left": []
+  },
+  "db_debug": {
+   "renamed": {},
+   "left": []
+  },
+  "db_gethook": {
+   "renamed": {},
+   "left": []
+  },
+  "db_getinfo": {
+   "renamed": {},
+   "left": []
+  },
+  "db_getlocal": {
+   "renamed": {},
+   "left": []
+  },
+  "db_getmetatable": {
+   "renamed": {},
+   "left": []
+  },
+  "db_getregistry": {
+   "renamed": {},
+   "left": []
+  },
+  "db_getupvalue": {
+   "renamed": {},
+   "left": []
+  },
+  "db_getuservalue": {
+   "renamed": {},
+   "left": []
+  },
+  "db_sethook": {
+   "renamed": {},
+   "left": []
+  },
+  "db_setlocal": {
+   "renamed": {},
+   "left": []
+  },
+  "db_setmetatable": {
+   "renamed": {},
+   "left": []
+  },
+  "db_setupvalue": {
+   "renamed": {},
+   "left": []
+  },
+  "db_setuservalue": {
+   "renamed": {},
+   "left": []
+  },
+  "db_traceback": {
+   "renamed": {},
+   "left": []
+  },
+  "db_upvalueid": {
+   "renamed": {},
+   "left": []
+  },
+  "db_upvaluejoin": {
+   "renamed": {},
+   "left": []
+  },
+  "deletelist": {
+   "renamed": {},
+   "left": []
+  },
+  "digit": {
+   "renamed": {},
+   "left": []
+  },
+  "discharge2anyreg": {
+   "renamed": {},
+   "left": []
+  },
+  "discharge2reg": {
+   "renamed": {},
+   "left": []
+  },
+  "dofilecont": {
+   "renamed": {},
+   "left": []
+  },
+  "dothecall": {
+   "renamed": {},
+   "left": []
+  },
+  "dumpAlign": {
+   "renamed": {},
+   "left": []
+  },
+  "dumpBlock": {
+   "renamed": {},
+   "left": []
+  },
+  "dumpByte": {
+   "renamed": {},
+   "left": []
+  },
+  "dumpCode": {
+   "renamed": {},
+   "left": []
+  },
+  "dumpConstants": {
+   "renamed": {},
+   "left": []
+  },
+  "dumpDebug": {
+   "renamed": {},
+   "left": []
+  },
+  "dumpFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "dumpHeader": {
+   "renamed": {},
+   "left": []
+  },
+  "dumpInt": {
+   "renamed": {},
+   "left": []
+  },
+  "dumpInteger": {
+   "renamed": {},
+   "left": []
+  },
+  "dumpNumber": {
+   "renamed": {},
+   "left": []
+  },
+  "dumpProtos": {
+   "renamed": {},
+   "left": []
+  },
+  "dumpSize": {
+   "renamed": {},
+   "left": []
+  },
+  "dumpString": {
+   "renamed": {},
+   "left": []
+  },
+  "dumpUpvalues": {
+   "renamed": {},
+   "left": []
+  },
+  "dumpVarint": {
+   "renamed": {},
+   "left": []
+  },
+  "end_capture": {
+   "renamed": {},
+   "left": []
+  },
+  "enterblock": {
+   "renamed": {},
+   "left": []
+  },
+  "entergen": {
+   "renamed": {},
+   "left": []
+  },
+  "entersweep": {
+   "renamed": {},
+   "left": []
+  },
+  "equalkey": {
+   "renamed": {},
+   "left": []
+  },
+  "errfile": {
+   "renamed": {},
+   "left": []
+  },
+  "error": {
+   "renamed": {},
+   "left": []
+  },
+  "error_expected": {
+   "renamed": {},
+   "left": []
+  },
+  "errorlimit": {
+   "renamed": {},
+   "left": []
+  },
+  "esccheck": {
+   "renamed": {},
+   "left": []
+  },
+  "exchangehashpart": {
+   "renamed": {},
+   "left": []
+  },
+  "exp1": {
+   "renamed": {},
+   "left": []
+  },
+  "exp2RK": {
+   "renamed": {},
+   "left": []
+  },
+  "exp2reg": {
+   "renamed": {},
+   "left": []
+  },
+  "explist": {
+   "renamed": {},
+   "left": []
+  },
+  "expr": {
+   "renamed": {},
+   "left": []
+  },
+  "exprstat": {
+   "renamed": {},
+   "left": []
+  },
+  "f_call": {
+   "renamed": {},
+   "left": []
+  },
+  "f_close": {
+   "renamed": {},
+   "left": []
+  },
+  "f_flush": {
+   "renamed": {},
+   "left": []
+  },
+  "f_gc": {
+   "renamed": {},
+   "left": []
+  },
+  "f_lines": {
+   "renamed": {},
+   "left": []
+  },
+  "f_luaopen": {
+   "renamed": {},
+   "left": []
+  },
+  "f_newext": {
+   "renamed": {},
+   "left": []
+  },
+  "f_parser": {
+   "renamed": {},
+   "left": []
+  },
+  "f_read": {
+   "renamed": {},
+   "left": []
+  },
+  "f_seek": {
+   "renamed": {},
+   "left": []
+  },
+  "f_setvbuf": {
+   "renamed": {},
+   "left": []
+  },
+  "f_tostring": {
+   "renamed": {},
+   "left": []
+  },
+  "f_write": {
+   "renamed": {},
+   "left": []
+  },
+  "field": {
+   "renamed": {},
+   "left": []
+  },
+  "fieldsel": {
+   "renamed": {},
+   "left": []
+  },
+  "fillidxk": {
+   "renamed": {},
+   "left": []
+  },
+  "filterpc": {
+   "renamed": {},
+   "left": []
+  },
+  "finaltarget": {
+   "renamed": {},
+   "left": []
+  },
+  "findfield": {
+   "renamed": {},
+   "left": []
+  },
+  "findfile": {
+   "renamed": {},
+   "left": []
+  },
+  "findindex": {
+   "renamed": {},
+   "left": []
+  },
+  "findlabel": {
+   "renamed": {},
+   "left": []
+  },
+  "findlast": {
+   "renamed": {},
+   "left": []
+  },
+  "findloader": {
+   "renamed": {},
+   "left": []
+  },
+  "findpcall": {
+   "renamed": {},
+   "left": []
+  },
+  "findsetreg": {
+   "renamed": {},
+   "left": []
+  },
+  "findvararg": {
+   "renamed": {},
+   "left": []
+  },
+  "finishCcall": {
+   "renamed": {},
+   "left": []
+  },
+  "finishbinexpneg": {
+   "renamed": {},
+   "left": []
+  },
+  "finishbinexpval": {
+   "renamed": {},
+   "left": []
+  },
+  "finishgencycle": {
+   "renamed": {},
+   "left": []
+  },
+  "finishnodeget": {
+   "renamed": {},
+   "left": []
+  },
+  "finishnodeset": {
+   "renamed": {},
+   "left": []
+  },
+  "finishpcall": {
+   "renamed": {},
+   "left": []
+  },
+  "finishpcallk": {
+   "renamed": {},
+   "left": []
+  },
+  "finishrawget": {
+   "renamed": {},
+   "left": []
+  },
+  "fitsBx": {
+   "renamed": {},
+   "left": []
+  },
+  "fitsC": {
+   "renamed": {},
+   "left": []
+  },
+  "fixforjump": {
+   "renamed": {},
+   "left": []
+  },
+  "fixjump": {
+   "renamed": {},
+   "left": []
+  },
+  "floatforloop": {
+   "renamed": {},
+   "left": []
+  },
+  "forbody": {
+   "renamed": {},
+   "left": []
+  },
+  "forlimit": {
+   "renamed": {},
+   "left": []
+  },
+  "forlist": {
+   "renamed": {},
+   "left": []
+  },
+  "formatvarinfo": {
+   "renamed": {},
+   "left": []
+  },
+  "fornum": {
+   "renamed": {},
+   "left": []
+  },
+  "forprep": {
+   "renamed": {},
+   "left": []
+  },
+  "forstat": {
+   "renamed": {},
+   "left": []
+  },
+  "freeCI": {
+   "renamed": {},
+   "left": []
+  },
+  "freeexp": {
+   "renamed": {},
+   "left": []
+  },
+  "freeexps": {
+   "renamed": {},
+   "left": []
+  },
+  "freehash": {
+   "renamed": {},
+   "left": []
+  },
+  "freelib": {
+   "renamed": {},
+   "left": []
+  },
+  "freeobj": {
+   "renamed": {},
+   "left": []
+  },
+  "freereg": {
+   "renamed": {},
+   "left": []
+  },
+  "freeregs": {
+   "renamed": {},
+   "left": []
+  },
+  "freestack": {
+   "renamed": {},
+   "left": []
+  },
+  "freeupval": {
+   "renamed": {},
+   "left": []
+  },
+  "fullgen": {
+   "renamed": {},
+   "left": []
+  },
+  "fullinc": {
+   "renamed": {},
+   "left": []
+  },
+  "funcargs": {
+   "renamed": {},
+   "left": []
+  },
+  "funcinfo": {
+   "renamed": {},
+   "left": []
+  },
+  "funcname": {
+   "renamed": {},
+   "left": []
+  },
+  "funcnamefromcall": {
+   "renamed": {},
+   "left": []
+  },
+  "funcnamefromcode": {
+   "renamed": {},
+   "left": []
+  },
+  "funcstat": {
+   "renamed": {},
+   "left": []
+  },
+  "g_iofile": {
+   "renamed": {},
+   "left": []
+  },
+  "g_read": {
+   "renamed": {},
+   "left": []
+  },
+  "g_write": {
+   "renamed": {},
+   "left": []
+  },
+  "generic_reader": {
+   "renamed": {},
+   "left": []
+  },
+  "genlink": {
+   "renamed": {},
+   "left": []
+  },
+  "genmoveresults": {
+   "renamed": {},
+   "left": []
+  },
+  "get2digits": {
+   "renamed": {},
+   "left": []
+  },
+  "getBoxMT": {
+   "renamed": {},
+   "left": []
+  },
+  "getF": {
+   "renamed": {},
+   "left": []
+  },
+  "getGlobalTable": {
+   "renamed": {},
+   "left": []
+  },
+  "getMode": {
+   "renamed": {},
+   "left": []
+  },
+  "getS": {
+   "renamed": {},
+   "left": []
+  },
+  "get_onecapture": {
+   "renamed": {},
+   "left": []
+  },
+  "getaddr_": {
+   "renamed": {},
+   "left": []
+  },
+  "getbaseline": {
+   "renamed": {},
+   "left": []
+  },
+  "getbinopr": {
+   "renamed": {},
+   "left": []
+  },
+  "getboolfield": {
+   "renamed": {},
+   "left": []
+  },
+  "getco": {
+   "renamed": {},
+   "left": []
+  },
+  "getcurrentline": {
+   "renamed": {},
+   "left": []
+  },
+  "getdetails": {
+   "renamed": {},
+   "left": []
+  },
+  "getendpos": {
+   "renamed": {},
+   "left": []
+  },
+  "getfield": {
+   "renamed": {},
+   "left": []
+  },
+  "getformat": {
+   "renamed": {},
+   "left": []
+  },
+  "getfreepos": {
+   "renamed": {},
+   "left": []
+  },
+  "getfuncname": {
+   "renamed": {},
+   "left": []
+  },
+  "getgclist": {
+   "renamed": {},
+   "left": []
+  },
+  "getgeneric": {
+   "renamed": {},
+   "left": []
+  },
+  "getglobalattribute": {
+   "renamed": {},
+   "left": []
+  },
+  "gethexa": {
+   "renamed": {},
+   "left": []
+  },
+  "getintfromhash": {
+   "renamed": {},
+   "left": []
+  },
+  "getiofile": {
+   "renamed": {},
+   "left": []
+  },
+  "getjump": {
+   "renamed": {},
+   "left": []
+  },
+  "getjumpcontrol": {
+   "renamed": {},
+   "left": []
+  },
+  "getlocalvardesc": {
+   "renamed": {},
+   "left": []
+  },
+  "getmode": {
+   "renamed": {},
+   "left": []
+  },
+  "getnextfilename": {
+   "renamed": {},
+   "left": []
+  },
+  "getnum": {
+   "renamed": {},
+   "left": []
+  },
+  "getnumargs": {
+   "renamed": {},
+   "left": []
+  },
+  "getnumlimit": {
+   "renamed": {},
+   "left": []
+  },
+  "getobjname": {
+   "renamed": {},
+   "left": []
+  },
+  "getoptco": {
+   "renamed": {},
+   "left": []
+  },
+  "getoption": {
+   "renamed": {},
+   "left": []
+  },
+  "gettable": {
+   "renamed": {},
+   "left": []
+  },
+  "getthread": {
+   "renamed": {},
+   "left": []
+  },
+  "getunopr": {
+   "renamed": {},
+   "left": []
+  },
+  "getupvalname": {
+   "renamed": {},
+   "left": []
+  },
+  "getupvalref": {
+   "renamed": {},
+   "left": []
+  },
+  "getvarattribute": {
+   "renamed": {},
+   "left": []
+  },
+  "globalfunc": {
+   "renamed": {},
+   "left": []
+  },
+  "globalnames": {
+   "renamed": {},
+   "left": []
+  },
+  "globalstat": {
+   "renamed": {},
+   "left": []
+  },
+  "globalstatfunc": {
+   "renamed": {},
+   "left": []
+  },
+  "gmatch": {
+   "renamed": {},
+   "left": []
+  },
+  "gmatch_aux": {
+   "renamed": {},
+   "left": []
+  },
+  "gotostat": {
+   "renamed": {},
+   "left": []
+  },
+  "growstrtab": {
+   "renamed": {},
+   "left": []
+  },
+  "hash_search": {
+   "renamed": {},
+   "left": []
+  },
+  "hashint": {
+   "renamed": {},
+   "left": []
+  },
+  "hashkeyisempty": {
+   "renamed": {},
+   "left": []
+  },
+  "hookf": {
+   "renamed": {},
+   "left": []
+  },
+  "ifstat": {
+   "renamed": {},
+   "left": []
+  },
+  "inclinenumber": {
+   "renamed": {},
+   "left": []
+  },
+  "incstep": {
+   "renamed": {},
+   "left": []
+  },
+  "index2stack": {
+   "renamed": {},
+   "left": []
+  },
+  "index2value": {
+   "renamed": {},
+   "left": []
+  },
+  "init_exp": {
+   "renamed": {},
+   "left": []
+  },
+  "init_registry": {
+   "renamed": {},
+   "left": []
+  },
+  "init_var": {
+   "renamed": {},
+   "left": []
+  },
+  "initbuff": {
+   "renamed": {},
+   "left": []
+  },
+  "initglobal": {
+   "renamed": {},
+   "left": []
+  },
+  "initheader": {
+   "renamed": {},
+   "left": []
+  },
+  "insertkey": {
+   "renamed": {},
+   "left": []
+  },
+  "instack": {
+   "renamed": {},
+   "left": []
+  },
+  "intarith": {
+   "renamed": {},
+   "left": []
+  },
+  "internshrstr": {
+   "renamed": {},
+   "left": []
+  },
+  "interror": {
+   "renamed": {},
+   "left": []
+  },
+  "io_close": {
+   "renamed": {},
+   "left": []
+  },
+  "io_fclose": {
+   "renamed": {},
+   "left": []
+  },
+  "io_flush": {
+   "renamed": {},
+   "left": []
+  },
+  "io_input": {
+   "renamed": {},
+   "left": []
+  },
+  "io_lines": {
+   "renamed": {},
+   "left": []
+  },
+  "io_noclose": {
+   "renamed": {},
+   "left": []
+  },
+  "io_open": {
+   "renamed": {},
+   "left": []
+  },
+  "io_output": {
+   "renamed": {},
+   "left": []
+  },
+  "io_pclose": {
+   "renamed": {},
+   "left": []
+  },
+  "io_popen": {
+   "renamed": {},
+   "left": []
+  },
+  "io_read": {
+   "renamed": {},
+   "left": []
+  },
+  "io_readline": {
+   "renamed": {},
+   "left": []
+  },
+  "io_tmpfile": {
+   "renamed": {},
+   "left": []
+  },
+  "io_type": {
+   "renamed": {},
+   "left": []
+  },
+  "io_write": {
+   "renamed": {},
+   "left": []
+  },
+  "ipairsaux": {
+   "renamed": {},
+   "left": []
+  },
+  "isCint": {
+   "renamed": {},
+   "left": []
+  },
+  "isEnv": {
+   "renamed": {},
+   "left": []
+  },
+  "isKint": {
+   "renamed": {},
+   "left": []
+  },
+  "isKstr": {
+   "renamed": {},
+   "left": []
+  },
+  "isSCint": {
+   "renamed": {},
+   "left": []
+  },
+  "isSCnumber": {
+   "renamed": {},
+   "left": []
+  },
+  "iscleared": {
+   "renamed": {},
+   "left": []
+  },
+  "isneg": {
+   "renamed": {},
+   "left": []
+  },
+  "iter_aux": {
+   "renamed": {},
+   "left": []
+  },
+  "iter_auxlax": {
+   "renamed": {},
+   "left": []
+  },
+  "iter_auxstrict": {
+   "renamed": {},
+   "left": []
+  },
+  "iter_codes": {
+   "renamed": {},
+   "left": []
+  },
+  "jumponcond": {
+   "renamed": {},
+   "left": []
+  },
+  "jumpscopeerror": {
+   "renamed": {},
+   "left": []
+  },
+  "k2proto": {
+   "renamed": {},
+   "left": []
+  },
+  "keyinarray": {
+   "renamed": {},
+   "left": []
+  },
+  "kname": {
+   "renamed": {},
+   "left": []
+  },
+  "l_checkmode": {
+   "renamed": {},
+   "left": []
+  },
+  "l_checktime": {
+   "renamed": {},
+   "left": []
+  },
+  "l_hashfloat": {
+   "renamed": {},
+   "left": []
+  },
+  "l_str2d": {
+   "renamed": {},
+   "left": []
+  },
+  "l_str2dloc": {
+   "renamed": {},
+   "left": []
+  },
+  "l_str2int": {
+   "renamed": {},
+   "left": []
+  },
+  "l_strcmp": {
+   "renamed": {},
+   "left": []
+  },
+  "l_strton": {
+   "renamed": {},
+   "left": []
+  },
+  "labelstat": {
+   "renamed": {},
+   "left": []
+  },
+  "lastlevel": {
+   "renamed": {},
+   "left": []
+  },
+  "lastlistfield": {
+   "renamed": {},
+   "left": []
+  },
+  "leaveblock": {
+   "renamed": {},
+   "left": []
+  },
+  "lessequalothers": {
+   "renamed": {},
+   "left": []
+  },
+  "lessthanothers": {
+   "renamed": {},
+   "left": []
+  },
+  "lexerror": {
+   "renamed": {},
+   "left": []
+  },
+  "linkgclist_": {
+   "renamed": {},
+   "left": []
+  },
+  "listfield": {
+   "renamed": {},
+   "left": []
+  },
+  "ll_loadlib": {
+   "renamed": {},
+   "left": []
+  },
+  "ll_require": {
+   "renamed": {},
+   "left": []
+  },
+  "ll_searchpath": {
+   "renamed": {},
+   "left": []
+  },
+  "llex": {
+   "renamed": {},
+   "left": []
+  },
+  "lmemfind": {
+   "renamed": {},
+   "left": []
+  },
+  "loadAlign": {
+   "renamed": {},
+   "left": []
+  },
+  "loadBlock": {
+   "renamed": {},
+   "left": []
+  },
+  "loadByte": {
+   "renamed": {},
+   "left": []
+  },
+  "loadCode": {
+   "renamed": {},
+   "left": []
+  },
+  "loadConstants": {
+   "renamed": {},
+   "left": []
+  },
+  "loadDebug": {
+   "renamed": {},
+   "left": []
+  },
+  "loadFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "loadInt": {
+   "renamed": {},
+   "left": []
+  },
+  "loadInteger": {
+   "renamed": {},
+   "left": []
+  },
+  "loadNumber": {
+   "renamed": {},
+   "left": []
+  },
+  "loadProtos": {
+   "renamed": {},
+   "left": []
+  },
+  "loadSize": {
+   "renamed": {},
+   "left": []
+  },
+  "loadString": {
+   "renamed": {},
+   "left": []
+  },
+  "loadUpvalues": {
+   "renamed": {},
+   "left": []
+  },
+  "loadVarint": {
+   "renamed": {},
+   "left": []
+  },
+  "load_aux": {
+   "renamed": {},
+   "left": []
+  },
+  "loadfunc": {
+   "renamed": {},
+   "left": []
+  },
+  "localdebuginfo": {
+   "renamed": {},
+   "left": []
+  },
+  "localfunc": {
+   "renamed": {},
+   "left": []
+  },
+  "localstat": {
+   "renamed": {},
+   "left": []
+  },
+  "lookforfunc": {
+   "renamed": {},
+   "left": []
+  },
+  "lsys_load": {
+   "renamed": {},
+   "left": []
+  },
+  "lsys_sym": {
+   "renamed": {},
+   "left": []
+  },
+  "lsys_unloadlib": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_assert": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_auxwrap": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_close": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_cocreate": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_collectgarbage": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_coresume": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_corunning": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_costatus": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_cowrap": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_dofile": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_error": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_getmetatable": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_ipairs": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_load": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_loadfile": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_next": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_pairs": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_pcall": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_print": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_rawequal": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_rawget": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_rawlen": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_rawset": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_select": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_setmetatable": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_tonumber": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_tostring": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_type": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_warn": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_xpcall": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_yield": {
+   "renamed": {},
+   "left": []
+  },
+  "luaB_yieldable": {
+   "renamed": {},
+   "left": []
+  },
+  "luaC_barrier_": {
+   "renamed": {},
+   "left": []
+  },
+  "luaC_barrierback_": {
+   "renamed": {},
+   "left": []
+  },
+  "luaC_changemode": {
+   "renamed": {},
+   "left": []
+  },
+  "luaC_checkfinalizer": {
+   "renamed": {},
+   "left": []
+  },
+  "luaC_fix": {
+   "renamed": {},
+   "left": []
+  },
+  "luaC_freeallobjects": {
+   "renamed": {},
+   "left": []
+  },
+  "luaC_fullgc": {
+   "renamed": {},
+   "left": []
+  },
+  "luaC_newobj": {
+   "renamed": {},
+   "left": []
+  },
+  "luaC_newobjdt": {
+   "renamed": {},
+   "left": []
+  },
+  "luaC_runtilstate": {
+   "renamed": {},
+   "left": []
+  },
+  "luaC_step": {
+   "renamed": {},
+   "left": []
+  },
+  "luaD_anchorobj": {
+   "renamed": {},
+   "left": []
+  },
+  "luaD_call": {
+   "renamed": {},
+   "left": []
+  },
+  "luaD_callnoyield": {
+   "renamed": {},
+   "left": []
+  },
+  "luaD_checkminstack": {
+   "renamed": {},
+   "left": []
+  },
+  "luaD_closeprotected": {
+   "renamed": {},
+   "left": []
+  },
+  "luaD_errerr": {
+   "renamed": {},
+   "left": []
+  },
+  "luaD_growstack": {
+   "renamed": {},
+   "left": []
+  },
+  "luaD_hook": {
+   "renamed": {},
+   "left": []
+  },
+  "luaD_hookcall": {
+   "renamed": {},
+   "left": []
+  },
+  "luaD_pcall": {
+   "renamed": {},
+   "left": []
+  },
+  "luaD_poscall": {
+   "renamed": {},
+   "left": []
+  },
+  "luaD_precall": {
+   "renamed": {},
+   "left": []
+  },
+  "luaD_pretailcall": {
+   "renamed": {},
+   "left": []
+  },
+  "luaD_protectedparser": {
+   "renamed": {},
+   "left": []
+  },
+  "luaD_rawrunprotected": {
+   "renamed": {},
+   "left": []
+  },
+  "luaD_reallocstack": {
+   "renamed": {},
+   "left": []
+  },
+  "luaD_seterrorobj": {
+   "renamed": {},
+   "left": []
+  },
+  "luaD_shrinkstack": {
+   "renamed": {},
+   "left": []
+  },
+  "luaD_throw": {
+   "renamed": {},
+   "left": []
+  },
+  "luaD_throwbaselevel": {
+   "renamed": {},
+   "left": []
+  },
+  "luaE_checkcstack": {
+   "renamed": {},
+   "left": []
+  },
+  "luaE_extendCI": {
+   "renamed": {},
+   "left": []
+  },
+  "luaE_freethread": {
+   "renamed": {},
+   "left": []
+  },
+  "luaE_incCstack": {
+   "renamed": {},
+   "left": []
+  },
+  "luaE_resetthread": {
+   "renamed": {},
+   "left": []
+  },
+  "luaE_setdebt": {
+   "renamed": {},
+   "left": []
+  },
+  "luaE_shrinkCI": {
+   "renamed": {},
+   "left": []
+  },
+  "luaE_threadsize": {
+   "renamed": {},
+   "left": []
+  },
+  "luaE_warnerror": {
+   "renamed": {},
+   "left": []
+  },
+  "luaE_warning": {
+   "renamed": {},
+   "left": []
+  },
+  "luaF_close": {
+   "renamed": {},
+   "left": []
+  },
+  "luaF_closeupval": {
+   "renamed": {},
+   "left": []
+  },
+  "luaF_findupval": {
+   "renamed": {},
+   "left": []
+  },
+  "luaF_freeproto": {
+   "renamed": {},
+   "left": []
+  },
+  "luaF_getlocalname": {
+   "renamed": {},
+   "left": []
+  },
+  "luaF_initupvals": {
+   "renamed": {},
+   "left": []
+  },
+  "luaF_newCclosure": {
+   "renamed": {},
+   "left": []
+  },
+  "luaF_newLclosure": {
+   "renamed": {},
+   "left": []
+  },
+  "luaF_newproto": {
+   "renamed": {},
+   "left": []
+  },
+  "luaF_newtbcupval": {
+   "renamed": {},
+   "left": []
+  },
+  "luaF_protosize": {
+   "renamed": {},
+   "left": []
+  },
+  "luaF_unlinkupval": {
+   "renamed": {},
+   "left": []
+  },
+  "luaG_addinfo": {
+   "renamed": {},
+   "left": []
+  },
+  "luaG_callerror": {
+   "renamed": {},
+   "left": []
+  },
+  "luaG_concaterror": {
+   "renamed": {},
+   "left": []
+  },
+  "luaG_errnnil": {
+   "renamed": {},
+   "left": []
+  },
+  "luaG_errormsg": {
+   "renamed": {},
+   "left": []
+  },
+  "luaG_findlocal": {
+   "renamed": {},
+   "left": []
+  },
+  "luaG_forerror": {
+   "renamed": {},
+   "left": []
+  },
+  "luaG_getfuncline": {
+   "renamed": {},
+   "left": []
+  },
+  "luaG_opinterror": {
+   "renamed": {},
+   "left": []
+  },
+  "luaG_ordererror": {
+   "renamed": {},
+   "left": []
+  },
+  "luaG_runerror": {
+   "renamed": {},
+   "left": []
+  },
+  "luaG_tointerror": {
+   "renamed": {},
+   "left": []
+  },
+  "luaG_tracecall": {
+   "renamed": {},
+   "left": []
+  },
+  "luaG_traceexec": {
+   "renamed": {},
+   "left": []
+  },
+  "luaG_typeerror": {
+   "renamed": {},
+   "left": []
+  },
+  "luaH_Hgetshortstr": {
+   "renamed": {},
+   "left": []
+  },
+  "luaH_finishset": {
+   "renamed": {},
+   "left": []
+  },
+  "luaH_free": {
+   "renamed": {},
+   "left": []
+  },
+  "luaH_get": {
+   "renamed": {},
+   "left": []
+  },
+  "luaH_getint": {
+   "renamed": {},
+   "left": []
+  },
+  "luaH_getn": {
+   "renamed": {},
+   "left": []
+  },
+  "luaH_getshortstr": {
+   "renamed": {},
+   "left": []
+  },
+  "luaH_getstr": {
+   "renamed": {},
+   "left": []
+  },
+  "luaH_new": {
+   "renamed": {},
+   "left": []
+  },
+  "luaH_newkey": {
+   "renamed": {},
+   "left": []
+  },
+  "luaH_next": {
+   "renamed": {},
+   "left": []
+  },
+  "luaH_pset": {
+   "renamed": {},
+   "left": []
+  },
+  "luaH_psetint": {
+   "renamed": {},
+   "left": []
+  },
+  "luaH_psetshortstr": {
+   "renamed": {},
+   "left": []
+  },
+  "luaH_psetstr": {
+   "renamed": {},
+   "left": []
+  },
+  "luaH_resize": {
+   "renamed": {},
+   "left": []
+  },
+  "luaH_resizearray": {
+   "renamed": {},
+   "left": []
+  },
+  "luaH_set": {
+   "renamed": {},
+   "left": []
+  },
+  "luaH_setint": {
+   "renamed": {},
+   "left": []
+  },
+  "luaH_size": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_checkstack": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_code": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_codeABCk": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_codeABx": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_codecheckglobal": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_codek": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_codevABCk": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_concat": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_dischargevars": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_exp2K": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_exp2anyreg": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_exp2anyregup": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_exp2const": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_exp2nextreg": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_exp2val": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_finish": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_fixline": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_float": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_getlabel": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_goiffalse": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_goiftrue": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_indexed": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_infix": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_int": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_intK": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_jump": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_nil": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_numberK": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_patchlist": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_patchtohere": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_posfix": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_prefix": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_reserveregs": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_ret": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_self": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_semerror": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_setlist": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_setoneret": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_setreturns": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_settablesize": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_storevar": {
+   "renamed": {},
+   "left": []
+  },
+  "luaK_vapar2local": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_addgsub": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_addlstring": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_addstring": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_addvalue": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_alloc": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_argerror": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_buffinit": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_buffinitsize": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_callmeta": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_checkany": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_checkinteger": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_checklstring": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_checknumber": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_checkoption": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_checkstack": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_checktype": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_checkudata": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_checkversion_": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_error": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_execresult": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_fileresult": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_getmetafield": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_getsubtable": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_gsub": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_len": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_loadbufferx": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_loadfilex": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_loadstring": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_makeseed": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_newmetatable": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_newstate": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_openselectedlibs": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_optinteger": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_optlstring": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_optnumber": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_prepbuffsize": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_pushresult": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_pushresultsize": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_ref": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_requiref": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_setfuncs": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_setmetatable": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_testudata": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_tolstring": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_traceback": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_typeerror": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_unref": {
+   "renamed": {},
+   "left": []
+  },
+  "luaL_where": {
+   "renamed": {},
+   "left": []
+  },
+  "luaM_free_": {
+   "renamed": {},
+   "left": []
+  },
+  "luaM_growaux_": {
+   "renamed": {},
+   "left": []
+  },
+  "luaM_malloc_": {
+   "renamed": {},
+   "left": []
+  },
+  "luaM_realloc_": {
+   "renamed": {},
+   "left": []
+  },
+  "luaM_saferealloc_": {
+   "renamed": {},
+   "left": []
+  },
+  "luaM_shrinkvector_": {
+   "renamed": {},
+   "left": []
+  },
+  "luaM_toobig": {
+   "renamed": {},
+   "left": []
+  },
+  "luaO_applyparam": {
+   "renamed": {},
+   "left": []
+  },
+  "luaO_arith": {
+   "renamed": {},
+   "left": []
+  },
+  "luaO_ceillog2": {
+   "renamed": {},
+   "left": []
+  },
+  "luaO_chunkid": {
+   "renamed": {},
+   "left": []
+  },
+  "luaO_codeparam": {
+   "renamed": {},
+   "left": []
+  },
+  "luaO_hexavalue": {
+   "renamed": {},
+   "left": []
+  },
+  "luaO_pushfstring": {
+   "renamed": {},
+   "left": []
+  },
+  "luaO_pushvfstring": {
+   "renamed": {},
+   "left": []
+  },
+  "luaO_rawarith": {
+   "renamed": {},
+   "left": []
+  },
+  "luaO_str2num": {
+   "renamed": {},
+   "left": []
+  },
+  "luaO_tostring": {
+   "renamed": {},
+   "left": []
+  },
+  "luaO_tostringbuff": {
+   "renamed": {},
+   "left": []
+  },
+  "luaO_utf8esc": {
+   "renamed": {},
+   "left": []
+  },
+  "luaP_isIT": {
+   "renamed": {},
+   "left": []
+  },
+  "luaS_clearcache": {
+   "renamed": {},
+   "left": []
+  },
+  "luaS_createlngstrobj": {
+   "renamed": {},
+   "left": []
+  },
+  "luaS_eqstr": {
+   "renamed": {},
+   "left": []
+  },
+  "luaS_hash": {
+   "renamed": {},
+   "left": []
+  },
+  "luaS_hashlongstr": {
+   "renamed": {},
+   "left": []
+  },
+  "luaS_init": {
+   "renamed": {},
+   "left": []
+  },
+  "luaS_new": {
+   "renamed": {},
+   "left": []
+  },
+  "luaS_newextlstr": {
+   "renamed": {},
+   "left": []
+  },
+  "luaS_newlstr": {
+   "renamed": {},
+   "left": []
+  },
+  "luaS_newudata": {
+   "renamed": {},
+   "left": []
+  },
+  "luaS_normstr": {
+   "renamed": {},
+   "left": []
+  },
+  "luaS_remove": {
+   "renamed": {},
+   "left": []
+  },
+  "luaS_resize": {
+   "renamed": {},
+   "left": []
+  },
+  "luaS_sizelngstr": {
+   "renamed": {},
+   "left": []
+  },
+  "luaT_adjustvarargs": {
+   "renamed": {},
+   "left": []
+  },
+  "luaT_callTM": {
+   "renamed": {},
+   "left": []
+  },
+  "luaT_callTMres": {
+   "renamed": {},
+   "left": []
+  },
+  "luaT_callorderTM": {
+   "renamed": {},
+   "left": []
+  },
+  "luaT_callorderiTM": {
+   "renamed": {},
+   "left": []
+  },
+  "luaT_gettm": {
+   "renamed": {},
+   "left": []
+  },
+  "luaT_gettmbyobj": {
+   "renamed": {},
+   "left": []
+  },
+  "luaT_getvararg": {
+   "renamed": {},
+   "left": []
+  },
+  "luaT_getvarargs": {
+   "renamed": {},
+   "left": []
+  },
+  "luaT_init": {
+   "renamed": {},
+   "left": []
+  },
+  "luaT_objtypename": {
+   "renamed": {},
+   "left": []
+  },
+  "luaT_trybinTM": {
+   "renamed": {},
+   "left": []
+  },
+  "luaT_trybinassocTM": {
+   "renamed": {},
+   "left": []
+  },
+  "luaT_trybiniTM": {
+   "renamed": {},
+   "left": []
+  },
+  "luaT_tryconcatTM": {
+   "renamed": {},
+   "left": []
+  },
+  "luaU_dump": {
+   "renamed": {},
+   "left": []
+  },
+  "luaU_undump": {
+   "renamed": {},
+   "left": []
+  },
+  "luaV_concat": {
+   "renamed": {},
+   "left": []
+  },
+  "luaV_equalobj": {
+   "renamed": {},
+   "left": []
+  },
+  "luaV_execute": {
+   "renamed": {},
+   "left": []
+  },
+  "luaV_finishOp": {
+   "renamed": {},
+   "left": []
+  },
+  "luaV_finishget": {
+   "renamed": {},
+   "left": []
+  },
+  "luaV_finishset": {
+   "renamed": {},
+   "left": []
+  },
+  "luaV_flttointeger": {
+   "renamed": {},
+   "left": []
+  },
+  "luaV_idiv": {
+   "renamed": {},
+   "left": []
+  },
+  "luaV_lessequal": {
+   "renamed": {},
+   "left": []
+  },
+  "luaV_lessthan": {
+   "renamed": {},
+   "left": []
+  },
+  "luaV_mod": {
+   "renamed": {},
+   "left": []
+  },
+  "luaV_modf": {
+   "renamed": {},
+   "left": []
+  },
+  "luaV_objlen": {
+   "renamed": {},
+   "left": []
+  },
+  "luaV_shiftl": {
+   "renamed": {},
+   "left": []
+  },
+  "luaV_tointeger": {
+   "renamed": {},
+   "left": []
+  },
+  "luaV_tointegerns": {
+   "renamed": {},
+   "left": []
+  },
+  "luaV_tonumber_": {
+   "renamed": {},
+   "left": []
+  },
+  "luaX_init": {
+   "renamed": {},
+   "left": []
+  },
+  "luaX_lookahead": {
+   "renamed": {},
+   "left": []
+  },
+  "luaX_newstring": {
+   "renamed": {},
+   "left": []
+  },
+  "luaX_next": {
+   "renamed": {},
+   "left": []
+  },
+  "luaX_setinput": {
+   "renamed": {},
+   "left": []
+  },
+  "luaX_syntaxerror": {
+   "renamed": {},
+   "left": []
+  },
+  "luaX_token2str": {
+   "renamed": {},
+   "left": []
+  },
+  "luaY_checklimit": {
+   "renamed": {},
+   "left": []
+  },
+  "luaY_nvarstack": {
+   "renamed": {},
+   "left": []
+  },
+  "luaY_parser": {
+   "renamed": {},
+   "left": []
+  },
+  "luaZ_fill": {
+   "renamed": {},
+   "left": []
+  },
+  "luaZ_getaddr": {
+   "renamed": {},
+   "left": []
+  },
+  "luaZ_init": {
+   "renamed": {},
+   "left": []
+  },
+  "luaZ_read": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_absindex": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_arith": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_atpanic": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_callk": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_checkstack": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_close": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_closeslot": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_closethread": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_compare": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_concat": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_copy": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_createtable": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_dump": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_error": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_gc": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_getallocf": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_getfield": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_getglobal": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_gethook": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_gethookcount": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_gethookmask": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_geti": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_getinfo": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_getiuservalue": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_getlocal": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_getmetatable": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_getstack": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_gettable": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_gettop": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_getupvalue": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_iscfunction": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_isinteger": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_isnumber": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_isstring": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_isuserdata": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_isyieldable": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_len": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_load": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_newstate": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_newthread": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_newuserdatauv": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_next": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_number2strx": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_numbertocstring": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_pcallk": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_pushboolean": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_pushcclosure": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_pushexternalstring": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_pushfstring": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_pushinteger": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_pushlightuserdata": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_pushlstring": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_pushnil": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_pushnumber": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_pushstring": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_pushthread": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_pushvalue": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_pushvfstring": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_rawequal": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_rawget": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_rawgeti": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_rawgetp": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_rawlen": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_rawset": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_rawseti": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_rawsetp": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_resume": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_rotate": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_setallocf": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_setfield": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_setglobal": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_sethook": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_seti": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_setiuservalue": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_setlocal": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_setmetatable": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_settable": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_settop": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_setupvalue": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_setwarnf": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_status": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_stringtonumber": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_strx2number": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_toboolean": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_tocfunction": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_toclose": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_tointegerx": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_tolstring": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_tonumberx": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_topointer": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_tothread": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_touserdata": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_type": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_typename": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_upvalueid": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_upvaluejoin": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_version": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_warning": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_xmove": {
+   "renamed": {},
+   "left": []
+  },
+  "lua_yieldk": {
+   "renamed": {},
+   "left": []
+  },
+  "luai_makeseed": {
+   "renamed": {},
+   "left": []
+  },
+  "luaopen_base": {
+   "renamed": {},
+   "left": []
+  },
+  "luaopen_coroutine": {
+   "renamed": {},
+   "left": []
+  },
+  "luaopen_debug": {
+   "renamed": {},
+   "left": []
+  },
+  "luaopen_io": {
+   "renamed": {},
+   "left": []
+  },
+  "luaopen_math": {
+   "renamed": {},
+   "left": []
+  },
+  "luaopen_os": {
+   "renamed": {},
+   "left": []
+  },
+  "luaopen_package": {
+   "renamed": {},
+   "left": []
+  },
+  "luaopen_string": {
+   "renamed": {},
+   "left": []
+  },
+  "luaopen_table": {
+   "renamed": {},
+   "left": []
+  },
+  "luaopen_utf8": {
+   "renamed": {},
+   "left": []
+  },
+  "mainfunc": {
+   "renamed": {},
+   "left": []
+  },
+  "mainpositionTV": {
+   "renamed": {},
+   "left": []
+  },
+  "mainpositionfromnode": {
+   "renamed": {},
+   "left": []
+  },
+  "makemask": {
+   "renamed": {},
+   "left": []
+  },
+  "markbeingfnz": {
+   "renamed": {},
+   "left": []
+  },
+  "markmt": {
+   "renamed": {},
+   "left": []
+  },
+  "markold": {
+   "renamed": {},
+   "left": []
+  },
+  "marktobeclosed": {
+   "renamed": {},
+   "left": []
+  },
+  "markupval": {
+   "renamed": {},
+   "left": []
+  },
+  "match": {
+   "renamed": {},
+   "left": []
+  },
+  "match_capture": {
+   "renamed": {},
+   "left": []
+  },
+  "match_class": {
+   "renamed": {},
+   "left": []
+  },
+  "matchbalance": {
+   "renamed": {},
+   "left": []
+  },
+  "matchbracketclass": {
+   "renamed": {},
+   "left": []
+  },
+  "math_abs": {
+   "renamed": {},
+   "left": []
+  },
+  "math_acos": {
+   "renamed": {},
+   "left": []
+  },
+  "math_asin": {
+   "renamed": {},
+   "left": []
+  },
+  "math_atan": {
+   "renamed": {},
+   "left": []
+  },
+  "math_ceil": {
+   "renamed": {},
+   "left": []
+  },
+  "math_cos": {
+   "renamed": {},
+   "left": []
+  },
+  "math_deg": {
+   "renamed": {},
+   "left": []
+  },
+  "math_exp": {
+   "renamed": {},
+   "left": []
+  },
+  "math_floor": {
+   "renamed": {},
+   "left": []
+  },
+  "math_fmod": {
+   "renamed": {},
+   "left": []
+  },
+  "math_frexp": {
+   "renamed": {},
+   "left": []
+  },
+  "math_ldexp": {
+   "renamed": {},
+   "left": []
+  },
+  "math_log": {
+   "renamed": {},
+   "left": []
+  },
+  "math_max": {
+   "renamed": {},
+   "left": []
+  },
+  "math_min": {
+   "renamed": {},
+   "left": []
+  },
+  "math_modf": {
+   "renamed": {},
+   "left": []
+  },
+  "math_rad": {
+   "renamed": {},
+   "left": []
+  },
+  "math_random": {
+   "renamed": {},
+   "left": []
+  },
+  "math_randomseed": {
+   "renamed": {},
+   "left": []
+  },
+  "math_sin": {
+   "renamed": {},
+   "left": []
+  },
+  "math_sqrt": {
+   "renamed": {},
+   "left": []
+  },
+  "math_tan": {
+   "renamed": {},
+   "left": []
+  },
+  "math_toint": {
+   "renamed": {},
+   "left": []
+  },
+  "math_type": {
+   "renamed": {},
+   "left": []
+  },
+  "math_ult": {
+   "renamed": {},
+   "left": []
+  },
+  "max_expand": {
+   "renamed": {},
+   "left": []
+  },
+  "maxtostore": {
+   "renamed": {},
+   "left": []
+  },
+  "min_expand": {
+   "renamed": {},
+   "left": []
+  },
+  "minor2inc": {
+   "renamed": {},
+   "left": []
+  },
+  "moveresults": {
+   "renamed": {},
+   "left": []
+  },
+  "need_value": {
+   "renamed": {},
+   "left": []
+  },
+  "negatecondition": {
+   "renamed": {},
+   "left": []
+  },
+  "new_localvar": {
+   "renamed": {},
+   "left": []
+  },
+  "new_varkind": {
+   "renamed": {},
+   "left": []
+  },
+  "newbox": {
+   "renamed": {},
+   "left": []
+  },
+  "newbuffsize": {
+   "renamed": {},
+   "left": []
+  },
+  "newcheckedkey": {
+   "renamed": {},
+   "left": []
+  },
+  "newfile": {
+   "renamed": {},
+   "left": []
+  },
+  "newgotoentry": {
+   "renamed": {},
+   "left": []
+  },
+  "newhint": {
+   "renamed": {},
+   "left": []
+  },
+  "newlabelentry": {
+   "renamed": {},
+   "left": []
+  },
+  "newprefile": {
+   "renamed": {},
+   "left": []
+  },
+  "newupval": {
+   "renamed": {},
+   "left": []
+  },
+  "newupvalue": {
+   "renamed": {},
+   "left": []
+  },
+  "nextc": {
+   "renamed": {},
+   "left": []
+  },
+  "nextline": {
+   "renamed": {},
+   "left": []
+  },
+  "nextrand": {
+   "renamed": {},
+   "left": []
+  },
+  "nilK": {
+   "renamed": {},
+   "left": []
+  },
+  "noenv": {
+   "renamed": {},
+   "left": []
+  },
+  "nospecials": {
+   "renamed": {},
+   "left": []
+  },
+  "num2straux": {
+   "renamed": {},
+   "left": []
+  },
+  "numarith": {
+   "renamed": {},
+   "left": []
+  },
+  "numerror": {
+   "renamed": {},
+   "left": []
+  },
+  "numusearray": {
+   "renamed": {},
+   "left": []
+  },
+  "numusehash": {
+   "renamed": {},
+   "left": []
+  },
+  "objsize": {
+   "renamed": {},
+   "left": []
+  },
+  "open_func": {
+   "renamed": {},
+   "left": []
+  },
+  "opencheck": {
+   "renamed": {},
+   "left": []
+  },
+  "os_clock": {
+   "renamed": {},
+   "left": []
+  },
+  "os_date": {
+   "renamed": {},
+   "left": []
+  },
+  "os_difftime": {
+   "renamed": {},
+   "left": []
+  },
+  "os_execute": {
+   "renamed": {},
+   "left": []
+  },
+  "os_exit": {
+   "renamed": {},
+   "left": []
+  },
+  "os_getenv": {
+   "renamed": {},
+   "left": []
+  },
+  "os_remove": {
+   "renamed": {},
+   "left": []
+  },
+  "os_rename": {
+   "renamed": {},
+   "left": []
+  },
+  "os_setlocale": {
+   "renamed": {},
+   "left": []
+  },
+  "os_time": {
+   "renamed": {},
+   "left": []
+  },
+  "os_tmpname": {
+   "renamed": {},
+   "left": []
+  },
+  "packint": {
+   "renamed": {},
+   "left": []
+  },
+  "pairscont": {
+   "renamed": {},
+   "left": []
+  },
+  "panic": {
+   "renamed": {},
+   "left": []
+  },
+  "parlist": {
+   "renamed": {},
+   "left": []
+  },
+  "partition": {
+   "renamed": {},
+   "left": []
+  },
+  "patchlistaux": {
+   "renamed": {},
+   "left": []
+  },
+  "patchtestreg": {
+   "renamed": {},
+   "left": []
+  },
+  "poptbclist": {
+   "renamed": {},
+   "left": []
+  },
+  "posrelatI": {
+   "renamed": {},
+   "left": []
+  },
+  "precallC": {
+   "renamed": {},
+   "left": []
+  },
+  "precover": {
+   "renamed": {},
+   "left": []
+  },
+  "preinit_thread": {
+   "renamed": {},
+   "left": []
+  },
+  "prepCallInfo": {
+   "renamed": {},
+   "left": []
+  },
+  "prepbuffsize": {
+   "renamed": {},
+   "left": []
+  },
+  "prepcallclosemth": {
+   "renamed": {},
+   "left": []
+  },
+  "prepstate": {
+   "renamed": {},
+   "left": []
+  },
+  "previousinstruction": {
+   "renamed": {},
+   "left": []
+  },
+  "primaryexp": {
+   "renamed": {},
+   "left": []
+  },
+  "project": {
+   "renamed": {},
+   "left": []
+  },
+  "propagateall": {
+   "renamed": {},
+   "left": []
+  },
+  "propagatemark": {
+   "renamed": {},
+   "left": []
+  },
+  "psetint": {
+   "renamed": {},
+   "left": []
+  },
+  "push_captures": {
+   "renamed": {},
+   "left": []
+  },
+  "push_onecapture": {
+   "renamed": {},
+   "left": []
+  },
+  "pushbuff": {
+   "renamed": {},
+   "left": []
+  },
+  "pushclosure": {
+   "renamed": {},
+   "left": []
+  },
+  "pusherror": {
+   "renamed": {},
+   "left": []
+  },
+  "pusherrornotfound": {
+   "renamed": {},
+   "left": []
+  },
+  "pushfuncname": {
+   "renamed": {},
+   "left": []
+  },
+  "pushglobalfuncname": {
+   "renamed": {},
+   "left": []
+  },
+  "pushmode": {
+   "renamed": {},
+   "left": []
+  },
+  "pushnumint": {
+   "renamed": {},
+   "left": []
+  },
+  "pushutfchar": {
+   "renamed": {},
+   "left": []
+  },
+  "quotefloat": {
+   "renamed": {},
+   "left": []
+  },
+  "rawfinishnodeset": {
+   "renamed": {},
+   "left": []
+  },
+  "read_all": {
+   "renamed": {},
+   "left": []
+  },
+  "read_chars": {
+   "renamed": {},
+   "left": []
+  },
+  "read_line": {
+   "renamed": {},
+   "left": []
+  },
+  "read_long_string": {
+   "renamed": {},
+   "left": []
+  },
+  "read_number": {
+   "renamed": {},
+   "left": []
+  },
+  "read_numeral": {
+   "renamed": {},
+   "left": []
+  },
+  "read_string": {
+   "renamed": {},
+   "left": []
+  },
+  "readable": {
+   "renamed": {},
+   "left": []
+  },
+  "readdecesc": {
+   "renamed": {},
+   "left": []
+  },
+  "readdigits": {
+   "renamed": {},
+   "left": []
+  },
+  "readhexaesc": {
+   "renamed": {},
+   "left": []
+  },
+  "readutf8esc": {
+   "renamed": {},
+   "left": []
+  },
+  "reallymarkobject": {
+   "renamed": {},
+   "left": []
+  },
+  "recfield": {
+   "renamed": {},
+   "left": []
+  },
+  "registerlocalvar": {
+   "renamed": {},
+   "left": []
+  },
+  "reglevel": {
+   "renamed": {},
+   "left": []
+  },
+  "rehash": {
+   "renamed": {},
+   "left": []
+  },
+  "reinsertOldSlice": {
+   "renamed": {},
+   "left": []
+  },
+  "reinserthash": {
+   "renamed": {},
+   "left": []
+  },
+  "relstack": {
+   "renamed": {},
+   "left": []
+  },
+  "remarkupvals": {
+   "renamed": {},
+   "left": []
+  },
+  "removelastinstruction": {
+   "renamed": {},
+   "left": []
+  },
+  "removelastlineinfo": {
+   "renamed": {},
+   "left": []
+  },
+  "removevalues": {
+   "renamed": {},
+   "left": []
+  },
+  "removevars": {
+   "renamed": {},
+   "left": []
+  },
+  "repeatstat": {
+   "renamed": {},
+   "left": []
+  },
+  "reprepstate": {
+   "renamed": {},
+   "left": []
+  },
+  "resetCI": {
+   "renamed": {},
+   "left": []
+  },
+  "resizearray": {
+   "renamed": {},
+   "left": []
+  },
+  "resizebox": {
+   "renamed": {},
+   "left": []
+  },
+  "restartcollection": {
+   "renamed": {},
+   "left": []
+  },
+  "restassign": {
+   "renamed": {},
+   "left": []
+  },
+  "resume": {
+   "renamed": {},
+   "left": []
+  },
+  "resume_error": {
+   "renamed": {},
+   "left": []
+  },
+  "rethook": {
+   "renamed": {},
+   "left": []
+  },
+  "retpsetcode": {
+   "renamed": {},
+   "left": []
+  },
+  "retstat": {
+   "renamed": {},
+   "left": []
+  },
+  "reverse": {
+   "renamed": {},
+   "left": []
+  },
+  "rname": {
+   "renamed": {},
+   "left": []
+  },
+  "rotl": {
+   "renamed": {},
+   "left": []
+  },
+  "save": {
+   "renamed": {},
+   "left": []
+  },
+  "savelineinfo": {
+   "renamed": {},
+   "left": []
+  },
+  "searcher_C": {
+   "renamed": {},
+   "left": []
+  },
+  "searcher_Croot": {
+   "renamed": {},
+   "left": []
+  },
+  "searcher_Lua": {
+   "renamed": {},
+   "left": []
+  },
+  "searcher_preload": {
+   "renamed": {},
+   "left": []
+  },
+  "searchpath": {
+   "renamed": {},
+   "left": []
+  },
+  "searchupvalue": {
+   "renamed": {},
+   "left": []
+  },
+  "searchvar": {
+   "renamed": {},
+   "left": []
+  },
+  "separatetobefnz": {
+   "renamed": {},
+   "left": []
+  },
+  "set2": {
+   "renamed": {},
+   "left": []
+  },
+  "setallfields": {
+   "renamed": {},
+   "left": []
+  },
+  "setboolfield": {
+   "renamed": {},
+   "left": []
+  },
+  "setfield": {
+   "renamed": {},
+   "left": []
+  },
+  "setminordebt": {
+   "renamed": {},
+   "left": []
+  },
+  "setnodevector": {
+   "renamed": {},
+   "left": []
+  },
+  "setpath": {
+   "renamed": {},
+   "left": []
+  },
+  "setpause": {
+   "renamed": {},
+   "left": []
+  },
+  "setprogdir": {
+   "renamed": {},
+   "left": []
+  },
+  "setrandfunc": {
+   "renamed": {},
+   "left": []
+  },
+  "setseed": {
+   "renamed": {},
+   "left": []
+  },
+  "settabsb": {
+   "renamed": {},
+   "left": []
+  },
+  "settabsi": {
+   "renamed": {},
+   "left": []
+  },
+  "settabss": {
+   "renamed": {},
+   "left": []
+  },
+  "settraps": {
+   "renamed": {},
+   "left": []
+  },
+  "setvararg": {
+   "renamed": {},
+   "left": []
+  },
+  "simpleexp": {
+   "renamed": {},
+   "left": []
+  },
+  "singlematch": {
+   "renamed": {},
+   "left": []
+  },
+  "singlestep": {
+   "renamed": {},
+   "left": []
+  },
+  "singlevar": {
+   "renamed": {},
+   "left": []
+  },
+  "singlevaraux": {
+   "renamed": {},
+   "left": []
+  },
+  "sizehash": {
+   "renamed": {},
+   "left": []
+  },
+  "skipBOM": {
+   "renamed": {},
+   "left": []
+  },
+  "skip_sep": {
+   "renamed": {},
+   "left": []
+  },
+  "skipcomment": {
+   "renamed": {},
+   "left": []
+  },
+  "solvegotos": {
+   "renamed": {},
+   "left": []
+  },
+  "sort": {
+   "renamed": {},
+   "left": []
+  },
+  "sort_comp": {
+   "renamed": {},
+   "left": []
+  },
+  "stack_init": {
+   "renamed": {},
+   "left": []
+  },
+  "stackinuse": {
+   "renamed": {},
+   "left": []
+  },
+  "start_capture": {
+   "renamed": {},
+   "left": []
+  },
+  "statement": {
+   "renamed": {},
+   "left": []
+  },
+  "statlist": {
+   "renamed": {},
+   "left": []
+  },
+  "storevartop": {
+   "renamed": {},
+   "left": []
+  },
+  "str2K": {
+   "renamed": {},
+   "left": []
+  },
+  "str_byte": {
+   "renamed": {},
+   "left": []
+  },
+  "str_char": {
+   "renamed": {},
+   "left": []
+  },
+  "str_checkname": {
+   "renamed": {},
+   "left": []
+  },
+  "str_dump": {
+   "renamed": {},
+   "left": []
+  },
+  "str_find": {
+   "renamed": {},
+   "left": []
+  },
+  "str_find_aux": {
+   "renamed": {},
+   "left": []
+  },
+  "str_format": {
+   "renamed": {},
+   "left": []
+  },
+  "str_gsub": {
+   "renamed": {},
+   "left": []
+  },
+  "str_len": {
+   "renamed": {},
+   "left": []
+  },
+  "str_lower": {
+   "renamed": {},
+   "left": []
+  },
+  "str_match": {
+   "renamed": {},
+   "left": []
+  },
+  "str_pack": {
+   "renamed": {},
+   "left": []
+  },
+  "str_packsize": {
+   "renamed": {},
+   "left": []
+  },
+  "str_rep": {
+   "renamed": {},
+   "left": []
+  },
+  "str_reverse": {
+   "renamed": {},
+   "left": []
+  },
+  "str_sub": {
+   "renamed": {},
+   "left": []
+  },
+  "str_unpack": {
+   "renamed": {},
+   "left": []
+  },
+  "str_upper": {
+   "renamed": {},
+   "left": []
+  },
+  "stringK": {
+   "renamed": {},
+   "left": []
+  },
+  "subexpr": {
+   "renamed": {},
+   "left": []
+  },
+  "suffixedexp": {
+   "renamed": {},
+   "left": []
+  },
+  "swapexps": {
+   "renamed": {},
+   "left": []
+  },
+  "sweep2old": {
+   "renamed": {},
+   "left": []
+  },
+  "sweepgen": {
+   "renamed": {},
+   "left": []
+  },
+  "sweeplist": {
+   "renamed": {},
+   "left": []
+  },
+  "sweepstep": {
+   "renamed": {},
+   "left": []
+  },
+  "sweeptolive": {
+   "renamed": {},
+   "left": []
+  },
+  "tablerehash": {
+   "renamed": {},
+   "left": []
+  },
+  "tag_error": {
+   "renamed": {},
+   "left": []
+  },
+  "tconcat": {
+   "renamed": {},
+   "left": []
+  },
+  "tcreate": {
+   "renamed": {},
+   "left": []
+  },
+  "test2": {
+   "renamed": {},
+   "left": []
+  },
+  "test_eof": {
+   "renamed": {},
+   "left": []
+  },
+  "test_then_block": {
+   "renamed": {},
+   "left": []
+  },
+  "testnext": {
+   "renamed": {},
+   "left": []
+  },
+  "tinsert": {
+   "renamed": {},
+   "left": []
+  },
+  "tmove": {
+   "renamed": {},
+   "left": []
+  },
+  "tofile": {
+   "renamed": {},
+   "left": []
+  },
+  "tonum": {
+   "renamed": {},
+   "left": []
+  },
+  "tonumeral": {
+   "renamed": {},
+   "left": []
+  },
+  "tostringbuffFloat": {
+   "renamed": {},
+   "left": []
+  },
+  "touserdata": {
+   "renamed": {},
+   "left": []
+  },
+  "tpack": {
+   "renamed": {},
+   "left": []
+  },
+  "traverseCclosure": {
+   "renamed": {},
+   "left": []
+  },
+  "traverseLclosure": {
+   "renamed": {},
+   "left": []
+  },
+  "traversearray": {
+   "renamed": {},
+   "left": []
+  },
+  "traverseephemeron": {
+   "renamed": {},
+   "left": []
+  },
+  "traverseproto": {
+   "renamed": {},
+   "left": []
+  },
+  "traversestrongtable": {
+   "renamed": {},
+   "left": []
+  },
+  "traversetable": {
+   "renamed": {},
+   "left": []
+  },
+  "traversethread": {
+   "renamed": {},
+   "left": []
+  },
+  "traverseudata": {
+   "renamed": {},
+   "left": []
+  },
+  "traverseweakvalue": {
+   "renamed": {},
+   "left": []
+  },
+  "treatstackoption": {
+   "renamed": {},
+   "left": []
+  },
+  "tremove": {
+   "renamed": {},
+   "left": []
+  },
+  "tryagain": {
+   "renamed": {},
+   "left": []
+  },
+  "tryfuncTM": {
+   "renamed": {},
+   "left": []
+  },
+  "trymt": {
+   "renamed": {},
+   "left": []
+  },
+  "tunpack": {
+   "renamed": {},
+   "left": []
+  },
+  "txtToken": {
+   "renamed": {},
+   "left": []
+  },
+  "typeerror": {
+   "renamed": {},
+   "left": []
+  },
+  "u_posrelat": {
+   "renamed": {},
+   "left": []
+  },
+  "udata2finalize": {
+   "renamed": {},
+   "left": []
+  },
+  "undefgoto": {
+   "renamed": {},
+   "left": []
+  },
+  "unmakemask": {
+   "renamed": {},
+   "left": []
+  },
+  "unopr2op": {
+   "renamed": {},
+   "left": []
+  },
+  "unpackint": {
+   "renamed": {},
+   "left": []
+  },
+  "unroll": {
+   "renamed": {},
+   "left": []
+  },
+  "upvalname": {
+   "renamed": {},
+   "left": []
+  },
+  "utf8_decode": {
+   "renamed": {},
+   "left": []
+  },
+  "utf8esc": {
+   "renamed": {},
+   "left": []
+  },
+  "utfchar": {
+   "renamed": {},
+   "left": []
+  },
+  "utflen": {
+   "renamed": {},
+   "left": []
+  },
+  "validop": {
+   "renamed": {},
+   "left": []
+  },
+  "varinfo": {
+   "renamed": {},
+   "left": []
+  },
+  "warnfcont": {
+   "renamed": {},
+   "left": []
+  },
+  "warnfoff": {
+   "renamed": {},
+   "left": []
+  },
+  "warnfon": {
+   "renamed": {},
+   "left": []
+  },
+  "whilestat": {
+   "renamed": {},
+   "left": []
+  },
+  "writer": {
+   "renamed": {},
+   "left": []
+  },
+  "yindex": {
+   "renamed": {},
+   "left": []
+  },
+  "youngcollection": {
+   "renamed": {},
+   "left": []
+  }
+ }
+}
