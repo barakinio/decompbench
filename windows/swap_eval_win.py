@@ -44,7 +44,9 @@ def scrub(text, w):
     """Remove local paths from tool output before it goes into a (published) result."""
     for path, tag in ((w, "<work>"), (tc.ROOT, "<repo>"),
                       (os.path.expanduser("~"), "<home>")):
-        for variant in {path, path.lower(), path.replace("\\", "/")}:
+        # as printed, lower-cased, with forward slashes, and doubled as in a Python repr
+        for variant in {path, path.lower(), path.replace("\\", "/"),
+                        path.replace("\\", "\\\\"), path.lower().replace("\\", "\\\\")}:
             text = text.replace(variant, tag)
     return text
 
