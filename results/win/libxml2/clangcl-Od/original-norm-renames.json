@@ -1,0 +1,11089 @@
+{
+ "image_base": "0x180000000",
+ "functions": {
+  "DllMain": {
+   "renamed": {},
+   "left": []
+  },
+  "EightBitToUtf8": {
+   "renamed": {},
+   "left": []
+  },
+  "UTF16BEToUTF8": {
+   "renamed": {},
+   "left": []
+  },
+  "UTF16LEToUTF8": {
+   "renamed": {},
+   "left": []
+  },
+  "UTF8ToHtmlWrapper": {
+   "renamed": {},
+   "left": []
+  },
+  "UTF8ToLatin1": {
+   "renamed": {},
+   "left": []
+  },
+  "UTF8ToUTF16": {
+   "renamed": {},
+   "left": []
+  },
+  "UTF8ToUTF16BE": {
+   "renamed": {},
+   "left": []
+  },
+  "UTF8ToUTF16LE": {
+   "renamed": {},
+   "left": []
+  },
+  "UTF8ToUTF8": {
+   "renamed": {},
+   "left": []
+  },
+  "Utf8ToEightBit": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlDeregisterNodeDefaultValue": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlDoValidityCheckingDefaultValue": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlGenericError": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlGenericErrorContext": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlGetWarningsDefaultValue": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlIOWin32UTF8ToWChar": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlIndentTreeOutput": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlKeepBlanksDefaultValue": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlLastError": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlLineNumbersDefaultValue": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlLoadExtDtdDefaultValue": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlOutputBufferCreateFilename": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlOutputBufferCreateFilenameValue": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlParserInputBufferCreateFilename": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlParserInputBufferCreateFilenameValue": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlPedanticParserDefaultValue": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlRegisterNodeDefaultValue": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlSaveNoEmptyTags": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlStructuredError": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlStructuredErrorContext": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlSubstituteEntitiesDefaultValue": {
+   "renamed": {},
+   "left": []
+  },
+  "__xmlTreeIndentString": {
+   "renamed": {},
+   "left": []
+  },
+  "_xmlSchemaBase64Decode": {
+   "renamed": {},
+   "left": []
+  },
+  "_xmlSchemaDateAdd": {
+   "renamed": {},
+   "left": []
+  },
+  "_xmlSchemaDateCastYMToDays": {
+   "renamed": {},
+   "left": []
+  },
+  "_xmlSchemaParseGDay": {
+   "renamed": {},
+   "left": []
+  },
+  "_xmlSchemaParseGMonth": {
+   "renamed": {},
+   "left": []
+  },
+  "_xmlSchemaParseGYear": {
+   "renamed": {},
+   "left": []
+  },
+  "_xmlSchemaParseTime": {
+   "renamed": {},
+   "left": []
+  },
+  "_xmlSchemaParseTimeZone": {
+   "renamed": {},
+   "left": []
+  },
+  "HTMLparser.c:areBlanks": {
+   "renamed": {},
+   "left": []
+  },
+  "parser.c:areBlanks": {
+   "renamed": {},
+   "left": []
+  },
+  "asciiToAscii": {
+   "renamed": {},
+   "left": []
+  },
+  "attributeDeclSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "cdataBlockSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "charactersSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "commentSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "constQString": {
+   "renamed": {},
+   "left": []
+  },
+  "constString": {
+   "renamed": {},
+   "left": []
+  },
+  "elementDeclSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "endDocumentSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "endElementNsSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "endOfInput": {
+   "renamed": {},
+   "left": []
+  },
+  "entityDeclSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "errorSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "externalSubsetSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "fatalErrorSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "getEntitySplit": {
+   "renamed": {},
+   "left": []
+  },
+  "getParameterEntitySplit": {
+   "renamed": {},
+   "left": []
+  },
+  "hasExternalSubsetSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "hasInternalSubsetSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlAttrAllowed": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlAttrDumpOutput": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlAttrHashInsert": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlAutoClose": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlAutoCloseOnClose": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlAutoCloseOnEnd": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlAutoCloseTag": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlBufNodeDumpFormat": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCharDataSAXCallback": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCharEncCheckAsciiCompatible": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCheckAutoClose": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCheckImplied": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCheckMeta": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCodePointToUtf8": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCompareEntityDesc": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCompareStartClose": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCompareTags": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCreateDocParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCreateFileParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCreateMemoryParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCreateMemoryParserCtxtInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCreatePushParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCtxtParseContentInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCtxtParseDocument": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCtxtReadDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCtxtReadFd": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCtxtReadFile": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCtxtReadIO": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCtxtReadMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCtxtReset": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCtxtSetOptions": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCtxtSetOptionsInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlCtxtUseOptions": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlDefaultSAXHandlerInit": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlDocContentDumpFormatOutput": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlDocContentDumpOutput": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlDocDump": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlDocDumpMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlDocDumpMemoryFormat": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlDtdDumpOutput": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlElementAllowedHere": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlElementStatusHere": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlEncodeEntities": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlEntityLookup": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlEntityValueLookup": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlErrMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlFindEncoding": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlFindEntityPrefix": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlFindFirstChild": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlFindHead": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlFindMetaEncodingAttr": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlFindOutputEncoder": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlFreeParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlGetEndPriority": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlGetMetaEncoding": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlHandleOmittedElem": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlInitAutoClose": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlInitParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlIsAutoClosed": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlIsBooleanAttr": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlIsScriptAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlMaskMatch": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlNewDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlNewDocNoDtD": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlNewParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlNewSAXParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlNodeDump": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlNodeDumpFile": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlNodeDumpFileFormat": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlNodeDumpFormatOutput": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlNodeDumpInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlNodeDumpOutput": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlNodeDumpOutputInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlNodeInfoPop": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlNodeInfoPush": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlNodeStatus": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseAttValue": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseCharData": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseCharRef": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseChunk": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseComment": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseContent": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseContentType": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseData": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseDocTypeDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseDoctypeLiteral": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseDocument": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseElement": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseElementInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseEndTag": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseEntityRef": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseErr": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseFile": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseHTMLName": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseLookupCommentEnd": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseLookupGt": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseLookupString": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseMetaEncoding": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseStartTag": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParseTryOrFinish": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlParserFinishElementParsing": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlReadDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlReadFd": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlReadFile": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlReadIO": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlReadMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlSAXParseDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlSAXParseFile": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlSaveFile": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlSaveFileEnc": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlSaveFileFormat": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlSerializeUri": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlSetMetaEncoding": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlSkipBlankChars": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlSkipBogusDoctype": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlStartCharData": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlTagLookup": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlUTF8ToHtml": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlUpdateMetaEncoding": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlValidateUtf8": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlnamePop": {
+   "renamed": {},
+   "left": []
+  },
+  "htmlnamePush": {
+   "renamed": {},
+   "left": []
+  },
+  "ignorableWhitespaceSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "internalSubsetSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "isStandaloneSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "is_hex": {
+   "renamed": {},
+   "left": []
+  },
+  "latin1ToUTF8": {
+   "renamed": {},
+   "left": []
+  },
+  "nameNsPop": {
+   "renamed": {},
+   "left": []
+  },
+  "nameNsPush": {
+   "renamed": {},
+   "left": []
+  },
+  "namePop": {
+   "renamed": {},
+   "left": []
+  },
+  "nodePop": {
+   "renamed": {},
+   "left": []
+  },
+  "nodePush": {
+   "renamed": {},
+   "left": []
+  },
+  "nodeVPop": {
+   "renamed": {},
+   "left": []
+  },
+  "nodeVPush": {
+   "renamed": {},
+   "left": []
+  },
+  "notationDeclSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "parse_escaped_codepoint": {
+   "renamed": {},
+   "left": []
+  },
+  "parse_escaped_codeunit": {
+   "renamed": {},
+   "left": []
+  },
+  "processingInstructionSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "readerStrdup": {
+   "renamed": {},
+   "left": []
+  },
+  "referenceSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "resolveEntitySplit": {
+   "renamed": {},
+   "left": []
+  },
+  "setDocumentLocatorSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "spacePop": {
+   "renamed": {},
+   "left": []
+  },
+  "spacePush": {
+   "renamed": {},
+   "left": []
+  },
+  "startDocumentSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "startElementNsSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "stubHashScannerFull": {
+   "renamed": {},
+   "left": []
+  },
+  "unparsedEntityDeclSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "vstateVPop": {
+   "renamed": {},
+   "left": []
+  },
+  "vstateVPush": {
+   "renamed": {},
+   "left": []
+  },
+  "warningSplit": {
+   "renamed": {},
+   "left": []
+  },
+  "wrap_cmp": {
+   "renamed": {},
+   "left": []
+  },
+  "xhtmlAttrListDumpOutput": {
+   "renamed": {},
+   "left": []
+  },
+  "xhtmlIsEmpty": {
+   "renamed": {},
+   "left": []
+  },
+  "xhtmlNodeDumpOutput": {
+   "renamed": {},
+   "left": []
+  },
+  "xlinkGetDefaultDetect": {
+   "renamed": {},
+   "left": []
+  },
+  "xlinkGetDefaultHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xlinkIsLink": {
+   "renamed": {},
+   "left": []
+  },
+  "xlinkSetDefaultDetect": {
+   "renamed": {},
+   "left": []
+  },
+  "xlinkSetDefaultHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlACatalogAdd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlACatalogDump": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlACatalogRemove": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlACatalogResolve": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlACatalogResolvePublic": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlACatalogResolveSystem": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlACatalogResolveURI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAbort": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAddAttributeDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAddChild": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAddChildList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAddDefAttrs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAddDocEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAddDtdEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAddElementDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAddEncodingAlias": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAddEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAddID": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAddIDInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAddIDSafe": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAddNextSibling": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAddNotationDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAddPrevSibling": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAddRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAddSibling": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAddSpecialAttr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAddXMLCatalog": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAllocOutputBuffer": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAllocParserInputBuffer": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAttrDumpOutput": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAttrHashInsert": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAttrHashInsertQName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAttrNormalize": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAttrNormalizeSpace": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAttrSerializeTxtContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAutomataCompile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAutomataGetInitState": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAutomataIsDeterminist": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAutomataNewAllTrans": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAutomataNewCountTrans": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAutomataNewCountTrans2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAutomataNewCountedTrans": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAutomataNewCounter": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAutomataNewCounterTrans": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAutomataNewEpsilon": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAutomataNewNegTrans": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAutomataNewOnceTrans": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAutomataNewOnceTrans2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAutomataNewState": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAutomataNewTransition": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAutomataNewTransition2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAutomataSetFinalState": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlAutomataSetFlags": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufAdd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufAddLen": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufAttrSerializeTxtContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufAvail": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufBackToBuffer": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufCat": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufCreate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufCreateMem": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufDetach": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufDumpElementContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufDumpElementDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufDumpElementOccur": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufDumpEntityContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufDumpEntityDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufDumpEnumeration": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufDumpNotationDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufDumpNotationDeclScan": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufDumpNotationTable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufEmpty": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufEnd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufFree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufFromBuffer": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufGetChildContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufGetEntityRefContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufGetNodeContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufGrow": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufGrowInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufIsEmpty": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufMemoryError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufNodeDump": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufOverflowError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufResetInput": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufShrink": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufUpdateInput": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufUse": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferAdd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferAddHead": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferCCat": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferCat": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferCreate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferCreateSize": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferCreateStatic": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferDetach": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferDump": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferEmpty": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferFree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferGrow": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferLength": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferResize": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferSetAllocationScheme": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferShrink": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferWrite": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferWriteCHAR": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferWriteChar": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBufferWriteQuotedString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBuildQName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBuildRelativeURI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBuildRelativeURISafe": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBuildURI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlBuildURISafe": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlByteConsumed": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC11NNormalizeString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NAttrsCompare": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NCheckForRelativeNamespaces": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NDocDumpMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NDocSave": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NDocSaveTo": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NErrFull": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NErrInvalidNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NErrMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NErrParam": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NErrRelativeNamespace": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NErrUnknownNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NExecute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NFindHiddenParentAttr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NFixupBaseAttr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NFreeCtx": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NIsNodeInNodeset": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NIsXmlAttr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NIsXmlNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NNewCtx": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NNsCompare": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NPrintAttrs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NPrintNamespaces": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NPrintNamespacesWalker": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NProcessAttrsAxis": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NProcessElementNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NProcessNamespacesAxis": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NProcessNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NProcessNodeList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NStrEqual": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NVisibleNsStackAdd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NVisibleNsStackCreate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NVisibleNsStackDestroy": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NVisibleNsStackFind": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NVisibleNsStackRestore": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NVisibleNsStackSave": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlC14NVisibleNsStackShift": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCanonicPath": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogAdd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogAddLocal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogCleanup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogConvert": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogConvertEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogDump": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogDumpDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogDumpEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogErrMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogFreeLocal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogGetDefaults": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogGetPublic": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogGetSGMLPublic": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogGetSGMLSystem": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogGetSystem": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogIsEmpty": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogListXMLResolve": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogListXMLResolveInitial": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogListXMLResolveURI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogListXMLResolveURIInitial": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogLocalResolve": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogLocalResolveURI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogNormalizePublic": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogPrintDebug": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogRemove": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogResolve": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogResolveCacheVisited": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogResolvePublic": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogResolveSystem": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogResolveURI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogSGMLResolve": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogSetDebug": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogSetDefaultPrefer": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogSetDefaults": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogUnWrapURN": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogXMLResolve": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCatalogXMLResolveURI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCharEncCloseFunc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCharEncFirstLine": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCharEncInFunc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCharEncInput": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCharEncNewCustomHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCharEncOutFunc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCharEncOutput": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCharInRange": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCharStrdup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCharStrndup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCharacters": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCheckDefaultedAttributes": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCheckEntityInAttValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCheckFilename": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCheckHTTPInput": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCheckLanguageID": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCheckThreadLocalStorage": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCheckUTF8": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCheckVersion": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlChildElementCount": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanSpecialAttr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanSpecialAttrCallback": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanURI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanupCatalogInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanupCharEncodingHandlers": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanupDictInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanupEncodingAliases": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanupGlobals": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanupGlobalsInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanupInputCallbacks": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanupMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanupMemoryInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanupMutex": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanupOutputCallbacks": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanupParser": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanupRMutex": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanupRandom": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanupRelaxNGInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanupSchemasTypesInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanupThreads": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCleanupThreadsInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlClearNodeInfoSeq": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlClearParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCmpTextWriterNsStackEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCmpTextWriterStackEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCompareEncTableEntries": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCompileAttributeTest": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCompileIDCXPathPath": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCompilePathPattern": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCompileStepPattern": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlConvertSGMLCatalog": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlConvertUriToPath": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyAttributeTable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyChar": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyCharMultiByte": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyDocElementContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyDtd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyElementContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyElementTable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyEntitiesTable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyEnumeration": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyNamespace": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyNamespaceList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyNodeList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyNotation": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyNotationTable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyPropInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCopyPropList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCreateCharEncodingHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCreateDocParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCreateEntitiesTable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCreateEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCreateEntityParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCreateEnumeration": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCreateFileParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCreateIOParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCreateIntSubset": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCreateMemoryParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCreateNewCatalog": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCreatePushParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCreateURI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCreateURLParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtCheckName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtCheckString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpAttr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpAttrDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpAttrList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpCleanCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpDTD": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpDocHead": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpDocument": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpDocumentHead": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpDtdNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpElemDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpEntities": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpEntityCallback": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpEntityDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpInitCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpNamespace": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpNamespaceList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpNodeList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpOneNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpSpaces": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtDumpString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtErrIO": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtErrMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtGenericNodeCheck": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtGetCatalogs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtGetDeclaredEncoding": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtGetDict": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtGetDocTypeDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtGetDocument": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtGetInputPosition": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtGetInputWindow": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtGetLastError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtGetNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtGetOptions": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtGetPrivate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtGetSaxHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtGetStandalone": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtGetStatus": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtGetUserData": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtGetValidCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtGetVersion": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtGrowAttrs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtInitializeLate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtIsCatastrophicError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtIsHtml": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtIsInSubset": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtIsStopped": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtNewInputFromFd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtNewInputFromIO": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtNewInputFromMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtNewInputFromString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtNewInputFromUrl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtNsCheckScope": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtParseContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtParseContentInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtParseDocument": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtParseDtd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtParseEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtPopInput": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtPushInput": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtReadDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtReadFd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtReadFile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtReadIO": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtReadMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtReset": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtResetLastError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtResetPush": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtResolveFromCatalog": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtSetCatalogs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtSetCharEncConvImpl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtSetDict": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtSetErrorHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtSetMaxAmplification": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtSetOptions": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtSetOptionsInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtSetPrivate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtSetResourceLoader": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtSetSaxHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtUseOptions": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtVErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtValidateDocument": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCtxtValidateDtd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCurrentChar": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlCurrentCharRecover": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDOMWrapAdoptAttr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDOMWrapAdoptBranch": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDOMWrapAdoptNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDOMWrapCloneNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDOMWrapFreeCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDOMWrapNSNormAcquireNormalizedNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDOMWrapNSNormAddNsMapItem2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDOMWrapNSNormDeclareNsForced": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDOMWrapNSNormGatherInScopeNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDOMWrapNewCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDOMWrapNsMapAddItem": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDOMWrapNsMapFree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDOMWrapReconcileNamespaces": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDOMWrapRemoveNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDOMWrapStoreNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDebugCheckDocument": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDebugDumpAttr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDebugDumpAttrList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDebugDumpDTD": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDebugDumpDocument": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDebugDumpDocumentHead": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDebugDumpEntities": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDebugDumpNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDebugDumpNodeList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDebugDumpOneNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDebugDumpString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDebugErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDebugErr2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDebugErr3": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDefaultExternalEntityLoader": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDefaultSAXHandlerInit": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDelEncodingAlias": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDelXMLCatalog": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDeregisterNodeDefault": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDetectCharEncoding": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDetectEBCDIC": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDetectEncoding": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictAddQString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictAddString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictCleanup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictCombineHash": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictComputeHash": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictCreate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictCreateSub": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictExists": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictFindEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictFree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictGetUsage": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictGrow": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictHashName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictHashQName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictLookup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictLookupHashed": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictLookupInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictOwns": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictQLookup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictReference": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictSetLimit": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDictSize": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDoErrValid": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDocCopyNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDocCopyNodeList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDocDump": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDocDumpFormatMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDocDumpFormatMemoryEnc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDocDumpInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDocDumpMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDocDumpMemoryEnc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDocFormatDump": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDocGetRootElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDocSetRootElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDtdDumpOutput": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDummyCompare": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDumpAttributeDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDumpAttributeDeclScan": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDumpAttributeTable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDumpElementDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDumpElementDeclScan": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDumpElementTable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDumpEntitiesTable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDumpEntityDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDumpEntityDeclScan": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDumpNotationDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDumpNotationTable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDumpXMLCatalog": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDumpXMLCatalogNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlDumpXMLCatalogToDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlElemDump": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlEncConvertError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlEncInputChunk": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlEncOutputChunk": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlEncodeEntitiesReentrant": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlEncodeSpecialChars": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlErrAttributeDup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlErrId": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlErrMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlErrMsgStr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlErrString": {
+   "renamed": {},
+   "left": []
+  },
+  "SAX2.c:xmlErrValid": {
+   "renamed": {},
+   "left": []
+  },
+  "valid.c:xmlErrValid": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlErrValidNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlErrValidNodeNr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlErrValidWarning": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlEscapeFormatString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlEscapeText": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlExcC14NProcessNamespacesAxis": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlExcC14NVisibleNsStackFind": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlExpandCatalog": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlExpandEntitiesInAttValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlExpandEntityInAttValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlExpandPEsInEntityValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFACompareAtomTypes": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFACompareAtoms": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFACompareRanges": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAComputesDeterminism": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAEliminateEpsilonTransitions": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAEliminateSimpleEpsilonTransitions": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAEqualAtoms": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAFinishRecurseDeterminism": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAFinishReduceEpsilonTransitions": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAGenerateAllTransition": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAGenerateCountedEpsilonTransition": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAGenerateCountedTransition": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAGenerateEpsilonTransition": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAGenerateTransitions": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAIsChar": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAParseAtom": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAParseBranch": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAParseCharClass": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAParseCharClassEsc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAParseCharGroup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAParseCharProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAParseCharRange": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAParsePiece": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAParsePosCharGroup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAParseQuantExact": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAParseQuantifier": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAParseRegExp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFARecurseDeterminism": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFAReduceEpsilonTransitions": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFARegExec": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFARegExecRollBack": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFARegExecSave": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFARegExecSaveInputString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFastStrEqual": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFatalErr": {
+   "renamed": {},
+   "left": []
+  },
+  "SAX2.c:xmlFatalErrMsg": {
+   "renamed": {},
+   "left": []
+  },
+  "parser.c:xmlFatalErrMsg": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFatalErrMsgInt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFatalErrMsgStr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFatalErrMsgStrIntStr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFdClose": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFdFree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFdOpen": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFdRead": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFdWrite": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFetchXMLCatalogFile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFileClose": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFileFlush": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFileMatch": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFileOpen": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFileOpenSafe": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFileRead": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFileWrite": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFindCharEncodingHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFindExtraHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFinishDocument": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFirstElementChild": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFormatError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeAttributeTable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeAttributeTableEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeAutomata": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeCatalog": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeCatalogEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeCatalogEntryList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeCatalogHashEntryList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeDocElementContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeDtd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeElementContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeElementTable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeElementTableEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeEntitiesTable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeEntityWrapper": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeEnumeration": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeGlobalState": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeID": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeIDCHashEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeIDTable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeIDTableEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeInputStream": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeMutex": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeNodeList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeNotation": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeNotationTable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeNotationTableEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeNsList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeParserInputBuffer": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreePatParserContext": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreePattern": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreePatternInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreePatternList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreePropList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeRMutex": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeRefTable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeRefTableEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeSaveCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeStreamComp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeStreamCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeTextReader": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeTextWriter": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeTextWriterNsStackEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeTextWriterStackEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeURI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlFreeValidCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGcMemGet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGcMemSetup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGenericErrorDefaultFunc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetActualEncoding": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetBooleanProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetBufferAllocationScheme": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetCharEncodingHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetCharEncodingName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetCompressMode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetDocCompressMode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetDocEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetDtdAttrDesc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetDtdElementDesc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetDtdElementDesc2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetDtdEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetDtdNotationDesc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetDtdQAttrDesc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetDtdQElementDesc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetEncodingAlias": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetEntityFromDtd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetEntityFromTable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetExternalEntityLoader": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetID": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetIntSubset": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetLastChild": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetLastError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetLastErrorInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetLineNo": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetLineNoInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetLocalRngState": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetMaxOccurs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetMinOccurs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetNoNsProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetNodePath": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetNsList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetNsListSafe": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetNsProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetParameterEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetParameterEntityFromDtd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetPredefinedEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetPropNodeInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetPropNodeValueInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetRefs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetSGMLCatalogEntryType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetThreadLocalStorage": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetUTF8Char": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGetXMLCatalogEntryType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGlobalRandom": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGrowArray": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlGrowNsCache": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHandleUndeclaredEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHasFeature": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHasNsProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHasProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashAdd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashAdd2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashAdd3": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashAddEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashAddEntry2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashAddEntry3": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashCopy": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashCopySafe": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashCreate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashCreateDict": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashDefaultDeallocator": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashFindEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashFree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashGrow": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashLookup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashLookup2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashLookup3": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashQLookup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashQLookup2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashQLookup3": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashQNameValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashRemoveEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashRemoveEntry2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashRemoveEntry3": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashScan": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashScan3": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashScanFull": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashScanFull3": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashSize": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashUpdateEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashUpdateEntry2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashUpdateEntry3": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashUpdateInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlHashValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIODefaultMatch": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIOErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIOParseDTD": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitCatalogInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitCharEncodingHandlers": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitDictInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitEncodingInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitGlobalState": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitGlobals": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitGlobalsInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitIOCallbacks": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitMemoryInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitMutex": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitNodeInfoSeq": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitParser": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitParserInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitParserWinWrapper": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitRMutex": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitRandom": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitRelaxNGInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitSAXParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitSchemasTypesInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitThreads": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitThreadsInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitXPathInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitializeCatalog": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInitializeDict": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInputFromFd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInputSetEncodingHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInsertNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlInsertProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsAbsolutePath": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsBaseChar": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsBlank": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsBlankNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsCatastrophicError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsChar": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsCombining": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsDigit": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsExtender": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsID": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsIdeographic": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsLetter": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsMixedElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsNameChar": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsNameCharNew": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsNameCharOld": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsNameStartChar": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsNameStartCharNew": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsNameStartCharOld": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsPathSeparator": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsPubidChar": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsStreaming": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsUnreserved": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsXHTML": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlIsolat1ToUTF8": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlKeepBlanksDefault": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlLastElementChild": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlLineNumbersDefault": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlLinkCompare": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlLinkDeallocator": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlLinkGetData": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListAppend": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListClear": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListCopy": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListCreate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListDelete": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListDup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListEmpty": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListEnd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListFront": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListHigherSearch": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListInsert": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListLinkReverseSearch": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListLinkSearch": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListLowerSearch": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListMerge": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListPopBack": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListPopFront": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListPushBack": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListPushFront": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListRemoveAll": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListRemoveFirst": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListRemoveLast": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListReverse": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListReverseSearch": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListReverseWalk": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListSearch": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListSize": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListSort": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlListWalk": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlLoadACatalog": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlLoadCatalog": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlLoadCatalogs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlLoadEntityContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlLoadExternalEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlLoadFileContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlLoadResource": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlLoadSGMLSuperCatalog": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlLockLibrary": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlLookupCharEncodingHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlLookupGeneralEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlMallocAtomicLoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlMallocLoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlMemBlocks": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlMemClose": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlMemDisplay": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlMemDisplayLast": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlMemFree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlMemGet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlMemMalloc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlMemRead": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlMemRealloc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlMemSetup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlMemShow": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlMemSize": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlMemStrdupLoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlMemUsed": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlMemoryDump": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlMemoryStrdup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlModuleClose": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlModuleFree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlModuleOpen": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlModulePlatformClose": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlModulePlatformOpen": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlModulePlatformSymbol": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlModuleSymbol": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlMutexLock": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlMutexUnlock": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewAutomata": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewCDataBlock": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewCatalog": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewCatalogEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewCharEncodingHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewCharRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewChild": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewComment": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewDocComment": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewDocElementContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewDocFragment": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewDocNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewDocNodeEatName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewDocPI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewDocProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewDocRawNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewDocText": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewDocTextLen": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewDtd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewElem": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewElementContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewEntityInputStream": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewEntityRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewGlobalState": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewIOInputStream": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewInputBufferMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewInputBufferString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewInputFromFd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewInputFromFile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewInputFromIO": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewInputFromMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewInputFromString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewInputFromUrl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewInputInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewInputStream": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewMutex": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewNodeEatName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewNsProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewNsPropEatName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewPI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewPatParserContext": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewPattern": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewPropInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewPushInput": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewRMutex": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewReconciledNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewReference": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewSAXParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewSaveCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewStreamComp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewStreamCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewStringInputStream": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewText": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewTextChild": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewTextLen": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewTextReader": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewTextReaderFilename": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewTextWriter": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewTextWriterDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewTextWriterFilename": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewTextWriterMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewTextWriterPushParser": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewTextWriterTree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewValidCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNewXmlNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNextChar": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNextElementSibling": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNoNetExists": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNoNetExternalEntityLoader": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNoValidityErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeAddContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeAddContentLen": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeBufGetContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeDump": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeDumpOutput": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeDumpOutputInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeGetAttrValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeGetBase": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeGetBaseSafe": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeGetContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeGetLang": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeGetSpacePreserve": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeIsText": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeListGetRawString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeListGetString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeListGetStringInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeParseAttValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeSetBase": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeSetContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeSetContentInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeSetContentLen": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeSetDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeSetLang": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeSetName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNodeSetSpacePreserve": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNormalizePath": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNormalizeURIPath": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNormalizeWindowsPath": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNsCheckScope": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNsDumpOutput": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNsErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNsErrMsg": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNsInScope": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNsListDumpOutput": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNsListDumpOutputCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNsWarn": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlNsWarnMsg": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlOpenCharEncodingHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlOutputBufferClose": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlOutputBufferCreateBuffer": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlOutputBufferCreateFd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlOutputBufferCreateFile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlOutputBufferCreateFilename": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlOutputBufferCreateFilenameDefault": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlOutputBufferCreateIO": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlOutputBufferFlush": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlOutputBufferGetContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlOutputBufferGetSize": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlOutputBufferWrite": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlOutputBufferWriteBase64": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlOutputBufferWriteBinHex": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlOutputBufferWriteEscape": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlOutputBufferWriteQuotedString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlOutputBufferWriteString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlOutputBufferWriteWSNonSig": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlOutputDefaultOpen": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParse3986Authority": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParse3986DecOctet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParse3986Fragment": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParse3986HierPart": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParse3986Host": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParse3986PathAbEmpty": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParse3986PathAbsolute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParse3986PathNoScheme": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParse3986PathRootless": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParse3986Port": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParse3986Query": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParse3986RelativeRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParse3986Scheme": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParse3986Segment": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParse3986URI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParse3986URIReference": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParse3986Userinfo": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseAttValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseAttValueInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseAttribute2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseAttributeListDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseAttributeType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseBalancedChunkMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseBalancedChunkMemoryRecover": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseCDSect": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseCatalogFile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseCatalogPI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseCharData": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseCharDataComplex": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseCharDataInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseCharEncoding": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseCharEncodingInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseCharRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseChunk": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseComment": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseCommentComplex": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseConditionalSections": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseContentInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseCtxtExternalEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseDTD": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseDefaultDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseDocTypeDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseDocument": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseElementChildrenContentDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseElementChildrenContentDeclPriv": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseElementContentDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseElementDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseElementEnd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseElementMixedContentDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseElementStart": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseEncName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseEncodingDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseEndTag": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseEndTag1": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseEndTag2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseEntityDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseEntityRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseEntityRefInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseEntityValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseEnumeratedType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseEnumerationType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseExtParsedEnt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseExternalEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseExternalID": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseExternalSubset": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseFile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseInNodeContext": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseInternalSubset": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseLookupChar": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseLookupCharData": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseLookupGt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseLookupInternalSubset": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseLookupString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseMarkupDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseMisc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseNCName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseNCNameComplex": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseNameAndCompare": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseNameComplex": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseNmtoken": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseNotationDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseNotationType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParsePERefInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParsePEReference": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParsePI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParsePITarget": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParsePubidLiteral": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseQName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseQNameAndCompare": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseQNameHashed": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseReference": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseSDDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseSGMLCatalog": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseSGMLCatalogComment": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseSGMLCatalogName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseSGMLCatalogPubid": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseStartTag": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseStartTag2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseStringCharRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseStringEntityRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseStringName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseStringPEReference": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseSystemLiteral": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseTextDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseTryOrFinish": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseURI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseURIRaw": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseURIReference": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseURISafe": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseUriOrPath": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseVersionInfo": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseVersionNum": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseXMLCatalogFile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseXMLCatalogNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseXMLCatalogNodeList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseXMLCatalogOneNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParseXMLDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserAddNodeInfo": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserCheckEOF": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserEntityCheck": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserFindNodeInfo": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserFindNodeInfoIndex": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserGetDirectory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserGrow": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserHandlePEReference": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserInputBufferCreateFd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserInputBufferCreateFile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserInputBufferCreateFilename": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserInputBufferCreateFilenameDefault": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserInputBufferCreateIO": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserInputBufferCreateMem": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserInputBufferCreateStatic": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserInputBufferCreateUrl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserInputBufferGrow": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserInputBufferPush": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserInputBufferRead": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserInputGetWindow": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserInputGrow": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserInputRead": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserInputShrink": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserNsCreate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserNsFree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserNsGrow": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserNsLookup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserNsLookupSax": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserNsLookupUri": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserNsPop": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserNsPush": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserNsReset": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserNsStartElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserNsUpdateSax": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserPrintFileContext": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserPrintFileContextInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserPrintFileInfo": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserShrink": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserValidityError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserValidityWarning": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlParserWarning": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPatMatch": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPatPushState": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPatScanNCName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPatScanName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPathToURI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPatternAdd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPatternCompileSafe": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPatternFromRoot": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPatternGetStreamCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPatternGrow": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPatternMatch": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPatternMaxDepth": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPatternMinDepth": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPatternStreamable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPatterncompile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPedanticParserDefault": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPopInput": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPopInputCallbacks": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPopOutputCallbacks": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPopPE": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPosixStrdup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPreviousElementSibling": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPrintErrorMessage": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPrintURI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlPushInput": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRMutexLock": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRMutexUnlock": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRaiseError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRaiseMemoryError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRandom": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReadDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReadFd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReadFile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReadIO": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReadMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReaderForDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReaderForFd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReaderForFile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReaderForIO": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReaderForMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReaderNewDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReaderNewFd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReaderNewFile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReaderNewIO": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReaderNewMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReaderNewWalker": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReaderWalker": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReallocLoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReconciliateNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRecoverDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRecoverFile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRecoverMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegAtomAddRange": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegAtomPush": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegCalloc2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegCheckCharacter": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegCheckCharacterRange": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegCompactPushString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegCopyAtom": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegCopyRange": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegEpxFromParse": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegExecClearErrors": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegExecErrInfo": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegExecGetValues": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegExecNextValues": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegExecPushString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegExecPushString2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegExecPushStringInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegExecSetErrString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegFreeAtom": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegFreeExecCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegFreeParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegFreeRange": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegFreeRegexp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegFreeState": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegGetCounter": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegNewAtom": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegNewExecCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegNewParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegNewRange": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegNewState": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegStateAddTrans": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegStateAddTransTo": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegStatePush": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegStrEqualWildcard": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegexpCompile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegexpErrCompile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegexpErrMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegexpExec": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegexpIsDeterminist": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegexpPrint": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegisterCharEncodingHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegisterDefaultInputCallbacks": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegisterDefaultOutputCallbacks": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegisterInputCallbacks": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegisterNodeDefault": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRegisterOutputCallbacks": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGAddStates": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGAddStatesUniq": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGAddValidError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGAttributeMatch": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGBestState": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGCheckChoiceDeterminism": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGCheckCombine": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGCheckCycles": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGCheckGroupAttrs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGCheckReference": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGCheckRules": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGCleanPSVI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGCleanupAttributes": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGCleanupDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGCleanupTree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGCleanupTypes": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGCombineStart": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGCompareElemDefLists": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGCompareNameClasses": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGCompile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGComputeInterleaves": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGCopyValidState": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGDefName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGDefaultTypeCheck": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGDefaultTypeCompare": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGDefaultTypeHave": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGDocumentPop": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGDocumentPush": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGDump": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGDumpDefine": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGDumpDefines": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGDumpGrammar": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGDumpTree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGDumpValidError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGElemPop": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGElemPush": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGElementMatch": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGEqualValidState": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGFree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGFreeDefine": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGFreeDocument": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGFreeDocumentList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGFreeGrammar": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGFreeInclude": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGFreeIncludeList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGFreeInnerSchema": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGFreeParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGFreePartition": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGFreeStates": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGFreeTypeLibrary": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGFreeValidCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGFreeValidState": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGGenerateAttributes": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGGetDataTypeLibrary": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGGetElements": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGGetErrorString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGGetParserErrors": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGGetValidErrors": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGGroupContentType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGIncludePop": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGIncludePush": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGInitTypes": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGIsBlank": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGIsCompilable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGIsNullable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGLoadExternalRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGLoadInclude": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGLogBestError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGMaxContentType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGNewDefine": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGNewDocParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGNewGrammar": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGNewMemParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGNewParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGNewRelaxNG": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGNewStates": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGNewValidCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGNewValidState": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGNextValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGNodeMatchesList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGNormExtSpace": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGNormalize": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGParse": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGParseAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGParseData": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGParseDefine": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGParseDocument": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGParseElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGParseExceptNameClass": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGParseGrammar": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGParseGrammarContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGParseImportRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGParseImportRefs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGParseInclude": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGParseInterleave": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGParseNameClass": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGParsePattern": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGParsePatterns": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGParseStart": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGParseValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGPopErrors": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGProcessExternalRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGRegisterTypeLibrary": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGRemoveRedefine": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGSchemaFacetCheck": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGSchemaFreeValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGSchemaTypeCheck": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGSchemaTypeCompare": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGSchemaTypeHave": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGSetParserErrors": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGSetParserStructuredErrors": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGSetResourceLoader": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGSetValidErrors": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGSetValidStructuredErrors": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGShowValidError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGSimplify": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGSkipIgnored": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGTryCompile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGTryUnlink": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidCtxtClearErrors": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidErrorPop": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidErrorPush": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidateAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidateAttributeList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidateCompiledCallback": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidateCompiledContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidateDatatype": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidateDefinition": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidateDefinitionList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidateDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidateDocument": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidateElementEnd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidateFullElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidateInterleave": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidatePopElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidateProgressiveCallback": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidatePushCData": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidatePushElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidateState": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidateValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidateValueContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxNGValidateValueList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxParserSetFlag": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxParserSetIncLImit": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxReadFile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRelaxReadMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRemoveEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRemoveID": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRemoveProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRemoveRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReplaceNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlResetCatalogResolveCache": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlResetError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlResetLastError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlResolveFromCatalog": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlResolvePath": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlReversePattern": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRngPErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRngPErrMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRngVErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlRngVErrMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX1Attribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX1StartElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2AppendChild": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2AttributeDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2AttributeNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2CDataBlock": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2Characters": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2Comment": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2DecodeAttrEntities": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2ElementDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2EndDocument": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2EndElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2EndElementNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2EntityDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2ErrMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2ExternalSubset": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2GetColumnNumber": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2GetEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2GetLineNumber": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2GetParameterEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2GetPublicId": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2GetSystemId": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2HasExternalSubset": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2HasInternalSubset": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2HtmlAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2IgnorableWhitespace": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2InitDefaultSAXHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2InitHtmlDefaultSAXHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2InternalSubset": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2IsStandalone": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2NotationDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2ProcessingInstruction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2Reference": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2ResolveEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2SetDocumentLocator": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2StartDocument": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2StartElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2StartElementNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2StartHtmlElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2Text": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2TextNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAX2UnparsedEntityDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAXDefaultVersion": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAXParseDTD": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAXParseDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAXParseEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAXParseFile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAXParseFileWithData": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAXParseMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAXParseMemoryWithData": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAXUserParseFile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAXUserParseMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSAXVersion": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSBufAddCString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSBufAddChar": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSBufAddReplChar": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSBufAddString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSBufCleanup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSBufFinish": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSBufGrow": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSBufInit": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSBufReportError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveClearEncoding": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveClose": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveCtxtInit": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveDocInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveErrMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveFile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveFileEnc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveFileTo": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveFinish": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveFlush": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveFormatFile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveFormatFileEnc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveFormatFileTo": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveNotationDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveNotationTable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveSetAttrEscape": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveSetEscape": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveSetIndentString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveSwitchEncoding": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveToBuffer": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveToFd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveToFilename": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveToIO": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveTree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveUri": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveUriRealloc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveWriteAttrContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveWriteAttributeDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveWriteIndent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSaveWriteText": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlScanIDAttributeDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlScanName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAddAnnotation": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAddAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAddAttributeGroupDefinition": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAddAttributeUse": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAddAttributeUseProhib": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAddComponents": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAddElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAddElementSubstitutionMember": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAddIDC": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAddItemSize": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAddModelGroup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAddModelGroupDefinition": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAddNotation": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlschemas.c:xmlSchemaAddParticle": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlschemastypes.c:xmlSchemaAddParticle": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAddRedef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAddSchemaDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAddType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAddWildcard": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAnnotDump": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAreEqualTypes": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAreValuesEqual": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAssembleByLocation": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAssembleByXSI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAttrUsesDump": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAttributeGroupExpandRefs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAugmentIDC": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaAugmentImportedIDC": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaBubbleIDCNodeTables": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaBucketCreate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaBucketFree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaBucketFreeEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaBuildAContentModel": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaBuildAbsoluteURI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaBuildContentModel": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaBuildContentModelForElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaBuildContentModelForSubstGroup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckAGPropsCorrect": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckAttrGroupCircular": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckAttrGroupCircularRecur": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckAttrPropsCorrect": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckAttrUsePropsCorrect": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckCOSCTDerivedOK": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckCOSCTExtends": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckCOSDerivedOK": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckCOSNSSubset": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckCOSSTDerivedOK": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckCOSSTRestricts": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckCOSValidDefault": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckCSelectorXPath": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckCTComponent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckCTPropsCorrect": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckCVCIDCKeyRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckCVCWildcardNamespace": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckDerivationOKRestriction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckDerivationOKRestriction2to4": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckElemPropsCorrect": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckElemSubstGroup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckElementDeclComponent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckFacet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckFacetValues": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckGroupDefCircular": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckLanguageType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckReference": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckSRCCT": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckSRCRedefineFirst": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckSRCRedefineSecond": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckSTPropsCorrect": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckSubstGroupCircular": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckTypeDefCircular": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckTypeDefCircularInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckUnionTypeDefCircular": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCheckUnionTypeDefCircularRecur": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCleanupDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCleanupTypes": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCleanupTypesInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaClearAttrInfos": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaClearElemInfo": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaClearSchemaDefaults": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaClearValidCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCloneWildcardNsConstraints": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCollapseString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCompareDates": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCompareDecimals": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCompareDurations": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCompareFloats": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCompareNormStrings": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaComparePreserveCollapseStrings": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaComparePreserveReplaceStrings": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCompareReplaceCollapseStrings": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCompareReplacedStrings": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCompareValues": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCompareValuesInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCompareValuesWhtsp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCompareValuesWhtspExt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaComplexTypeErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaComponentListFree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaConstructionCtxtCreate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaConstructionCtxtFree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaContentModelDump": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCopyValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCreatePCtxtOnVCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCreateVCtxtOnPCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCustomErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCustomErr4": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaCustomWarning": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaDateNormalize": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaDeriveAndValidateFacets": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaDeriveFacetErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaDump": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaDupVal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaElementDump": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaErr3": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaErr4": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaErr4Line": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaEvalErrorNodeType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaExpandAttributeGroupRefs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFacetErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFacetTypeToString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFindRedefCompInGraph": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFinishMemberTypeDefinitionsProperty": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFixupComplexType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFixupComponents": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFixupSimpleTypeStageOne": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFixupSimpleTypeStageTwo": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFixupTypeAttributeUses": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFormatErrorNodeQName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFormatFacetEnumSet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFormatIDCKeySequence": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFormatIDCKeySequence_1": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFormatItemForReport": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFormatNodeForError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFormatQName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFormatQNameNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeAnnot": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeAttributeGroup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeAttributeUse": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeAttributeUseProhib": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeFacet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeIDC": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeIDCStateObjList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeModelGroup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeModelGroupDef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeNotation": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeQNameRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeTypeEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeTypeLinkList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeValidCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeWildcard": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaFreeWildcardNsSet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetAttributeDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetAttributeGroup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetBuiltInListSimpleTypeItemType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetBuiltInType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetCanonValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetCanonValueHash": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetCanonValueWhtsp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetCanonValueWhtspExt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetCanonValueWhtspExt_1": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetChameleonSchemaBucket": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetCircModelGrDefRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetComponentDesignation": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetComponentName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetComponentNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetComponentQName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetComponentTargetNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetComponentTypeStr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetEffectiveValueConstraint": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetElem": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetFacetValueAsULong": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetFreshAttrInfo": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetFreshElemInfo": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetGroup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetIDC": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetIDCDesignation": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetMetaAttrInfo": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetNamedComponent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetNodeContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetNodeContentNoDict": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetNotation": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetParserErrors": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetParticleEmptiable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetPredefinedType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetPrimitiveType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetPropNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetPropNodeNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetSchemaBucket": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetSchemaBucketByTNS": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetUnionSimpleTypeMemberTypes": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetValType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetValidErrors": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaGetWhiteSpaceFacetValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaHashKeySequence": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIDCAcquireBinding": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIDCAcquireTargetList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIDCAddStateObject": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIDCAppendNodeTableItem": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIDCFillNodeTables": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIDCFreeBinding": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIDCFreeIDCTable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIDCFreeKey": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIDCFreeMatcherList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIDCNewBinding": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIDCRegisterMatchers": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIDCReleaseMatcherList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIDCStoreKey": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIDCStoreNodeTableItem": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIllegalAttrErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaInitBasicType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaInitTypes": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaInternalErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaInternalErr2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIntersectWildcards": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIsBlank": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIsBuiltInTypeFacet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIsDerivedFromBuiltInType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIsGlobalItem": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIsParticleEmptiable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaIsValid": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaItemListAdd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaItemListAddSize": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaItemListClear": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaItemListCreate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaItemListFree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaItemListGrow": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaItemListInsert": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaItemListRemove": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaItemTypeToStr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaKeyrefErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaLookupNamespace": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaModelGroupToModelGroupDefFixup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaNewAnnot": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaNewDocParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaNewFacet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaNewMemParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaNewMinLengthFacet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaNewNOTATIONValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaNewParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaNewParserCtxtUseDict": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaNewQNameRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaNewQNameValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaNewSchema": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaNewStringValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaNewValidCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaNewValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaNewWildcardNsConstraint": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaNormLen": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaNormalizeValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPAttrUseErr4": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPCheckParticleCorrect_2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPContentErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPCustomAttrErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPCustomErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPCustomErrExt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPErr2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPErrExt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPErrFull": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPErrMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPGetBoolNodeValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPIllegalAttrErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPIllegalFacetAtomicErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPIllegalFacetListUnionErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPMissingAttrErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPMutualExclAttrErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPResCompAttrErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPSimpleTypeErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPValAttr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPValAttrBlockFinal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPValAttrFormDefault": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPValAttrID": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPValAttrNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPValAttrNodeID": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPValAttrNodeQName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPValAttrNodeQNameValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPValAttrNodeValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPValAttrQName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParse": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseAnnotation": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseAny": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseAnyAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseAttributeGroupDefinition": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseAttributeGroupRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseCheckCOSValidDefault": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseComplexContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseComplexType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseExtension": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseFacet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseGlobalAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseIDC": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseIDCSelectorAndField": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseImport": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseInclude": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseIncludeOrRedefine": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseIncludeOrRedefineAttrs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseLocalAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseLocalAttributes": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseModelGroup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseModelGroupDefRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseModelGroupDefinition": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseNewDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseNewDocWithContext": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseNotation": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseRedefine": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseRestriction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseSchemaElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseSchemaTopLevel": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseSimpleContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseSimpleType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseUInt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseUnion": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParseWildcardNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaParserCtxtCreate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPostRun": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaPreRun": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaProcessXSIType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaRedefListFree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaResolveAttrGroupReferences": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaResolveAttrTypeReferences": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaResolveAttrUseProhibReferences": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaResolveAttrUseReferences": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaResolveElementReferences": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaResolveIDCKeyReferences": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaResolveModelGroupParticleReferences": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaResolveTypeReferences": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaResolveUnionMemberTypes": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaSAXHandleCDataSection": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaSAXHandleEndElementNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaSAXHandleReference": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaSAXHandleStartElementNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaSAXHandleText": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaSAXPlug": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaSAXUnplug": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaSchemaRelationAddChild": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaSchemaRelationCreate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaSetParserErrors": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaSetParserStructuredErrors": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaSetResourceLoader": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaSetValidErrors": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaSetValidOptions": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaSetValidStructuredErrors": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaSimpleTypeErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaStrip": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaSubstGroupAdd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaSubstGroupFree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaSubstGroupFreeEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaSubstGroupGet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaTypeDump": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaTypeDumpEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaTypeErrMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaTypeFinalContains": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaTypeFixup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaTypeFixupOptimFacets": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaTypeFixupWhitespace": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaUnionWildcards": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaVAddNodeQName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaVAttributesComplex": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaVAttributesSimple": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaVCheckCVCSimpleType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaVCheckINodeDataType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaVContentModelCallback": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaVDocWalk": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaVErrFull": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaVErrMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaVExpandQName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaVPushText": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaVStart": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValAtomicListNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValAtomicType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValDecimalCompare": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValDecimalCompareWithInteger": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValDecimalGetFractionalPart": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValDecimalGetSignificantDigitCount": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValDecimalIsInteger": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValPredefTypeNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValPredefTypeNodeNoNorm": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidCtxtGetOptions": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidCtxtGetParserCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateChildElem": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateDates": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateDuration": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateElem": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateElemDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateElemWildcard": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateFacet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateFacetInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateFacetWhtsp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateFacets": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateFile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateLengthFacet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateLengthFacetInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateLengthFacetWhtsp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateListSimpleTypeFacet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateNotation": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateOneElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidatePredefinedType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateQName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateSetFilename": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateSetLocator": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateStream": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateStreamInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidateStreamLocator": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidatorPopElem": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidatorPushAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValidatorPushElem": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValueAppend": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValueGetAsBoolean": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValueGetAsString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaValueGetNext": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaWhiteSpaceReplace": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaWildcardPCToString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaXPathEvaluate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaXPathPop": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSchemaXPathProcessHistory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSearchNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSearchNsByHref": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSearchNsByHrefSafe": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSearchNsByNamespaceStrict": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSearchNsByPrefixStrict": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSearchNsSafe": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSerializeDecCharRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSerializeHexCharRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSerializeText": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSetBufferAllocationScheme": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSetCompressMode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSetDeclaredEncoding": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSetDocCompressMode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSetError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSetExternalEntityLoader": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSetGenericErrorFunc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSetListDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSetNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSetNsProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSetProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSetStructuredErrorFunc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSetTreeDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSetupParserForBuffer": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSkipBlankChars": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSkipBlankCharsPE": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSkipBlankCharsPEBalanced": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSnprintfElementContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSnprintfElements": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSplitQName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSplitQName2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSplitQName3": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSplitQName4": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSprintfElementContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStaticCopyNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStaticCopyNodeList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStopParser": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStrASPrintf": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStrEqual": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStrPrintf": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStrQEqual": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStrVASPrintf": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStrVPrintf": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStrcasecmp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStrcasestr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStrcat": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStrchr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStrcmp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStrdup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStreamCompAddStep": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStreamCompile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStreamCtxtAddState": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStreamPop": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStreamPush": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStreamPushAttr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStreamPushInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStreamPushNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStreamWantsAnyNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStringCurrentChar": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStringDecodeEntities": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStringGetNodeList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStringLenDecodeEntities": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStringLenGetNodeList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStrlen": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStrncasecmp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStrncat": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStrncatNew": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStrncmp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStrndup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStrstr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlStrsub": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSubstituteEntitiesDefault": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSwitchEncoding": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSwitchEncodingName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSwitchInputEncoding": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSwitchInputEncodingName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlSwitchToEncoding": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextAddContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextConcat": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextMerge": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderAttributeCount": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderBaseUri": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderByteConsumed": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderCDataBlock": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderCharacters": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderClose": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderConstBaseUri": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderConstEncoding": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderConstLocalName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderConstName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderConstNamespaceUri": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderConstPrefix": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderConstString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderConstValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderConstXmlLang": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderConstXmlVersion": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderCurrentDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderCurrentNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderDepth": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderDoExpand": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderDumpCopy": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderEndElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderEndElementNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderEntPop": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderEntPush": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderErrMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderExpand": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderFreeDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderFreeNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderFreeNodeList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderFreeProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderFreePropList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderGetAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderGetAttributeNo": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderGetAttributeNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderGetErrorHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderGetLastError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderGetParserColumnNumber": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderGetParserLineNumber": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderGetParserProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderGetRemainder": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderGetSuccessor": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderHasAttributes": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderHasValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderIsDefault": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderIsEmptyElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderIsNamespaceDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderIsValid": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderLocalName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderLocator": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderLocatorBaseURI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderLocatorLineNumber": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderLookupNamespace": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderMoveToAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderMoveToAttributeNo": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderMoveToAttributeNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderMoveToElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderMoveToFirstAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderMoveToNextAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderNamespaceUri": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderNext": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderNextSibling": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderNextTree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderNodeType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderNormalization": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderPrefix": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderPreserve": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderPreservePattern": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderPushData": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderQuoteChar": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderRead": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderReadAttributeValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderReadInnerXml": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderReadOuterXml": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderReadState": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderReadString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderReadTree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderRelaxNGSetSchema": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderRelaxNGValidate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderRelaxNGValidateCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderRelaxNGValidateInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderSchemaValidate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderSchemaValidateCtxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderSchemaValidateInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderSetErrorHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderSetMaxAmplification": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderSetParserProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderSetResourceLoader": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderSetSchema": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderSetStructuredErrorHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderSetup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderStandalone": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderStartElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderStartElementNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderStructuredRelay": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderValidateCData": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderValidateEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderValidatePop": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderValidatePush": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextReaderXmlLang": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextSetContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterClose": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterCloseDocCallback": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterEndAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterEndCDATA": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterEndComment": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterEndDTD": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterEndDTDAttlist": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterEndDTDElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterEndDTDEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterEndDocument": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterEndElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterEndPI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterFlush": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterFullEndElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterHandleStateDependencies": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterOutputNSDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterSetIndent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterSetIndentString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterSetQuoteChar": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterStartAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterStartAttributeNS": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterStartCDATA": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterStartComment": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterStartDTD": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterStartDTDAttlist": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterStartDTDElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterStartDTDEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterStartDocument": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterStartDocumentCallback": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterStartElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterStartElementNS": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterStartPI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterVSprintf": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteAttributeNS": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteBase64": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteBinHex": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteCDATA": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteComment": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteDTD": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteDTDAttlist": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteDTDElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteDTDEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteDTDExternalEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteDTDExternalEntityContents": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteDTDInternalEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteDTDNotation": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteDocCallback": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteElementNS": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteFormatAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteFormatAttributeNS": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteFormatCDATA": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteFormatComment": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteFormatDTD": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteFormatDTDAttlist": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteFormatDTDElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteFormatDTDInternalEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteFormatElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteFormatElementNS": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteFormatPI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteFormatRaw": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteFormatString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteIndent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWritePI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteRaw": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteRawLen": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteVFormatAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteVFormatAttributeNS": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteVFormatCDATA": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteVFormatComment": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteVFormatDTD": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteVFormatDTDAttlist": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteVFormatDTDElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteVFormatDTDInternalEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteVFormatElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteVFormatElementNS": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteVFormatPI": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteVFormatRaw": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTextWriterWriteVFormatString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlThrDefDeregisterNodeDefault": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlThrDefDoValidityCheckingDefaultValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlThrDefGetWarningsDefaultValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlThrDefIndentTreeOutput": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlThrDefKeepBlanksDefaultValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlThrDefLineNumbersDefaultValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlThrDefLoadExtDtdDefaultValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlThrDefOutputBufferCreateFilenameDefault": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlThrDefParserInputBufferCreateFilenameDefault": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlThrDefPedanticParserDefaultValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlThrDefRegisterNodeDefault": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlThrDefSaveNoEmptyTags": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlThrDefSetGenericErrorFunc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlThrDefSetStructuredErrorFunc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlThrDefSubstituteEntitiesDefaultValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlThrDefTreeIndentString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTreeEnsureXMLDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlTreeNSListLookupByPrefix": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlUCSIsBlock": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlURIEscape": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlURIEscapeStr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlURIUnescapeString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlUTF8Charcmp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlUTF8MultibyteLen": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlUTF8Size": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlUTF8Strlen": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlUTF8Strloc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlUTF8Strndup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlUTF8Strpos": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlUTF8Strsize": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlUTF8Strsub": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlUTF8ToIsolat1": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlUnicodeLookup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlUnlinkNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlUnlinkNodeInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlUnlockLibrary": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlUnsetNsProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlUnsetProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlVErrMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlVFormatLegacyError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlVPrintErrorMessage": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlVRaiseError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlVSetError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlVUpdateError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidBuildAContentModel": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidBuildContentModel": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidCtxtNormalizeAttributeValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidGetElemDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidGetPotentialChildren": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidGetValidElements": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidNormalizeAttributeValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidNormalizeString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateAttributeCallback": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateAttributeDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateAttributeIdCallback": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateAttributeValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateAttributeValue2": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateAttributeValueInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateCheckMixed": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateCheckRefCallback": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateDocument": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateDocumentFinal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateDocumentInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateDtd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateDtdFinal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateElementContent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateElementDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateNCName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateNMToken": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateNameValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateNameValueInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateNamesValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateNamesValueInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateNmtokenValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateNmtokenValueInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateNmtokensValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateNmtokensValueInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateNotationCallback": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateNotationDecl": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateNotationUse": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateOneAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateOneCdataElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateOneElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateOneNamespace": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidatePopElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidatePushCData": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidatePushElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateQName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidateRoot": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlValidityError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlWalkRemoveRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlWalkValidateList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlWarnMsg": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlWarningMsg": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlWriterErrMsg": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlWriterErrMsgInt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeAddNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeBaseFixup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeCopyNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeCopyXPointer": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeDoProcess": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeDoProcessRoot": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeErrMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeExpandNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeFreeContext": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeFreeRef": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeGetLastError": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeGetProp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeIncludeNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeLoadDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeLoadFallback": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeLoadNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeLoadTxt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeMergeEntities": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeMergeEntity": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeNewContext": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeParseFile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeProcess": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeProcessFlags": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeProcessFlagsData": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeProcessNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeProcessTree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeProcessTreeFlags": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeProcessTreeFlagsData": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeRecurseDoc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeSetErrorHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeSetFlags": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeSetResourceLoader": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeSetStreamingMode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXIncludeTestNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathAddValues": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathBooleanFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCacheFreeObjectList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCacheNewBoolean": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCacheNewCString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCacheNewFloat": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCacheNewNodeSet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCacheNewString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCacheObjectCopy": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCacheWrapNodeSet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCacheWrapString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCastBooleanToNumber": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCastBooleanToString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCastNodeSetToBoolean": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCastNodeSetToNumber": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCastNodeSetToString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCastNodeToNumber": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCastNodeToString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCastNumberToBoolean": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCastNumberToString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCastStringToBoolean": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCastStringToNumber": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCastToBoolean": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCastToNumber": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCastToNumberInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCastToString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCeilingFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCheckOpLimit": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCmpNodes": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCmpNodesExt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompAdditiveExpr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompAndExpr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompEqualityExpr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompExprAdd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompFilterExpr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompFunctionCall": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompLiteral": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompLocationPath": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompMultiplicativeExpr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompNodeTest": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompNumber": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompOpEval": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompOpEvalFilterFirst": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompOpEvalFirst": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompOpEvalLast": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompOpEvalPredicate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompOpEvalToBoolean": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompParserContext": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompPathExpr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompPredicate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompPrimaryExpr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompRelationalExpr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompRelativeLocationPath": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompStep": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompUnaryExpr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompUnionExpr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompVariableReference": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompareNodeSetFloat": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompareNodeSetString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompareNodeSetValue": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompareNodeSets": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompareValues": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompileExpr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompiledEval": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompiledEvalInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCompiledEvalToBoolean": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathConcatFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathContainsFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathContextSetCache": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathConvertBoolean": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathConvertNumber": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathConvertString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCountFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathCtxtCompile": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathDebugDumpCompExpr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathDebugDumpNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathDebugDumpNodeList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathDebugDumpNodeSet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathDebugDumpObject": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathDebugDumpStepOp": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathDebugDumpValueTree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathDifference": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathDistinct": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathDistinctSorted": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathDivValues": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathEqualNodeSetFloat": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathEqualNodeSetString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathEqualNodeSets": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathEqualValues": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathEqualValuesCommon": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathErrFmt": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathErrMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathEval": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathEvalExpr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathEvalExpression": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathEvalPredicate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathEvaluatePredicateResult": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathFalseFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathFloorFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathFormatNumber": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathFreeCache": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathFreeCompExpr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathFreeContext": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathFreeNodeSet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathFreeNodeSetList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathFreeObject": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathFreeObjectEntry": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathFreeParserContext": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathFunctionLookup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathFunctionLookupNS": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathGetElementsByIds": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathHasSameNodes": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathIdFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathInit": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathIntersection": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathIsAncestor": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathIsAxisName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathIsInf": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathIsNaN": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathIsNodeType": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathIsPositionalPredicate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathLangFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathLastFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathLeading": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathLeadingSorted": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathLocalNameFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathModValues": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathMultValues": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNameFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNamespaceURIFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNewBoolean": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNewCString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNewCache": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNewCompExpr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNewContext": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNewFloat": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNewNodeSet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNewNodeSetList": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNewParserContext": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNewString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNewValueTree": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNextAncestor": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNextAncestorOrSelf": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNextAttribute": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNextChild": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNextChildElement": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNextDescendant": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNextDescendantOrSelf": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNextFollowing": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNextFollowingSibling": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNextNamespace": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNextParent": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNextPreceding": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNextPrecedingInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNextPrecedingSibling": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNextSelf": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeCollectAndTest": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeEval": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeLeading": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeLeadingSorted": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeSetAdd": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeSetAddNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeSetAddUnique": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeSetClear": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeSetClearFromPos": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeSetContains": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeSetCreate": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeSetDel": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeSetDupNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeSetFilter": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeSetFreeNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeSetGrow": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeSetKeepLast": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeSetMerge": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeSetMergeAndClear": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeSetMergeAndClearNoDupls": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeSetRemove": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeSetSort": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeToNumberInternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeTrailing": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeTrailingSorted": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNodeValHash": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNormalizeFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNotEqualValues": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNotFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNsLookup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathNumberFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathObjectCopy": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathOptimizeExpression": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathOrderDocElems": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathPErrMemory": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathParseLiteral": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathParseNCName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathParseName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathParseQName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathPopBoolean": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathPopExternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathPopNodeSet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathPopNumber": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathPopString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathPositionFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathRegisterAllFunctions": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathRegisterFunc": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathRegisterFuncLookup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathRegisterFuncNS": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathRegisterNs": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathRegisterVariable": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathRegisterVariableLookup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathRegisterVariableNS": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathRegisteredFuncsCleanup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathRegisteredNsCleanup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathRegisteredVariablesCleanup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathReleaseObject": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathRoot": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathRoundFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathRunEval": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathSFComputeHash": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathScanName": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathSetContextNode": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathSetErrorHandler": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathStartsWithFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathStringEvalNumber": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathStringFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathStringHash": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathStringLengthFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathSubValues": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathSubstringAfterFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathSubstringBeforeFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathSubstringFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathSumFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathTrailing": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathTrailingSorted": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathTranslateFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathTrueFunction": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathValueFlipSign": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathValuePop": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathValuePush": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathVariableLookup": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathVariableLookupNS": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathWrapCString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathWrapExternal": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathWrapNodeSet": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPathWrapString": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPatherror": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPtrErr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPtrEval": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPtrEvalChildSeq": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPtrEvalFullXPtr": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPtrEvalXPointer": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPtrEvalXPtrPart": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPtrGetChildNo": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPtrGetNthChild": {
+   "renamed": {},
+   "left": []
+  },
+  "xmlXPtrNewContext": {
+   "renamed": {},
+   "left": []
+  },
+  "xoroshiro64ss": {
+   "renamed": {},
+   "left": []
+  }
+ }
+}
