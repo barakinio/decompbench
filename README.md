@@ -2,9 +2,9 @@
 
 How much of a C program can a model recover from a decompiler listing? Give it a frozen prompt, collect one C file and compare the result with the original source. **We rank models by structural similarity and report behavioral tests separately.**
 
-**TL;DR:** Gemini 4 Neon (76.4%) and Claude Opus 5.6 (76.3%) are tied. GPT-6.2 Sol trails at 67.3%. An average wrong program scores 42.0%, so these are not percentages of code recovered. Of 900 answers, 896 passed every behavioral test.
+**TL;DR:** Gemini and Opus tie for first, Sol trails, and almost every answer worked.
 
-![Mean structural similarity. Gemini 4 Neon 76.4%, Claude Opus 5.6 76.3%, GPT-6.2 Sol 67.3%, raw IDA output 40.6%, raw Ghidra output 34.7%, average wrong program 42.0%.](figures/scores.svg)
+![DecompBench scores](figures/scores.svg)
 
 [See an exact prompt](prompts/p00_calib/B0/ida.md) · [Browse the task list](tasks.json) · [Inspect the grades](results/attempts.json) · [Compare programs](figures/programs.svg)
 
