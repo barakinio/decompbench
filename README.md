@@ -2,7 +2,7 @@
 
 How much of a C program can a model recover from a decompiler listing? Give it a frozen prompt, collect one C file and compare the result with the original source. **We rank models by structural similarity and report behavioral tests separately.**
 
-**TL;DR:** Gemini and Opus tie for first, Sol trails, and almost every answer worked.
+**TL;DR:** Gemini and Opus tie for first, and Sol trails.
 
 ![DecompBench scores](figures/scores.svg)
 
