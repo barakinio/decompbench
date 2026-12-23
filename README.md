@@ -1,198 +1,142 @@
-# Decompilation benchmark
+# DecompBench v2
 
-How close does decompiler output come to the original C, and how much do AI models
-improve it? Each function is swapped back into its own project, rebuilt, and run against
-the project's tests. Every binary under test is open-source code compiled here.
+How much of a C program can a model recover from a decompiler listing? Give it a frozen prompt, collect one C file and compare the result with the original source. **We rank models by structural similarity and report behavioral tests separately.**
 
-## Whole-program reconstruction
+[See an exact prompt](prompts/p00_calib/B0/ida.md) · [Browse the task list](tasks.json) · [Inspect the grades](results/attempts.json) · [Compare programs](figures/programs.svg)
 
-The [whole-program benchmark](whole-program/README.md) asks models to reconstruct ten complete Windows programs from IDA and Ghidra output. [Read the writeup](whole-program/ARTICLE.md) or [run the frozen prompts](whole-program/README.md#try-one-prompt) without installing either decompiler.
+| System | IDA input | Ghidra input | All tests passed |
+|---|---:|---:|---:|
+| Application-only listing | 40.45% | 34.62% | No standalone builds |
+| GPT-6.2 Sol | 65.15% | 64.81% | 298/300 |
+| Gemini 4 Neon | 73.18% | 73.20% | Incomplete run |
+| Claude Opus 5.6 | 75.72% | 75.84% | 300/300 |
 
-## Windows (main benchmark)
+The percentages show mean structural similarity. Each model supplied three answers for every combination of 10 programs, 5 builds and 2 decompilers. All 900 answers have structural scores. We stopped the Gemini behavioral run after 204 submissions and excluded its partial results. The repository ships the inputs as text. You can use it without IDA, Ghidra, an API key or the original executables.
 
-PE DLLs built from source with MSVC 19.44.35230 and clang-cl 23.1.7 (Windows SDK
-10.0.26100), in five configs: `msvc-Od`, `msvc-O1`, `msvc-O2`, `clangcl-Od`,
-`clangcl-O2`. The answer key comes from the PDB (addresses) and clang's AST (exact source
-ranges). The decompilers only ever see the stripped DLL.
+DeepSeek V4.1 Flash 1214 Free generated the ten reference programs. Shared coding conventions can influence the scores, especially for related models. The [loop-style check](results/loop-style.json) records how scores changed when we moved loop variable declarations in copies of the code. Official scores use the original submissions.
 
-Projects: zlib (commit a28e8d5), Lua 5.5.1 (7579fc9), libxml2 2.15.4 (9649899).
-Decompilers: Ghidra 12.2 headless (default analysis, PDB analyzers off) and angr 10.0.8.
+Sol used Codex CLI, Opus used Claude Code subagents, and the Gemini return reports Bucks subagents running `gemini-4-neon`. The Gemini prompt and answer digests checked out. The return did not include solver transcripts.
 
-### Controls and decompiler results (tests pass)
+## Check the results offline
 
-"Names" is the second column of plan section 2.8: address names (`FUN_…`, `sub_…`) are
-renamed to the answer key's names inside the harness before the swap. Normalising the
-original changes nothing in any config.
+Use Python 3.13 in a fresh virtual environment. Run commands from this directory. The first command uses only the standard library. Installing the pinned parser packages requires a package index or local wheels.
 
-| Project | Config | Functions | Original passes | Reached by tests | Ghidra raw | Ghidra names | angr raw | angr names |
-|---|---|---|---|---|---|---|---|---|
-| zlib | msvc-Od | 164 | 164 | 114 | 15 | 58 | 22 | 87 |
-| zlib | msvc-O1 | 149 | 149 | 105 | 5 | 40 | 7 | 23 |
-| zlib | msvc-O2 | 147 | 147 | 103 | 15 | 41 | 22 | 40 |
-| zlib | clangcl-Od | 164 | 164 | 114 | 2 | 6 | 2 | 6 |
-| zlib | clangcl-O2 | 132 | 132 | 89 | 1 | 1 | 1 | 1 |
-| Lua | msvc-Od | 1129 | 1129 | 1085 | 14 | 338 | 27 | 550 |
-| Lua | msvc-O1 | 832 | 832 | 799 | 20 | 272 | 12 | 74 |
-| Lua | msvc-O2 | 774 | 774 | 742 | 18 | 191 | 11 | 62 |
-| Lua | clangcl-Od | 1129 | 1129 | 1085 | 0 | 18 | 0 | 22 |
-| Lua | clangcl-O2 | 667 | 667 | 638 | 0 | 1 | 0 | 0 |
-| libxml2 | msvc-Od | 2771 | 2771 | 2514 | 177 | 626 | 245 | 964 |
-| libxml2 | msvc-O1 | 2515 | 2515 | 2274 | 160 | 495 | 162 | 378 |
-| libxml2 | msvc-O2 | 2345 | 2345 | 2148 | 151 | 418 | 169 | 338 |
-| libxml2 | clangcl-Od | 2771 | 2771 | 2514 | 13 | 41 | 14 | 49 |
-| libxml2 | clangcl-O2 | 2208 | 2208 | 2048 | 12 | 18 | 13 | 18 |
-
-"Reached by tests": the original with `__debugbreak()` at entry makes the tests fail.
-libxml2's `DllMain` traps in the loader and is counted as reached.
-
-Reading the table:
-- MSVC accepts calls to undeclared functions, so raw output often compiles and then fails
-  at link time on `FUN_…` names; renaming fixes that. clang-cl rejects such code at
-  compile time, so little gets that far.
-- Renaming can also lower compiles: under its real name a candidate is checked against
-  the project's prototype ("conflicting types").
-- angr finds no function at 1–3% of -O1/-O2 addresses; the Ghidra export creates one
-  there, the angr export reports a failure.
-
-### Model rewrite pilot (msvc-O2 and clangcl-O2, 100 functions per project)
-
-One seeded sample (seed 1) of Ghidra output per project and config, in two conditions:
-**named** (real function names) and **blind** (neutral `func_NNN` ids, shuffled; calls
-to other exported functions still carry real names, so blind is only partly blind).
-Overlap with the original (6-gram share, longest shared token run) is the memorisation
-check; Ghidra's own output scores a median longest run of 4 tokens.
-
-Opus 5.5 as Claude Code subagents (25 functions each, compile-and-link check, at most 3
-per function), tests pass / median structure similarity / median 6-gram overlap:
-
-| Project, config | Ghidra | Named | Blind |
-|---|---|---|---|
-| zlib msvc-O2 | 12 / 0.29 | 98 / 0.967 / 0.92 | 100 / 0.960 / 0.92 |
-| zlib clangcl-O2 | 0 / 0.30 | 100 / 0.982 / 0.94 | 99 / 0.970 / 0.92 |
-| Lua msvc-O2 | 2 / 0.33 | 99 / 1.0 / 1.0 | 98 / 1.0 / 1.0 |
-| Lua clangcl-O2 | 0 / 0.28 | 99 / 1.0 / 1.0 | 99 / 0.99 / 0.99 |
-| libxml2 msvc-O2 | 11 / 0.33 | 100 / 0.981 / 0.91 | 100 / 0.943 / 0.78 |
-| libxml2 clangcl-O2 | 0 / 0.29 | 100 / 0.970 / 0.89 | 94 / 0.919 / 0.81 |
-
-GPT-6.2 Instant in ChatGPT (Temporary Chat, searches off, one reply per prompt, no
-compiler feedback), msvc-O2 only:
-
-| Project | Named | Blind |
-|---|---|---|
-| zlib | 87 / 0.857 / 0.68 | 76 / 0.824 / 0.63 |
-| Lua | 87 / 0.869 / 0.78 | 73 / 0.747 / 0.56 |
-| libxml2 | 68 / 0.741 / 0.39 | 41 / 0.671 / 0.23 |
-
-The two runs differ in more than the model (an agent with a compile check against
-single chat replies), so they are not a head-to-head comparison. Cost per run (tokens,
-seconds) is in `results/win/<project>/<config>/cost-<label>.json`; chat token counts are
-estimates (characters / 4). Opus rewrites reproduce much of the public source verbatim,
-with or without names.
-
-### Reproduce (per project and config)
-
-```
-python windows/fetch.py <project>
-python windows/build.py <project> <config>
-python windows/funcmap_pdb.py <project> <config>
-python windows/strip_pe.py <project> <config>
-python windows/swap_eval_win.py <project> <config> original --jobs 8
-python windows/swap_eval_win.py <project> <config> trap --jobs 8
-python windows/decompile_ghidra.py <project> <config>
-.venv\Scripts\python windows\decompile_angr_win.py <project> <config> --jobs 4
-python windows/swap_eval_win.py <project> <config> ghidra work/win/<project>/<config>/dec-ghidra.json
-.venv\Scripts\python windows\normalise_names.py <project> <config> ghidra work/win/<project>/<config>/dec-ghidra.json
-python windows/swap_eval_win.py <project> <config> ghidra-norm work/win/<project>/<config>/cand-ghidra-norm.json
+```sh
+python report.py
+python -m pip install -r requirements.txt
+python bench.py verify --baselines
+python test_bench.py
 ```
 
-Model runs: `windows/model_task.py make` writes agent task folders or chat prompts,
-`model_task.py collect` gathers the code and cost, `windows/audit_agent.py` reads an
-agent transcript for tokens, time and any access outside its folder. The plan and its
-decisions are in `docs/WINDOWS_PLAN.md`.
+`report.py` rebuilds the comparisons from numeric grades. Add `--figure` to regenerate the per-program chart. `verify` checks file digests, compares each reference with itself and loads the test corpora. With `--baselines` it also scores the 100 filtered listings and checks all five components. These commands never compile or execute submitted C.
 
-## Linux pilot on zlib (reference implementation)
+The release includes hashes of the historical candidate files and their grades. It omits model answers, conversations and binaries. You can recompute aggregates and regrade the raw baselines. Independently regrading the 900 historical model answers would require those source files.
 
-This is a harness check, not a result to publish. It shows the pipeline works end to end
-before porting it to Windows (MSVC, PDB, IDA, Ghidra). angr stands in for the decompiler
-here, because Ghidra's release and MSVC aren't available in this workspace.
+## Try one prompt
 
-Run on 2026-12-06 · zlib commit a28e8d5 · clang 18.1.3 · angr 10.0.8 · x86-64 Linux
+Export a clean folder containing only the selected prompt, its hash, the runner and optional API adapters.
 
-### Pipeline
-
-| Step | Script | What it does |
-| --- | --- | --- |
-| Build | `scripts/zlib_build.sh` | Builds libz.so and the test drivers at a given -O level |
-| Tests | `scripts/zlib_test.sh` | example, infcover, and minigzip round trips on seeded data |
-| Answer key | `scripts/funcmap.py`, `scripts/srcfuncs.py` | Debug info gives each function's address; clang's AST gives its exact source range |
-| Decompile | `scripts/decompile_angr.py` | Stand-in decompiler on the stripped binary |
-| Tiers 1 and 2 | `scripts/swap_eval.py` | Swap one function into the source, rebuild, relink, run the tests |
-| Tier 3 | `scripts/structure.py` | Shape similarity of tree-sitter node sequences, plus counts |
-
-### Harness checks (all pass)
-
-| Check | O0 | O2 |
-| --- | --- | --- |
-| Source functions matched to the binary | 163 of 163 | 120 of 163 (43 inlined away) |
-| Original code swapped back in passes the tests | 163 of 163 | 120 of 120 |
-| Trap at entry makes the tests fail (= tests reach it) | 114 of 163 | 81 of 120 |
-| Structure similarity of the original against itself | 1.000 | 1.000 |
-
-### Stand-in decompiler results
-
-| Tier | O0 | O2 |
-| --- | --- | --- |
-| 1. Compiles in the project | 6 of 163 | 7 of 120 |
-| 1. Compiles and links | 1 of 163 | 1 of 120 |
-| 2. Tests still pass | 1 of 163 | 1 of 120 |
-| 3. Median structure similarity | 0.384 | 0.262 |
-| 3. gotos (source / output) | 25 / 93 | 25 / 309 |
-| 3. casts (source / output) | 520 / 1,536 | 447 / 3,107 |
-| 3. non-blank lines (source / output) | 7,101 / 13,317 | 6,032 / 17,512 |
-
-Main compile failure: the decompiled signature conflicts with the project's header
-(87 of 157 failures at O0). This is the gap the model-rewrite track measures.
-
-### Reproduce
-
-```
-bash scripts/zlib_build.sh third_party/zlib work/base-O0 O0
-python3 scripts/funcmap.py work/base-O0/libz.so third_party/zlib work/funcmap-O0.json
-llvm-strip --strip-all -o work/base-O0/libz.stripped.so work/base-O0/libz.so
-python3 scripts/decompile_angr.py work/base-O0/libz.stripped.so work/funcmap-O0.json work/dec-angr-O0.json 90
-python3 scripts/swap_eval.py O0 work/funcmap-O0.json original
-python3 scripts/swap_eval.py O0 work/funcmap-O0.json trap
-python3 scripts/swap_eval.py O0 work/funcmap-O0.json angr work/dec-angr-O0.json
-python3 scripts/structure.py O0 work/funcmap-O0.json angr work/dec-angr-O0.json
+```sh
+python bench.py export solver --task p00_calib/B0/ida
 ```
 
-### Model rewrite track
+Give the model the contents of `solver/prompts/p00_calib/B0/ida.md` in a fresh context. Save its entire response as `solver/answers/p00_calib/B0/ida/rep0.md`, creating the directories as needed. A plain `rep0.c` is also accepted. Keep just one of the two files. Then run
 
-Two ways to run the same models, kept as separate results:
-
-- **API runs** (`scripts/refine.py`): a fixed prompt, one function per call, optional
-  compiler feedback. Keys come only from `ANTHROPIC_API_KEY`, `OPENAI_API_KEY` and
-  `GEMINI_API_KEY`. Every prompt and reply is logged under `logs/`.
-- **Coding-agent runs** (Claude Code, Codex, Gemini CLI): each agent gets an identical
-  task folder with the decompiled functions, `TASK.md` and a `./check` command that
-  compiles a rewrite inside the project and prints only error lines (no source quoted, no
-  file names, no test results).
-
-```
-# make one task folder per agent, from the same decompiler output
-python3 scripts/make_agent_task.py O2 work/funcmap-O2.json work/dec-angr-O2.json agents/claude-O2
-# ... run the agent inside agents/claude-O2 ...
-python3 scripts/collect_agent.py agents/claude-O2 work/cand-claude-O2.json
-python3 scripts/swap_eval.py O2 work/funcmap-O2.json claude work/cand-claude-O2.json
-python3 scripts/structure.py O2 work/funcmap-O2.json claude work/cand-claude-O2.json
+```sh
+python bench.py score solver/answers --task p00_calib/B0/ida --repeat 1 --model trial --out scores-trial.json
 ```
 
-Agents can still read the source on disk if they ignore the rules, so run them where
-`third_party/` isn't readable from the task folder, and keep each agent's transcript.
+You’ll get a structural similarity score, its components and a candidate hash. The JSON field for structural similarity is `L5`. Behavior is recorded as `null` when unreported. The scorer takes the longest C-labelled fence, then the longest other fence, then recognizable raw C. An empty answer or refusal earns zero. A missing or duplicate answer stops scoring. A partial run is labelled as such.
 
-### Not done yet
+## Run a model across the suite
 
-- IDA Free via MCP: waiting for permission from Hex-Rays.
-- Tier 4 (types and names against the debug info) and tier 5 (readability judge).
-- Linux regression check of the shared scripts in WSL (needs clang, lld, llvm there).
-- Model runs beyond the 100-function pilot.
+Use a **new export directory for each model and configuration**. The reference source and expected outputs are public. Keep them out of the solver’s environment. Copy the exported directory to an isolated workspace with no access to this checkout. A working directory alone provides no access control.
+
+```sh
+python bench.py export solver-full
+```
+
+The runner starts a fresh process for each attempt. It sends the exact prompt as UTF-8 on stdin and saves UTF-8 stdout as the answer. **A default run makes 300 calls.** Check cost and context limits with a single exported task first.
+
+### Use an included API adapter
+
+Inside the one-task export, choose one command below. Replace `MODEL_ID` with your provider's identifier. Only commands using `--send` contact an API. Set the corresponding environment variable in the solver environment. Keep credentials out of the command line and files.
+
+| Adapter | Environment variable |
+|---|---|
+| Gemini | `GEMINI_API_KEY` |
+| Anthropic | `ANTHROPIC_API_KEY` |
+| OpenAI-compatible chat completions | `DECOMPBENCH_API_KEY`, optional for a local server |
+
+```sh
+python run.py --repeat 1 -- python api.py gemini MODEL_ID --send
+python run.py --repeat 1 -- python api.py anthropic MODEL_ID --send
+python run.py --repeat 1 -- python api.py openai MODEL_ID --base-url http://localhost:8000/v1 --send
+```
+
+The OpenAI-compatible adapter sends the configured key to the specified base URL. Use a trusted endpoint and its own key. To inspect a request offline, pipe the prompt directly into `python api.py gemini MODEL_ID --preview`. Keep preview output out of the answer directory. These adapters request 16,384 output tokens and leave sampling at provider defaults. They are tested against offline fixtures. Model support and output limits can vary. For the full run, use a fresh full export and omit `--repeat 1`.
+
+### Use a custom command
+
+Send logs to stderr. Use a nonzero exit for transport failures. A successful but empty response is an attempt. For example, inside the exported directory, if your adapter is a Python script named `my_model.py`, run
+
+```sh
+python run.py -- python my_model.py
+```
+
+Your adapter should send one user message containing the full prompt, with no added hints, tools, retrieval, test feedback or prior conversation. Configure the intended model explicitly. The prompt requests a limit of 16,384 output tokens. Record whether your provider enforces it.
+
+### Collect and compare
+
+Repeating the same command resumes at the first missing answer. It checks input hashes and skips files already saved. Keep failed model answers. Retry only transport failures.
+
+Manual collection and other runners work too. Use `answers/<program>/<build>/<decompiler>/rep{0,1,2}.md`. Copy only the answers back to the evaluator, then run
+
+```sh
+python bench.py score answers --model my-model --out scores.json
+python report.py --add scores.json
+```
+
+The comparison requires 300 answers and a unique model label. It reports track means, matched comparisons against Sol, component differences and a program-level bootstrap interval. Keep the entire run together. When sharing scores, include the model ID, date, interface, effort, sampling and output settings, hashes from `tasks.json`, tooling access, interruptions and any deviations. A public corpus can be memorized. Disclose prior access or tuning.
+
+## Optional Windows behavior tests
+
+**The behavior command compiles and executes arbitrary model output. It provides no sandbox.** Only run it inside a disposable Windows x64 VM with the network disabled, no secrets or shared host folders and appropriate resource limits. Prepare Python, dependencies and MSVC before disconnecting. Use a separate VM from the one holding model credentials. Treat the compiler and generated programs as untrusted. For hostile submissions, isolate attempts from one another and protect the grading data.
+
+Set `DECOMPBENCH_VCVARS` to the full path to your MSVC `vcvars64.bat`. In PowerShell inside that VM, use your actual installation path and run
+
+```powershell
+$env:DECOMPBENCH_VCVARS = 'C:\path\to\VC\Auxiliary\Build\vcvars64.bat'
+python bench.py behavior answers --model my-model --execute-in-vm --out scores-behavior.json
+```
+
+Try `--task p00_calib/B0/ida --repeat 1` first with a different output filename. A full run starts more than three million processes. It writes a partial checkpoint after each attempt. The opt-in flag confirms your setup and does not create a VM.
+
+- **L0** compiles one C11 translation unit with MSVC x64 and `/MD`. **L1** links it and checks startup with empty input. Failure leaves subsequent rates unobserved.
+- **L2** compares stdout bytes and exit codes on the program’s curated cases. The ten programs have 439 in total.
+- **L3** does the same for 10,000 fixed seed-1 inputs per program, using cached outputs from the unoptimized reference build. Cases can repeat. All attempts reuse the same corpus.
+- **L4** repeats a selected subset of L2 and L3, including errors and large or short cases. It adds no independent coverage.
+
+Each observed level is stored as `[passed, total]`. A perfect submission passes both gates and every checked case. Timeouts and crashes count against it. Tests cannot establish equivalence on unseen inputs. Compiler and execution environments can affect behavior.
+
+## What the score measures
+
+[The implementation](harness/structure_v2.py) uses Tree-sitter C to compare feature counts. Multiset Dice overlap is twice the number of shared occurrences divided by the combined count. Two empty sets score one. A submission with no parsed functions scores zero. Syntax and types also reuse parts of the [function alignment and type analysis](harness/structural.py).
+
+| Structural similarity component | Weight | Evidence |
+|---|---:|---|
+| Syntax | 30% | Equal mix of program-wide tree shapes and similarity of aligned functions |
+| Control flow | 25% | Branch, loop and other graph edges and their neighborhoods |
+| Local data flow | 15% | Lexical definitions and uses within functions |
+| Types | 15% | 65% declaration and field shapes, 35% signature and type analysis |
+| Constants | 15% | Normalized literals and neighboring initializer values |
+
+The weighted sum is on a 0–1 scale. The report displays percentages. Names receive no direct weight. The scorer compares each answer with one reference implementation, even if the answer would fail to compile. Code style, optimization, dialect and parser errors affect the result.
+
+## Corpus and baselines
+
+The corpus consists of small Windows x64 programs built with MSVC 14.50. B0 uses `/Od`, B1 uses `/O2` with debug information and B2 uses `/O2` without it. B3 enables link-time optimization and folding. B4 adds hardening. Debug information was stripped from the decompilation inputs and PDBs were never loaded.
+
+The prompts include full listings from IDA Pro 9.5 with Hex-Rays or Ghidra 11.4.2, a CLI contract and selected binary context. The [baselines](baselines) use only application functions matched by entry address against private linker maps. Relinking was checked against each original code section. Of 410 mapped application addresses, IDA listings retained 387 and Ghidra retained 370. Missing entries were left missing. No source names were inserted. The raw listings use dialect-specific syntax. None compiled as standalone C.
+
+The benchmark starts at the frozen prompts. Regenerating binaries, decompiler exports or the private linker maps is outside this snapshot. The [results](results) include per-task baseline data, model grades and a diagnostic about loop style. The bootstrap resamples all ten programs with replacement 5,000 times using seed 1. Each sampled program retains its builds, decompilers and attempts.
