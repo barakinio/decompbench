@@ -1,0 +1,5 @@
+run end 0
+run end 1
+run end 2
+done end 2
+ticks 3

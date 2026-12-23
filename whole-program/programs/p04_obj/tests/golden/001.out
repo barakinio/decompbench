@@ -1,0 +1,16 @@
+new 0 accum
+new 1 offset
+new 2 mix
+new 3 mix
+0 accum refs=3
+1 offset refs=2
+2 mix refs=2
+3 mix refs=1
+release 0 freed=0 live=4
+stats live=4 slots=3
+release 1 freed=0 live=4
+stats live=4 slots=2
+release 2 freed=0 live=4
+stats live=4 slots=1
+release 3 freed=1 live=0
+stats live=0 slots=0

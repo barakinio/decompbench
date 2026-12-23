@@ -1,0 +1,2289 @@
+You are an expert reverse engineer and C programmer. You will be given decompiler pseudo-C for a Windows x86-64 PE program, a binary metadata context pack, and a minimal command-line I/O contract. Reconstruct the complete C source code of the program so that it behaves identically to the original binary.
+
+Rules:
+- Single-shot: you cannot execute code, inspect the binary, access files, or use tools. Work only from the supplied material.
+- Output the complete C source for one translation unit (a single `.c` file) that compiles cleanly as C11 with MSVC x64 (`cl /std:c11 /MD`) and links against the standard C runtime and Windows system libraries available in a default MSVC developer prompt.
+- Put `main` and every helper function, struct, constant, and table needed by the program in that one file. Do not output a build script, tests, or prose outside the code block.
+- Match observable behavior exactly: every byte written to stdout (including text-mode/CRLF vs binary-mode behavior), exit codes, argument handling, malformed-input handling, and edge cases.
+- The contract only gives the I/O shape and error exit codes. The algorithms, constants, tables, and error conditions must be recovered from the pseudo-C.
+- Decompiler artifacts such as `uVar1`, `FUN_140001000`, `undefined8`, `_QWORD`, and missing types are expected; infer real types and semantics from the code.
+- Keep the implementation deterministic and self-contained. Do not call external programs or read files other than stdin.
+- Output format: exactly one fenced code block containing C code, with no commentary before or after it. The response is capped at 16384 tokens; prioritize a complete, compiling program over explanations.
+
+
+# Target
+
+- Program: `p04_obj`
+- Variant: `B0`
+- Decompiler track: `ida`
+
+Reconstruct the original program as a single C11 source file. The full decompiler output, binary context, and CLI contract follow. Nothing has been truncated.
+
+---
+
+## Binary context
+
+# Binary context: p04_obj / B0
+
+## File
+- binary: `p04_obj.exe`
+- sha256: `65f8e83e02b33da6abb171cb00489f831d19c51a35c4c744b2b2abb2680aa825`
+- size: 22016 bytes
+- format: PE32+, machine=0x8664 (x86-64)
+- subsystem: 3 (console)
+- image base: 0x140000000
+- entry point: RVA 0x2940 (VA 0x140002940)
+- linker version: 14.50, OS version: 6.0
+- DllCharacteristics: 0x8160 (HIGH_ENTROPY_VA, DYNAMIC_BASE, NX_COMPAT, TERMINAL_SERVER_AWARE/CET_COMPAT)
+- debug directory in artifact: yes (not used, stripped before decompilation)
+- PDB file beside artifact: yes (never loaded)
+
+## Sections
+
+| name | VA | vsize | raw | entropy | characteristics |
+|---|---|---|---|---|---|
+| .text | 0x140001000 | 0x32DD | 0x3400 | 5.449 | CNT_CODE, MEM_EXECUTE, MEM_READ |
+| .rdata | 0x140005000 | 0x11A8 | 0x1200 | 3.990 | CNT_INITIALIZED_DATA, MEM_READ |
+| .data | 0x140007000 | 0x380 | 0x400 | 2.521 | CNT_INITIALIZED_DATA, MEM_READ, MEM_WRITE |
+| .pdata | 0x140008000 | 0x444 | 0x600 | 3.148 | CNT_INITIALIZED_DATA, MEM_READ |
+| .reloc | 0x140009000 | 0x2C | 0x200 | 0.652 | CNT_INITIALIZED_DATA, MEM_DISCARDABLE, MEM_READ |
+
+## Imports
+
+- **KERNEL32.dll** (8): `QueryPerformanceCounter`, `GetCurrentProcessId`, `GetCurrentThreadId`, `GetSystemTimeAsFileTime`, `InitializeSListHead`, `SetUnhandledExceptionFilter`, `GetStartupInfoW`, `GetModuleHandleW`
+- **VCRUNTIME140D.dll** (5): `__C_specific_handler`, `__std_type_info_destroy_list`, `__current_exception`, `__current_exception_context`, `memcpy`
+- **ucrtbased.dll** (37): `malloc`, `_errno`, `__acrt_iob_func`, `fread`, `puts`, `__stdio_common_vfprintf`, `realloc`, `strtoll`, `strcmp`, `strlen`, `_seh_filter_exe`, `free`, `__setusermatherr`, `_configure_narrow_argv`, `_initialize_narrow_environment`, `_get_initial_narrow_environment`, `_initterm`, `_initterm_e`, `exit`, `_exit`, `_set_fmode`, `__p___argc`, `__p___argv`, `_cexit`, `_c_exit`, `_register_thread_local_exe_atexit_callback`, `_configthreadlocale`, `_set_new_mode`, `__p__commode`, `_seh_filter_dll`, `_initialize_onexit_table`, `_register_onexit_function`, `_execute_onexit_table`, `_crt_atexit`, `_crt_at_quick_exit`, `terminate`, `_set_app_type`
+
+## Exports
+
+(none)
+
+## Load config / hardening
+
+- Load config directory: present (size 0x140)
+- Security cookie (/GS): present (VA 0x140007200)
+- CFG GuardFlags: 0x00000100 (CF_INSTRUMENTED)
+- CFG function table: absent
+- CFG check function pointer: present
+
+## TLS
+
+- TLS directory: absent
+
+## Resources
+
+(none)
+
+## Strings
+
+158 printable runs (ASCII or UTF-16LE, length >= 2), including repeated addresses and possible false positives.
+
+| VA | section | encoding | text |
+|---|---|---|---|
+| 0x140005020 | .rdata | ascii | `8^` |
+| 0x140005028 | .rdata | ascii | `N^` |
+| 0x140005030 | .rdata | ascii | `l^` |
+| 0x140005038 | .rdata | ascii | `~^` |
+| 0x140005078 | .rdata | ascii | `&_` |
+| 0x140005080 | .rdata | ascii | `0_` |
+| 0x140005088 | .rdata | ascii | `:_` |
+| 0x140005090 | .rdata | ascii | `L_` |
+| 0x140005098 | .rdata | ascii | `T_` |
+| 0x1400050A0 | .rdata | ascii | `\\_` |
+| 0x1400050A8 | .rdata | ascii | `v_` |
+| 0x1400050F8 | .rdata | ascii | `2\`` |
+| 0x140005100 | .rdata | ascii | `>\`` |
+| 0x140005108 | .rdata | ascii | `L\`` |
+| 0x140005110 | .rdata | ascii | `T\`` |
+| 0x140005118 | .rdata | ascii | `\\\`` |
+| 0x140005120 | .rdata | ascii | `j\`` |
+| 0x140005128 | .rdata | ascii | `x\`` |
+| 0x140005170 | .rdata | ascii | `,a` |
+| 0x140005178 | .rdata | ascii | `Ha` |
+| 0x140005180 | .rdata | ascii | `\`a` |
+| 0x140005188 | .rdata | ascii | `na` |
+| 0x1400051B8 | .rdata | ascii | `@B` |
+| 0x1400051C0 | .rdata | ascii | `\`B` |
+| 0x1400051C8 | .rdata | ascii | `\`B` |
+| 0x1400051D8 | .rdata | ascii | `#B` |
+| 0x140005208 | .rdata | ascii | `p&` |
+| 0x140005510 | .rdata | ascii | `HU` |
+| 0x140005534 | .rdata | ascii | `%=` |
+| 0x14000554C | .rdata | ascii | `00` |
+| 0x140005550 | .rdata | ascii | `\`@` |
+| 0x140005560 | .rdata | ascii | `pB` |
+| 0x1400059D4 | .rdata | ascii | `*(` |
+| 0x1400059D8 | .rdata | ascii | `pB` |
+| 0x1400059DC | .rdata | ascii | `*(` |
+| 0x140005BDC | .rdata | ascii | `0\\` |
+| 0x140005BF0 | .rdata | ascii | `x\\` |
+| 0x140005C00 | .rdata | ascii | `HP` |
+| 0x140005C14 | .rdata | ascii | `xP` |
+| 0x140005C50 | .rdata | ascii | `8^` |
+| 0x140005C58 | .rdata | ascii | `N^` |
+| 0x140005C60 | .rdata | ascii | `l^` |
+| 0x140005C68 | .rdata | ascii | `~^` |
+| 0x140005CA8 | .rdata | ascii | `&_` |
+| 0x140005CB0 | .rdata | ascii | `0_` |
+| 0x140005CB8 | .rdata | ascii | `:_` |
+| 0x140005CC0 | .rdata | ascii | `L_` |
+| 0x140005CC8 | .rdata | ascii | `T_` |
+| 0x140005CD0 | .rdata | ascii | `\\_` |
+| 0x140005CD8 | .rdata | ascii | `v_` |
+| 0x140005D28 | .rdata | ascii | `2\`` |
+| 0x140005D30 | .rdata | ascii | `>\`` |
+| 0x140005D38 | .rdata | ascii | `L\`` |
+| 0x140005D40 | .rdata | ascii | `T\`` |
+| 0x140005D48 | .rdata | ascii | `\\\`` |
+| 0x140005D50 | .rdata | ascii | `j\`` |
+| 0x140005D58 | .rdata | ascii | `x\`` |
+| 0x140005DA0 | .rdata | ascii | `,a` |
+| 0x140005DA8 | .rdata | ascii | `Ha` |
+| 0x140005DB0 | .rdata | ascii | `\`a` |
+| 0x140005DB8 | .rdata | ascii | `na` |
+| 0x140005DDA | .rdata | ascii | `QueryPerformanceCounter` |
+| 0x140005DF4 | .rdata | ascii | `GetCurrentProcessId` |
+| 0x140005E0A | .rdata | ascii | `GetCurrentThreadId` |
+| 0x140005E20 | .rdata | ascii | `GetSystemTimeAsFileTime` |
+| 0x140005E3A | .rdata | ascii | `InitializeSListHead` |
+| 0x140005E50 | .rdata | ascii | `SetUnhandledExceptionFilter` |
+| 0x140005E6E | .rdata | ascii | `GetStartupInfoW` |
+| 0x140005E80 | .rdata | ascii | `GetModuleHandleW` |
+| 0x140005E92 | .rdata | ascii | `KERNEL32.dll` |
+| 0x140005EA2 | .rdata | ascii | `__C_specific_handler` |
+| 0x140005EBA | .rdata | ascii | `__std_type_info_destroy_list` |
+| 0x140005EDA | .rdata | ascii | `__current_exception` |
+| 0x140005EF0 | .rdata | ascii | `__current_exception_context` |
+| 0x140005F0C | .rdata | ascii | `VCRUNTIME140D.dll` |
+| 0x140005F20 | .rdata | ascii | `free` |
+| 0x140005F28 | .rdata | ascii | `malloc` |
+| 0x140005F32 | .rdata | ascii | `_errno` |
+| 0x140005F3C | .rdata | ascii | `__acrt_iob_func` |
+| 0x140005F4E | .rdata | ascii | `fread` |
+| 0x140005F56 | .rdata | ascii | `puts` |
+| 0x140005F5E | .rdata | ascii | `__stdio_common_vfprintf` |
+| 0x140005F78 | .rdata | ascii | `realloc` |
+| 0x140005F82 | .rdata | ascii | `strtoll` |
+| 0x140005F8C | .rdata | ascii | `strcmp` |
+| 0x140005F96 | .rdata | ascii | `strlen` |
+| 0x140005FA0 | .rdata | ascii | `_seh_filter_exe` |
+| 0x140005FB2 | .rdata | ascii | `_set_app_type` |
+| 0x140005FBE | .rdata | utf16 | `e[` |
+| 0x140005FC2 | .rdata | ascii | `__setusermatherr` |
+| 0x140005FD6 | .rdata | ascii | `_configure_narrow_argv` |
+| 0x140005FF0 | .rdata | ascii | `_initialize_narrow_environment` |
+| 0x140006012 | .rdata | ascii | `_get_initial_narrow_environment` |
+| 0x140006034 | .rdata | ascii | `_initterm` |
+| 0x140006040 | .rdata | ascii | `_initterm_e` |
+| 0x14000604E | .rdata | ascii | `exit` |
+| 0x140006056 | .rdata | ascii | `_exit` |
+| 0x14000605E | .rdata | ascii | `_set_fmode` |
+| 0x14000606C | .rdata | ascii | `__p___argc` |
+| 0x14000607A | .rdata | ascii | `__p___argv` |
+| 0x140006088 | .rdata | ascii | `_cexit` |
+| 0x140006092 | .rdata | ascii | `_c_exit` |
+| 0x14000609C | .rdata | ascii | `_register_thread_local_exe_atexit_callback` |
+| 0x1400060CA | .rdata | ascii | `_configthreadlocale` |
+| 0x1400060E0 | .rdata | ascii | `_set_new_mode` |
+| 0x1400060EC | .rdata | utf16 | `eM` |
+| 0x1400060F0 | .rdata | ascii | `__p__commode` |
+| 0x140006100 | .rdata | ascii | `_seh_filter_dll` |
+| 0x140006112 | .rdata | ascii | `_initialize_onexit_table` |
+| 0x14000612E | .rdata | ascii | `_register_onexit_function` |
+| 0x14000614A | .rdata | ascii | `_execute_onexit_table` |
+| 0x140006162 | .rdata | ascii | `_crt_atexit` |
+| 0x140006170 | .rdata | ascii | `_crt_at_quick_exit` |
+| 0x140006186 | .rdata | ascii | `terminate` |
+| 0x140006190 | .rdata | ascii | `ucrtbased.dll` |
+| 0x14000619C | .rdata | utf16 | `l<` |
+| 0x1400061A0 | .rdata | ascii | `memcpy` |
+| 0x140007000 | .data | ascii | `scale` |
+| 0x140007008 | .data | ascii | `offset` |
+| 0x140007010 | .data | ascii | `accum` |
+| 0x140007018 | .data | ascii | `mix` |
+| 0x140007020 | .data | ascii | `ERR mem` |
+| 0x140007028 | .data | ascii | `new` |
+| 0x14000702C | .data | ascii | `mix` |
+| 0x140007030 | .data | ascii | `ERR cmd` |
+| 0x140007038 | .data | ascii | `scale` |
+| 0x140007040 | .data | ascii | `offset` |
+| 0x140007048 | .data | ascii | `ERR cmd` |
+| 0x140007050 | .data | ascii | `accum` |
+| 0x140007058 | .data | ascii | `ERR cmd` |
+| 0x140007060 | .data | ascii | `ERR cmd` |
+| 0x140007068 | .data | ascii | `ERR handle` |
+| 0x140007078 | .data | ascii | `ERR handle` |
+| 0x140007088 | .data | ascii | `ERR cmd` |
+| 0x140007090 | .data | ascii | `ERR mem` |
+| 0x140007098 | .data | ascii | `ERR mem` |
+| 0x1400070A0 | .data | ascii | `new %d %s` |
+| 0x1400070AC | .data | ascii | `step` |
+| 0x1400070B8 | .data | ascii | `ERR cmd` |
+| 0x1400070C0 | .data | ascii | `ERR handle` |
+| 0x1400070D0 | .data | ascii | `%lld step %lld` |
+| 0x1400070E0 | .data | ascii | `reset` |
+| 0x1400070E8 | .data | ascii | `ERR cmd` |
+| 0x1400070F0 | .data | ascii | `ERR handle` |
+| 0x140007100 | .data | ascii | `%lld reset` |
+| 0x14000710C | .data | ascii | `info` |
+| 0x140007118 | .data | ascii | `ERR cmd` |
+| 0x140007120 | .data | ascii | `ERR handle` |
+| 0x140007130 | .data | ascii | `%lld %s refs=%u` |
+| 0x140007148 | .data | ascii | `release` |
+| 0x140007150 | .data | ascii | `ERR cmd` |
+| 0x140007158 | .data | ascii | `ERR handle` |
+| 0x140007168 | .data | ascii | `release %lld freed=%d live=%u` |
+| 0x140007188 | .data | ascii | `stats` |
+| 0x140007190 | .data | ascii | `ERR cmd` |
+| 0x140007198 | .data | ascii | `stats live=%u slots=%d` |
+| 0x1400071B0 | .data | ascii | `ERR cmd` |
+| 0x140007241 | .data | ascii | `] ` |
+
+## Addressed data (hex, little endian)
+Initialized bytes only. Debug records are zeroed. Section tails beyond the initialized bytes are zero-filled.
+Rows show the starting VA, then up to 16 bytes. Numeric addresses match the pseudo-C.
+
+.rdata
+~~~
+140005000  d85d0000 00000000 f25d0000 00000000
+140005010  085e0000 00000000 1e5e0000 00000000
+140005020  385e0000 00000000 4e5e0000 00000000
+140005030  6c5e0000 00000000 7e5e0000 00000000
+140005040  00000000 00000000 a05e0000 00000000
+140005050  b85e0000 00000000 d85e0000 00000000
+140005060  ee5e0000 00000000 9e610000 00000000
+140005070  00000000 00000000 265f0000 00000000
+140005080  305f0000 00000000 3a5f0000 00000000
+140005090  4c5f0000 00000000 545f0000 00000000
+1400050A0  5c5f0000 00000000 765f0000 00000000
+1400050B0  805f0000 00000000 8a5f0000 00000000
+1400050C0  945f0000 00000000 9e5f0000 00000000
+1400050D0  1e5f0000 00000000 c05f0000 00000000
+1400050E0  d45f0000 00000000 ee5f0000 00000000
+1400050F0  10600000 00000000 32600000 00000000
+140005100  3e600000 00000000 4c600000 00000000
+140005110  54600000 00000000 5c600000 00000000
+140005120  6a600000 00000000 78600000 00000000
+140005130  86600000 00000000 90600000 00000000
+140005140  9a600000 00000000 c8600000 00000000
+140005150  de600000 00000000 ee600000 00000000
+140005160  fe600000 00000000 10610000 00000000
+140005170  2c610000 00000000 48610000 00000000
+140005180  60610000 00000000 6e610000 00000000
+140005190  84610000 00000000 b05f0000 00000000
+1400051A0  00000000 00000000 90350040 01000000
+1400051B0  90350040 01000000 40420040 01000000
+1400051C0  60420040 01000000 60420040 01000000
+1400051D0  00000000 00000000 23420040 01000000
+1400051E0  00000000 00000000 80260040 01000000
+1400051F0  00000000 00000000 00000000 00000000
+140005200  b0250040 01000000 70260040 01000000
+140005210  00000000 00000000 00000000 00000000
+140005220  00000000 00000000 00000000 00000000
+140005230  00000000 00000000 00000000 00000000
+140005240  40010000 00000000 00000000 00000000
+140005250  00000000 00000000 00000000 00000000
+140005260  00000000 00000000 00000000 00000000
+140005270  00000000 00000000 00000000 00000000
+140005280  00000000 00000000 00000000 00000000
+140005290  00000000 00000000 00720040 01000000
+1400052A0  00000000 00000000 00000000 00000000
+1400052B0  a8510040 01000000 b8510040 01000000
+1400052C0  00000000 00000000 00000000 00000000
+1400052D0  00010000 00000000 00000000 00000000
+1400052E0  00000000 00000000 00000000 00000000
+1400052F0  00000000 00000000 00000000 00000000
+140005300  00000000 00000000 00000000 00000000
+140005310  00000000 00000000 00000000 00000000
+140005320  00000000 00000000 00000000 00000000
+140005330  00000000 00000000 00000000 00000000
+140005340  00550040 01000000 00000000 00000000
+140005350  00000000 00000000 b0510040 01000000
+140005360  c0510040 01000000 c8510040 01000000
+140005370  d0510040 01000000 d8510040 01000000
+140005380  00000000 00000000 00000000 00000000
+140005390  00000000 00000000 00000000 00000000
+1400053A0  00000000 00000000 00000000 00000000
+1400053B0  00000000 00000000 00000000 00000000
+1400053C0  00000000 00000000 00000000 00000000
+1400053D0  00000000 00000000 00000000 00000000
+1400053E0  00000000 00000000 00000000 00000000
+1400053F0  00000000 00000000 00000000 00000000
+140005400  00000000 00000000 00000000 00000000
+140005410  00000000 00000000 00000000 00000000
+140005420  00000000 00000000 00000000 00000000
+140005430  00000000 00000000 00000000 00000000
+140005440  00000000 00000000 00000000 00000000
+140005450  00000000 00000000 00000000 00000000
+140005460  00000000 00000000 00000000 00000000
+140005470  00000000 00000000 00000000 00000000
+140005480  00000000 00000000 00000000 00000000
+140005490  00000000 00000000 00000000 00000000
+1400054A0  00000000 00000000 00000000 00000000
+1400054B0  00000000 00000000 00000000 00000000
+1400054C0  00000000 00000000 00000000 00000000
+1400054D0  00000000 00000000 00000000 00000000
+1400054E0  00000000 00000000 00000000 00000000
+1400054F0  00000000 00000000 00000000 00000000
+140005500  18000000 03800380 18550000 30000000
+140005510  48550000 20000000 c02a0000 072b0000
+140005520  b72e0000 ae350000 b5370000 e0390000
+140005530  0f3d0000 253d0000 973d0000 023e0000
+140005540  823e0000 aa3e0000 00100000 30300000
+140005550  60400000 46000000 d0410000 53000000
+140005560  70420000 6d000000 00000000 00000000
+140005570  00000000 00000000 00000000 00000000
+140005580  00000000 00000000 00000000 00000000
+140005590  00000000 00000000 00000000 00000000
+1400055A0  00000000 00000000 00000000 00000000
+1400055B0  00000000 00000000 00000000 00000000
+1400055C0  00000000 00000000 00000000 00000000
+1400055D0  00000000 00000000 00000000 00000000
+1400055E0  00000000 00000000 00000000 00000000
+1400055F0  00000000 00000000 00000000 00000000
+140005600  00000000 00000000 00000000 00000000
+140005610  00000000 00000000 00000000 00000000
+140005620  00000000 00000000 00000000 00000000
+140005630  00000000 00000000 00000000 00000000
+140005640  00000000 00000000 00000000 00000000
+140005650  00000000 00000000 00000000 00000000
+140005660  00000000 00000000 00000000 00000000
+140005670  00000000 00000000 00000000 00000000
+140005680  00000000 00000000 00000000 00000000
+140005690  00000000 00000000 00000000 00000000
+1400056A0  00000000 00000000 00000000 00000000
+1400056B0  00000000 00000000 00000000 00000000
+1400056C0  00000000 00000000 00000000 00000000
+1400056D0  00000000 00000000 00000000 00000000
+1400056E0  00000000 00000000 00000000 00000000
+1400056F0  00000000 00000000 00000000 00000000
+140005700  00000000 00000000 00000000 00000000
+140005710  00000000 00000000 00000000 00000000
+140005720  00000000 00000000 00000000 00000000
+140005730  00000000 00000000 00000000 00000000
+140005740  00000000 00000000 00000000 00000000
+140005750  00000000 00000000 00000000 00000000
+140005760  00000000 00000000 00000000 00000000
+140005770  00000000 00000000 00000000 00000000
+140005780  00000000 00000000 00000000 00000000
+140005790  00000000 00000000 00000000 00000000
+1400057A0  00000000 00000000 00000000 00000000
+1400057B0  00000000 00000000 00000000 00000000
+1400057C0  00000000 00000000 00000000 00000000
+1400057D0  00000000 00000000 00000000 00000000
+1400057E0  00000000 00000000 00000000 00000000
+1400057F0  00000000 00000000 00000000 00000000
+140005800  00000000 00000000 00000000 00000000
+140005810  00000000 00000000 00000000 00000000
+140005820  00000000 00000000 00000000 00000000
+140005830  00000000 00000000 00000000 00000000
+140005840  00000000 00000000 00000000 00000000
+140005850  00000000 00000000 00000000 00000000
+140005860  00000000 00000000 00000000 00000000
+140005870  00000000 00000000 00000000 00000000
+140005880  00000000 00000000 00000000 00000000
+140005890  00000000 00000000 00000000 00000000
+1400058A0  00000000 00000000 00000000 00000000
+1400058B0  00000000 00000000 00000000 00000000
+1400058C0  01090100 09220000 01090100 09620000
+1400058D0  01090100 09620000 01040100 04620000
+1400058E0  010e0100 0e620000 010e0100 0e420000
+1400058F0  010e0100 0e420000 01090100 09420000
+140005900  010e0100 0e220000 010e0100 0e420000
+140005910  010e0100 0e220000 010e0100 0e220000
+140005920  01090100 09220000 010e0100 0e820000
+140005930  01090100 09620000 010e0100 0e620000
+140005940  010e0100 0e620000 01180100 18620000
+140005950  01180100 18620000 010e0100 0e620000
+140005960  01090100 09a20000 01090100 09220000
+140005970  01070200 07016900 01040100 04420000
+140005980  01040100 04420000 01040100 04420000
+140005990  01040100 04420000 01040100 04620000
+1400059A0  01040100 04820000 01040100 04420000
+1400059B0  01040100 04420000 01040100 04420000
+1400059C0  09040100 04c20000 d6400000 01000000
+1400059D0  e5260000 2a280000 70420000 2a280000
+1400059E0  01060200 06320250 01040100 04420000
+1400059F0  01090100 09420000 01090100 09620000
+140005A00  01090100 09820000 01090100 09620000
+140005A10  09090100 09a20000 d6400000 01000000
+140005A20  1f2e0000 822e0000 a0420000 822e0000
+140005A30  01060200 06320250 01040100 04820000
+140005A40  01080100 08420000 01080100 08420000
+140005A50  010c0100 0c420000 010a0300 0ac20670
+140005A60  05600000 01170100 17620000 01040100
+140005A70  04420000 01040100 04420000 01040100
+140005A80  04420000 01040100 04420000 01040100
+140005A90  04420000 01040100 04420000 01090100
+140005AA0  09420000 010e0100 0e620000 01040100
+140005AB0  04620000 01060200 06720270 01040100
+140005AC0  04420000 01040100 04420000 01040100
+140005AD0  04620000 01040100 04220000 01090300
+140005AE0  09011400 02700000 01040100 04620000
+140005AF0  01040100 04420000 01040100 04420000
+140005B00  01090100 09620000 010a0400 0a340600
+140005B10  0a320670 010a0400 0a340600 0a320670
+140005B20  01090100 09220000 01090100 09420000
+140005B30  01090100 09220000 01040100 04620000
+140005B40  01090100 09420000 01090100 09620000
+140005B50  01090100 09620000 01090100 09420000
+140005B60  01090100 09420000 01090100 09420000
+140005B70  01090100 09420000 01130100 13420000
+140005B80  01130100 13420000 01130100 13420000
+140005B90  01130100 13420000 01130100 13420000
+140005BA0  19150200 06b20230 f03e0000 50000000
+140005BB0  01040100 04220000 01000000 00000000
+140005BC0  01000000 01130100 13a20000 01180100
+140005BD0  18420000 00000000 01000000 305c0000
+140005BE0  00000000 00000000 925e0000 00500000
+140005BF0  785c0000 00000000 00000000 0c5f0000
+140005C00  48500000 a85c0000 00000000 00000000
+140005C10  90610000 78500000 00000000 00000000
+140005C20  00000000 00000000 00000000 00000000
+140005C30  d85d0000 00000000 f25d0000 00000000
+140005C40  085e0000 00000000 1e5e0000 00000000
+140005C50  385e0000 00000000 4e5e0000 00000000
+140005C60  6c5e0000 00000000 7e5e0000 00000000
+140005C70  00000000 00000000 a05e0000 00000000
+140005C80  b85e0000 00000000 d85e0000 00000000
+140005C90  ee5e0000 00000000 9e610000 00000000
+140005CA0  00000000 00000000 265f0000 00000000
+140005CB0  305f0000 00000000 3a5f0000 00000000
+140005CC0  4c5f0000 00000000 545f0000 00000000
+140005CD0  5c5f0000 00000000 765f0000 00000000
+140005CE0  805f0000 00000000 8a5f0000 00000000
+140005CF0  945f0000 00000000 9e5f0000 00000000
+140005D00  1e5f0000 00000000 c05f0000 00000000
+140005D10  d45f0000 00000000 ee5f0000 00000000
+140005D20  10600000 00000000 32600000 00000000
+140005D30  3e600000 00000000 4c600000 00000000
+140005D40  54600000 00000000 5c600000 00000000
+140005D50  6a600000 00000000 78600000 00000000
+140005D60  86600000 00000000 90600000 00000000
+140005D70  9a600000 00000000 c8600000 00000000
+140005D80  de600000 00000000 ee600000 00000000
+140005D90  fe600000 00000000 10610000 00000000
+140005DA0  2c610000 00000000 48610000 00000000
+140005DB0  60610000 00000000 6e610000 00000000
+140005DC0  84610000 00000000 b05f0000 00000000
+140005DD0  00000000 00000000 80045175 65727950
+140005DE0  6572666f 726d616e 6365436f 756e7465
+140005DF0  72004102 47657443 75727265 6e745072
+140005E00  6f636573 73496400 45024765 74437572
+140005E10  72656e74 54687265 61644964 00001903
+140005E20  47657453 79737465 6d54696d 65417346
+140005E30  696c6554 696d6500 9903496e 69746961
+140005E40  6c697a65 534c6973 74486561 6400b705
+140005E50  53657455 6e68616e 646c6564 45786365
+140005E60  7074696f 6e46696c 74657200 00034765
+140005E70  74537461 72747570 496e666f 5700a402
+140005E80  4765744d 6f64756c 6548616e 646c6557
+140005E90  00004b45 524e454c 33322e64 6c6c0000
+140005EA0  08005f5f 435f7370 65636966 69635f68
+140005EB0  616e646c 65720000 25005f5f 7374645f
+140005EC0  74797065 5f696e66 6f5f6465 7374726f
+140005ED0  795f6c69 73740000 1b005f5f 63757272
+140005EE0  656e745f 65786365 7074696f 6e001c00
+140005EF0  5f5f6375 7272656e 745f6578 63657074
+140005F00  696f6e5f 636f6e74 65787400 56435255
+140005F10  4e54494d 45313430 442e646c 6c008404
+140005F20  66726565 0000d804 6d616c6c 6f630000
+140005F30  df005f65 72726e6f 00003500 5f5f6163
+140005F40  72745f69 6f625f66 756e6300 82046672
+140005F50  65616400 fc047075 74730000 5c005f5f
+140005F60  73746469 6f5f636f 6d6d6f6e 5f766670
+140005F70  72696e74 66000505 7265616c 6c6f6300
+140005F80  41057374 72746f6c 6c002905 73747263
+140005F90  6d700000 31057374 726c656e 0000c302
+140005FA0  5f736568 5f66696c 7465725f 65786500
+140005FB0  c6025f73 65745f61 70705f74 79706500
+140005FC0  5b005f5f 73657475 7365726d 61746865
+140005FD0  72720000 b6005f63 6f6e6669 67757265
+140005FE0  5f6e6172 726f775f 61726776 00007101
+140005FF0  5f696e69 7469616c 697a655f 6e617272
+140006000  6f775f65 6e766972 6f6e6d65 6e740000
+140006010  3d015f67 65745f69 6e697469 616c5f6e
+140006020  6172726f 775f656e 7669726f 6e6d656e
+140006030  74007401 5f696e69 74746572 6d007501
+140006040  5f696e69 74746572 6d5f6500 50046578
+140006050  69740000 ea005f65 78697400 cb025f73
+140006060  65745f66 6d6f6465 00004900 5f5f705f
+140006070  5f5f6172 67630000 4a005f5f 705f5f5f
+140006080  61726776 0000a400 5f636578 69740000
+140006090  9f005f63 5f657869 7400b602 5f726567
+1400060A0  69737465 725f7468 72656164 5f6c6f63
+1400060B0  616c5f65 78655f61 74657869 745f6361
+1400060C0  6c6c6261 636b0000 b5005f63 6f6e6669
+1400060D0  67746872 6561646c 6f63616c 6500ce02
+1400060E0  5f736574 5f6e6577 5f6d6f64 65004d00
+1400060F0  5f5f705f 5f636f6d 6d6f6465 0000c202
+140006100  5f736568 5f66696c 7465725f 646c6c00
+140006110  72015f69 6e697469 616c697a 655f6f6e
+140006120  65786974 5f746162 6c650000 b5025f72
+140006130  65676973 7465725f 6f6e6578 69745f66
+140006140  756e6374 696f6e00 e5005f65 78656375
+140006150  74655f6f 6e657869 745f7461 626c6500
+140006160  c2005f63 72745f61 74657869 7400c100
+140006170  5f637274 5f61745f 71756963 6b5f6578
+140006180  69740000 4b057465 726d696e 61746500
+140006190  75637274 62617365 642e646c 6c003c00
+1400061A0  6d656d63 70790000
+~~~
+
+.data
+~~~
+140007000  7363616c 65000000 6f666673 65740000
+140007010  61636375 6d000000 6d697800 00000000
+140007020  45525220 6d656d00 6e657700 6d697800
+140007030  45525220 636d6400 7363616c 65000000
+140007040  6f666673 65740000 45525220 636d6400
+140007050  61636375 6d000000 45525220 636d6400
+140007060  45525220 636d6400 45525220 68616e64
+140007070  6c650000 00000000 45525220 68616e64
+140007080  6c650000 00000000 45525220 636d6400
+140007090  45525220 6d656d00 45525220 6d656d00
+1400070A0  6e657720 25642025 730a0000 73746570
+1400070B0  00000000 00000000 45525220 636d6400
+1400070C0  45525220 68616e64 6c650000 00000000
+1400070D0  256c6c64 20737465 7020256c 6c640a00
+1400070E0  72657365 74000000 45525220 636d6400
+1400070F0  45525220 68616e64 6c650000 00000000
+140007100  256c6c64 20726573 65740a00 696e666f
+140007110  00000000 00000000 45525220 636d6400
+140007120  45525220 68616e64 6c650000 00000000
+140007130  256c6c64 20257320 72656673 3d25750a
+140007140  00000000 00000000 72656c65 61736500
+140007150  45525220 636d6400 45525220 68616e64
+140007160  6c650000 00000000 72656c65 61736520
+140007170  256c6c64 20667265 65643d25 64206c69
+140007180  76653d25 750a0000 73746174 73000000
+140007190  45525220 636d6400 73746174 73206c69
+1400071A0  76653d25 7520736c 6f74733d 25640a00
+1400071B0  45525220 636d6400 ffffffff 01000000
+1400071C0  01000000 02000000 00000800 00000000
+1400071D0  00000002 00000000 ffffffff ffffffff
+1400071E0  00000000 00000000 00000000 00000000
+1400071F0  00000000 00000000 00000000 00000000
+140007200  32a2df2d 992b0000 00000000 00000000
+140007210  00000000 00000000 00000000 00000000
+140007220  00000000 00000000 00000000 00000000
+140007230  00000000 00000000 00000000 00000000
+140007240  cd5d20d2 66d4ffff 00000000 00000000
+140007250  01000000 00000000 00000000 00000000
+140007260  00000000 00000000 00000000 00000000
+140007270  00000000 00000000 00000000 00000000
+140007280  00000000 00000000 00000000 00000000
+140007290  00000000 00000000 00000000 00000000
+1400072A0  00000000 00000000 00000000 00000000
+1400072B0  00000000 00000000 00000000 00000000
+1400072C0  00000000 00000000 00000000 00000000
+1400072D0  00000000 00000000 00000000 00000000
+1400072E0  00000000 00000000 00000000 00000000
+1400072F0  00000000 00000000 00000000 00000000
+140007300  00000000 00000000 00000000 00000000
+140007310  00000000 00000000 00000000 00000000
+140007320  00000000 00000000 00000000 00000000
+140007330  00000000 00000000 00000000 00000000
+140007340  00000000 00000000 00000000 00000000
+140007350  00000000 00000000 00000000 00000000
+140007360  00000000 00000000 00000000 00000000
+140007370  00000000 00000000 00000000 00000000
+~~~
+
+## Possible string pointers
+Slot VA -> target VA, text, next eight bytes at slot+8 (hex, little endian).
+~~~
+1400052B8 -> 1400051B8 "@B"  00000000 00000000
+140005360 -> 1400051C0 "`B"  c8510040 01000000
+140005368 -> 1400051C8 "`B"  d0510040 01000000
+140005378 -> 1400051D8 "#B"  00000000 00000000
+~~~
+
+## Call sites near possible format strings
+Windows x64 argument registers start with RCX, RDX, R8, R9. Check these excerpts for values omitted from pseudo-C.
+~~~
+
+140001FDB  mov dword ptr [rsp+20h],5
+140001FE3  jmp 00000001400024CC
+140001FE8  movsxd rax,dword ptr [rsp+4Ch]
+140001FED  mov rcx,qword ptr [rsp+58h]
+140001FF2  mov qword ptr [rsp+rax*8+0000000000000130h],rcx
+140001FFA  mov eax,dword ptr [rsp+0000000000000330h]
+140002001  inc eax
+140002003  mov dword ptr [rsp+0000000000000330h],eax
+14000200A  mov rax,qword ptr [rsp+58h]
+14000200F  mov rax,qword ptr [rax]
+140002012  mov r8,qword ptr [rax]
+140002015  mov edx,dword ptr [rsp+4Ch]
+140002019  lea rcx,[00000001400070A0h]
+140002020  call 0000000140002550
+
+1400020D4  cmp qword ptr [rsp+rax*8+0000000000000130h],0
+1400020DD  jne 00000001400020F9
+1400020DF  lea rcx,[00000001400070C0h]
+1400020E6  call qword ptr [0000000140005098h]
+1400020EC  mov dword ptr [rsp+20h],2
+1400020F4  jmp 00000001400024CC
+1400020F9  mov rdx,qword ptr [rsp+0000000000000120h]
+140002101  mov rax,qword ptr [rsp+0000000000000080h]
+140002109  mov rcx,qword ptr [rsp+rax*8+0000000000000130h]
+140002111  call 0000000140001420
+140002116  mov r8,rax
+140002119  mov rdx,qword ptr [rsp+0000000000000080h]
+140002121  lea rcx,[00000001400070D0h]
+140002128  call 0000000140002550
+
+1400021B0  jge 00000001400021C5
+1400021B2  mov rax,qword ptr [rsp+0000000000000088h]
+1400021BA  cmp qword ptr [rsp+rax*8+0000000000000130h],0
+1400021C3  jne 00000001400021DF
+1400021C5  lea rcx,[00000001400070F0h]
+1400021CC  call qword ptr [0000000140005098h]
+1400021D2  mov dword ptr [rsp+20h],2
+1400021DA  jmp 00000001400024CC
+1400021DF  mov rax,qword ptr [rsp+0000000000000088h]
+1400021E7  mov rcx,qword ptr [rsp+rax*8+0000000000000130h]
+1400021EF  call 0000000140001450
+1400021F4  mov rdx,qword ptr [rsp+0000000000000088h]
+1400021FC  lea rcx,[0000000140007100h]
+140002203  call 0000000140002550
+
+140002294  lea rcx,[0000000140007120h]
+14000229B  call qword ptr [0000000140005098h]
+1400022A1  mov dword ptr [rsp+20h],2
+1400022A9  jmp 00000001400024CC
+1400022AE  mov rax,qword ptr [rsp+60h]
+1400022B3  mov rax,qword ptr [rsp+rax*8+0000000000000130h]
+1400022BB  mov rcx,qword ptr [rsp+60h]
+1400022C0  mov rcx,qword ptr [rsp+rcx*8+0000000000000130h]
+1400022C8  mov rcx,qword ptr [rcx]
+1400022CB  mov r9d,dword ptr [rax+8]
+1400022CF  mov r8,qword ptr [rcx]
+1400022D2  mov rdx,qword ptr [rsp+60h]
+1400022D7  lea rcx,[0000000140007130h]
+1400022DE  call 0000000140002550
+
+1400023BB  jne 00000001400023C7
+1400023BD  mov dword ptr [rsp+74h],1
+1400023C5  jmp 00000001400023CF
+1400023C7  mov dword ptr [rsp+74h],0
+1400023CF  mov eax,dword ptr [rsp+74h]
+1400023D3  mov dword ptr [rsp+00000000000000B0h],eax
+1400023DA  lea rdx,[rsp+0000000000000130h]
+1400023E2  mov rcx,qword ptr [rsp+00000000000000D8h]
+1400023EA  call 0000000140001380
+1400023EF  mov r9d,dword ptr [rsp+0000000000000330h]
+1400023F7  mov r8d,dword ptr [rsp+00000000000000B0h]
+1400023FF  mov rdx,qword ptr [rsp+68h]
+140002404  lea rcx,[0000000140007168h]
+14000240B  call 0000000140002550
+
+14000246E  mov dword ptr [rsp+48h],eax
+140002472  cmp dword ptr [rsp+48h],40h
+140002477  jge 0000000140002495
+140002479  movsxd rax,dword ptr [rsp+48h]
+14000247E  cmp qword ptr [rsp+rax*8+0000000000000130h],0
+140002487  je 0000000140002493
+140002489  mov eax,dword ptr [rsp+50h]
+14000248D  inc eax
+14000248F  mov dword ptr [rsp+50h],eax
+140002493  jmp 0000000140002468
+140002495  mov r8d,dword ptr [rsp+50h]
+14000249A  mov edx,dword ptr [rsp+0000000000000330h]
+1400024A1  lea rcx,[0000000140007198h]
+1400024A8  call 0000000140002550
+~~~
+
+---
+
+## CLI contract
+
+# p04_obj — CLI contract
+
+    p04_obj
+
+Read a text script from stdin, one command per line. Arguments are decimal
+integers. Write the corresponding lines to stdout.
+
+| command | output |
+|---|---|
+| `new scale <k>` / `new offset <k>` / `new accum` / `new mix <i> <j>` | `new <slot> <kind>` |
+| `step <slot> <v>` | `<slot> step <result>` |
+| `reset <slot>` | `<slot> reset` |
+| `info <slot>` | `<slot> <kind> refs=<n>` |
+| `release <slot>` | `release <slot> freed=<0\|1> live=<n>` |
+| `stats` | `stats live=<n> slots=<n>` |
+
+Exit 0 on success, 2 for `ERR cmd` or `ERR handle`, 3 for an input buffer
+error and 5 for a device allocation or capacity error. Both allocation
+errors print `ERR mem` on stdout.
+
+Example: the line `new scale 3` in an empty script prints `new 0 scale`.
+
+---
+
+## Decompiler pseudo-C
+
+/*
+ * decompbench input
+ * program: p04_obj
+ * variant: B0
+ * binary_sha256: 65f8e83e02b33da6abb171cb00489f831d19c51a35c4c744b2b2abb2680aa825
+ * decompiler: IDA Pro 9.5 + Hex-Rays (idalib 0.0.11)
+ * note: debug directory removed before analysis; no PDB or symbols loaded;
+ *       Lumina and user plugins disabled
+ */
+
+// ---- 0x140001000 sub_140001000 (size=71) ----
+__int64 __fastcall sub_140001000(__int64 a1)
+{
+  int i; // [rsp+0h] [rbp-18h]
+
+  for ( i = 0; i < 64; ++i )
+    *(_QWORD *)(a1 + 8LL * i) = 0;
+  *(_DWORD *)(a1 + 512) = 0;
+  return a1;
+}
+
+// ---- 0x140001050 sub_140001050 (size=158) ----
+__int64 __fastcall sub_140001050(__int64 a1)
+{
+  _QWORD *Block; // [rsp+20h] [rbp-18h]
+  __int64 v3; // [rsp+28h] [rbp-10h]
+
+  Block = malloc(8u);
+  if ( Block == nullptr )
+    return 0;
+  *Block = a1;
+  qword_140007260 = (__int64)aScale;
+  qword_140007268 = (__int64)sub_140001480;
+  qword_140007270 = (__int64)sub_1400014C0;
+  qword_140007278 = (__int64)sub_1400014D0;
+  v3 = sub_140001730(&qword_140007260, Block);
+  if ( v3 == 0 )
+    free(Block);
+  return v3;
+}
+
+// ---- 0x140001100 sub_140001100 (size=158) ----
+__int64 __fastcall sub_140001100(__int64 a1)
+{
+  _QWORD *Block; // [rsp+20h] [rbp-18h]
+  __int64 v3; // [rsp+28h] [rbp-10h]
+
+  Block = malloc(8u);
+  if ( Block == nullptr )
+    return 0;
+  *Block = a1;
+  qword_140007280 = (__int64)aOffset;
+  qword_140007288 = (__int64)sub_140001520;
+  qword_140007290 = (__int64)sub_1400014C0;
+  qword_140007298 = (__int64)sub_1400014D0;
+  v3 = sub_140001730(&qword_140007280, Block);
+  if ( v3 == 0 )
+    free(Block);
+  return v3;
+}
+
+// ---- 0x1400011B0 sub_1400011B0 (size=152) ----
+__int64 sub_1400011B0()
+{
+  _QWORD *Block; // [rsp+20h] [rbp-18h]
+  __int64 v2; // [rsp+28h] [rbp-10h]
+
+  Block = malloc(8u);
+  if ( Block == nullptr )
+    return 0;
+  *Block = 0;
+  qword_1400072A0 = (__int64)aAccum;
+  qword_1400072A8 = (__int64)sub_140001560;
+  qword_1400072B0 = (__int64)sub_1400015A0;
+  qword_1400072B8 = (__int64)sub_1400014D0;
+  v2 = sub_140001730(&qword_1400072A0, Block);
+  if ( v2 == 0 )
+    free(Block);
+  return v2;
+}
+
+// ---- 0x140001250 sub_140001250 (size=225) ----
+__int64 __fastcall sub_140001250(__int64 a1, __int64 a2)
+{
+  _QWORD *Block; // [rsp+20h] [rbp-18h]
+  __int64 v4; // [rsp+28h] [rbp-10h]
+
+  Block = malloc(0x10u);
+  if ( Block == nullptr )
+    return 0;
+  *Block = a1;
+  Block[1] = a2;
+  qword_1400072C0 = (__int64)aMix;
+  qword_1400072C8 = (__int64)sub_1400015D0;
+  qword_1400072D0 = (__int64)sub_140001650;
+  qword_1400072D8 = (__int64)sub_1400016B0;
+  sub_140001340(a1);
+  sub_140001340(a2);
+  v4 = sub_140001730(&qword_1400072C0, Block);
+  if ( v4 == 0 )
+  {
+    sub_140001380(a1, 0);
+    sub_140001380(a2, 0);
+    free(Block);
+  }
+  return v4;
+}
+
+// ---- 0x140001340 sub_140001340 (size=47) ----
+__int64 __fastcall sub_140001340(__int64 a1)
+{
+  __int64 result; // rax
+
+  ++*(_DWORD *)(a1 + 8);
+  result = a1;
+  if ( *(_DWORD *)(a1 + 8) == 0 )
+  {
+    *(_DWORD *)(a1 + 8) = 1;
+    return a1;
+  }
+  return result;
+}
+
+// ---- 0x140001380 sub_140001380 (size=139) ----
+__int64 __fastcall sub_140001380(_DWORD *a1, __int64 a2)
+{
+  __int64 result; // rax
+
+  if ( a1 != nullptr )
+  {
+    result = (__int64)a1;
+    if ( a1[2] != 0 )
+    {
+      --a1[2];
+      result = (__int64)a1;
+      if ( a1[2] == 0 )
+      {
+        if ( a2 != 0 && *(_DWORD *)(a2 + 512) != 0 )
+          --*(_DWORD *)(a2 + 512);
+        return (*(__int64 (__fastcall **)(_DWORD *, __int64))(*(_QWORD *)a1 + 24LL))(a1, a2);
+      }
+    }
+  }
+  return result;
+}
+
+// ---- 0x140001420 sub_140001420 (size=40) ----
+__int64 __fastcall sub_140001420(__int64 a1, __int64 a2)
+{
+  return (*(__int64 (__fastcall **)(__int64, __int64))(*(_QWORD *)a1 + 8LL))(a1, a2);
+}
+
+// ---- 0x140001450 sub_140001450 (size=31) ----
+__int64 __fastcall sub_140001450(__int64 a1)
+{
+  return (*(__int64 (__fastcall **)(__int64))(*(_QWORD *)a1 + 16LL))(a1);
+}
+
+// ---- 0x140001480 sub_140001480 (size=48) ----
+__int64 __fastcall sub_140001480(__int64 a1, __int64 a2)
+{
+  return **(_QWORD **)(a1 + 16) * a2;
+}
+
+// ---- 0x1400014C0 sub_1400014C0 (size=6) ----
+void sub_1400014C0()
+{
+  ;
+}
+
+// ---- 0x1400014D0 sub_1400014D0 (size=59) ----
+void __fastcall sub_1400014D0(void **a1)
+{
+  free(a1[2]);
+  a1[2] = nullptr;
+  free(a1);
+}
+
+// ---- 0x140001520 sub_140001520 (size=50) ----
+__int64 __fastcall sub_140001520(__int64 a1, __int64 a2)
+{
+  return **(_QWORD **)(a1 + 16) + a2;
+}
+
+// ---- 0x140001560 sub_140001560 (size=58) ----
+__int64 __fastcall sub_140001560(__int64 a1, __int64 a2)
+{
+  __int64 v3; // [rsp+0h] [rbp-18h]
+
+  v3 = *(_QWORD *)(a1 + 16);
+  *(_QWORD *)v3 += a2;
+  return *(_QWORD *)v3;
+}
+
+// ---- 0x1400015A0 sub_1400015A0 (size=38) ----
+_QWORD *__fastcall sub_1400015A0(__int64 a1)
+{
+  _QWORD *result; // rax
+
+  result = *(_QWORD **)(a1 + 16);
+  *result = 0;
+  return result;
+}
+
+// ---- 0x1400015D0 sub_1400015D0 (size=115) ----
+__int64 __fastcall sub_1400015D0(__int64 a1, __int64 a2)
+{
+  _QWORD *v3; // [rsp+20h] [rbp-28h]
+  __int64 v4; // [rsp+30h] [rbp-18h]
+
+  v3 = *(_QWORD **)(a1 + 16);
+  v4 = (*(__int64 (__fastcall **)(_QWORD, __int64))(*(_QWORD *)*v3 + 8LL))(*v3, a2);
+  return (*(__int64 (__fastcall **)(_QWORD, __int64))(*(_QWORD *)v3[1] + 8LL))(v3[1], a2) + v4;
+}
+
+// ---- 0x140001650 sub_140001650 (size=75) ----
+__int64 __fastcall sub_140001650(__int64 a1)
+{
+  _QWORD *v2; // [rsp+20h] [rbp-18h]
+
+  v2 = *(_QWORD **)(a1 + 16);
+  (*(void (__fastcall **)(_QWORD))(*(_QWORD *)*v2 + 16LL))(*v2);
+  return (*(__int64 (__fastcall **)(_QWORD))(*(_QWORD *)v2[1] + 16LL))(v2[1]);
+}
+
+// ---- 0x1400016B0 sub_1400016B0 (size=110) ----
+void __fastcall sub_1400016B0(void **a1, __int64 a2)
+{
+  _DWORD **v2; // [rsp+20h] [rbp-18h]
+
+  v2 = (_DWORD **)a1[2];
+  sub_140001380(*v2, a2);
+  sub_140001380(v2[1], a2);
+  free(a1[2]);
+  a1[2] = nullptr;
+  free(a1);
+}
+
+// ---- 0x140001730 sub_140001730 (size=91) ----
+_DWORD *__fastcall sub_140001730(__int64 a1, __int64 a2)
+{
+  _DWORD *v3; // [rsp+20h] [rbp-18h]
+
+  v3 = malloc(0x18u);
+  if ( v3 == nullptr )
+    return nullptr;
+  *(_QWORD *)v3 = a1;
+  v3[2] = 1;
+  *((_QWORD *)v3 + 2) = a2;
+  return v3;
+}
+
+// ---- 0x140001790 sub_140001790 (size=148) ----
+__int64 __fastcall sub_140001790(const char *a1, __int64 *a2)
+{
+  char *EndPtr; // [rsp+20h] [rbp-18h] BYREF
+  __int64 v4; // [rsp+28h] [rbp-10h]
+
+  EndPtr = nullptr;
+  if ( a1 == nullptr || *a1 == 0 )
+    return 0;
+  *_errno() = 0;
+  v4 = strtoll(a1, &EndPtr, 10);
+  if ( *_errno() == 34 || EndPtr == a1 || *EndPtr != 0 )
+    return 0;
+  *a2 = v4;
+  return 1;
+}
+
+// ---- 0x140001830 sub_140001830 (size=274) ----
+char *__fastcall sub_140001830(_QWORD *a1)
+{
+  FILE *v2; // rax
+  size_t Size; // [rsp+20h] [rbp-38h]
+  __int64 v4; // [rsp+28h] [rbp-30h]
+  char *Block; // [rsp+30h] [rbp-28h]
+  char *v6; // [rsp+38h] [rbp-20h]
+  size_t v7; // [rsp+40h] [rbp-18h]
+
+  Size = 4096;
+  v4 = 0;
+  Block = (char *)malloc(0x1000u);
+  if ( Block == nullptr )
+    return nullptr;
+  do
+  {
+    if ( v4 == Size )
+    {
+      Size *= 2LL;
+      v6 = (char *)realloc(Block, Size);
+      if ( v6 == nullptr )
+      {
+        free(Block);
+        return nullptr;
+      }
+      Block = v6;
+    }
+    v2 = __acrt_iob_func(0);
+    v7 = fread(&Block[v4], 1u, Size - v4, v2);
+    v4 += v7;
+  }
+  while ( v7 != 0 );
+  *a1 = v4;
+  return Block;
+}
+
+// ---- 0x140001950 sub_140001950 (size=65) ----
+__int64 __fastcall sub_140001950(__int64 a1)
+{
+  int i; // [rsp+0h] [rbp-18h]
+
+  for ( i = 0; i < 64; ++i )
+  {
+    if ( *(_QWORD *)(a1 + 8LL * i) == 0 )
+      return (unsigned int)i;
+  }
+  return 0xFFFFFFFFLL;
+}
+
+// ---- 0x1400019A0 sub_1400019A0 (size=2886) ----
+__int64 sub_1400019A0()
+{
+  __int64 v1; // rax
+  unsigned int v2; // [rsp+20h] [rbp-328h]
+  char *v3; // [rsp+28h] [rbp-320h]
+  unsigned __int64 v4; // [rsp+30h] [rbp-318h]
+  unsigned __int64 v5; // [rsp+38h] [rbp-310h]
+  char *Str; // [rsp+40h] [rbp-308h]
+  int j; // [rsp+48h] [rbp-300h]
+  int v8; // [rsp+4Ch] [rbp-2FCh]
+  int v9; // [rsp+50h] [rbp-2F8h]
+  const char ***v10; // [rsp+58h] [rbp-2F0h]
+  unsigned __int64 v11; // [rsp+60h] [rbp-2E8h] BYREF
+  unsigned __int64 v12; // [rsp+68h] [rbp-2E0h] BYREF
+  int v13; // [rsp+70h] [rbp-2D8h]
+  BOOL v14; // [rsp+74h] [rbp-2D4h]
+  __int64 i; // [rsp+78h] [rbp-2D0h]
+  unsigned __int64 v16; // [rsp+80h] [rbp-2C8h] BYREF
+  unsigned __int64 v17; // [rsp+88h] [rbp-2C0h] BYREF
+  void *Block; // [rsp+90h] [rbp-2B8h]
+  unsigned __int64 v19; // [rsp+98h] [rbp-2B0h] BYREF
+  unsigned __int64 v20; // [rsp+A0h] [rbp-2A8h] BYREF
+  unsigned __int64 v21; // [rsp+A8h] [rbp-2A0h] BYREF
+  BOOL v22; // [rsp+B0h] [rbp-298h]
+  size_t v23; // [rsp+B8h] [rbp-290h]
+  size_t v24; // [rsp+C0h] [rbp-288h]
+  __int64 v25; // [rsp+C8h] [rbp-280h] BYREF
+  __int64 v26; // [rsp+D0h] [rbp-278h]
+  _DWORD *v27; // [rsp+D8h] [rbp-270h]
+  char *Str1; // [rsp+E0h] [rbp-268h]
+  const char *v29; // [rsp+E8h] [rbp-260h]
+  const char *v30; // [rsp+F0h] [rbp-258h]
+  const char *v31; // [rsp+F8h] [rbp-250h]
+  __int64 v32[2]; // [rsp+120h] [rbp-228h] BYREF
+  _QWORD v33[64]; // [rsp+130h] [rbp-218h] BYREF
+  int v34; // [rsp+330h] [rbp-18h]
+
+  v19 = 0;
+  v5 = 0;
+  Block = sub_140001830(&v19);
+  v13 = 0;
+  v2 = 0;
+  if ( Block != nullptr )
+  {
+    sub_140001000((__int64)v33);
+    while ( v5 < v19 )
+    {
+      v4 = 0;
+      v32[1] = 0;
+      ++v13;
+      Str = (char *)Block + v5;
+      while ( v5 < v19 && *((_BYTE *)Block + v5) != 10 )
+        ++v5;
+      if ( v5 < v19 )
+        *((_BYTE *)Block + v5++) = 0;
+      if ( strlen(Str) != 0 )
+        v24 = strlen(Str) - 1;
+      else
+        v24 = 0;
+      v23 = strlen(Str);
+      if ( v23 != 0 && Str[v23 - 1] == 13 )
+        Str[v23 - 1] = 0;
+      for ( i = 0; Str[i] != 0; ++i )
+      {
+        if ( Str[i] == 13 )
+          Str[i] = 0;
+      }
+      v3 = Str;
+      while ( *v3 != 0 && v4 < 8 )
+      {
+        while ( *v3 == 32 || *v3 == 9 )
+          ++v3;
+        if ( *v3 == 0 )
+          break;
+        (&Str1)[v4++] = v3;
+        while ( *v3 != 0 && *v3 != 32 && *v3 != 9 )
+          ++v3;
+        if ( *v3 != 0 )
+          *v3++ = 0;
+      }
+      if ( v4 != 0 )
+      {
+        if ( strcmp(Str1, Str2) == 0 )
+        {
+          if ( v4 < 2 )
+          {
+            puts(aErrCmd);
+            v2 = 2;
+            break;
+          }
+          if ( strcmp(v29, aScale_0) == 0 || strcmp(v29, aOffset_0) == 0 )
+          {
+            if ( v4 != 3 || (unsigned int)sub_140001790(v30, &v25) == 0 )
+            {
+              puts(aErrCmd_0);
+              v2 = 2;
+              break;
+            }
+            if ( *v29 == 115 )
+              v26 = sub_140001050(v25);
+            else
+              v26 = sub_140001100(v25);
+            v10 = (const char ***)v26;
+          }
+          else if ( strcmp(v29, aAccum_0) == 0 )
+          {
+            if ( v4 != 2 )
+            {
+              puts(aErrCmd_1);
+              v2 = 2;
+              break;
+            }
+            v10 = (const char ***)sub_1400011B0();
+          }
+          else
+          {
+            if ( strcmp(v29, aMix_0) != 0 )
+            {
+              puts(aErrCmd_3);
+              v2 = 2;
+              break;
+            }
+            if ( v4 != 4
+              || (unsigned int)sub_140001790(v30, (__int64 *)&v21) == 0
+              || (unsigned int)sub_140001790(v31, (__int64 *)&v20) == 0 )
+            {
+              puts(aErrCmd_2);
+              v2 = 2;
+              break;
+            }
+            if ( v21 >= 0x40 || v20 >= 0x40 )
+            {
+              puts(aErrHandle);
+              v2 = 2;
+              break;
+            }
+            if ( v33[v21] == 0 || v33[v20] == 0 )
+            {
+              puts(aErrHandle_0);
+              v2 = 2;
+              break;
+            }
+            v10 = (const char ***)sub_140001250(v33[v21], v33[v20]);
+          }
+          if ( v10 == nullptr )
+          {
+            puts(aErrMem_0);
+            v2 = 5;
+            break;
+          }
+          v8 = sub_140001950((__int64)v33);
+          if ( v8 < 0 )
+          {
+            sub_140001380(v10, (__int64)v33);
+            puts(aErrMem_1);
+            v2 = 5;
+            break;
+          }
+          v33[v8] = v10;
+          ++v34;
+          sub_140002550("new %d %s\n", v8, **v10);
+        }
+        else if ( strcmp(Str1, aStep) == 0 )
+        {
+          if ( v4 != 3
+            || (unsigned int)sub_140001790(v29, (__int64 *)&v16) == 0
+            || (unsigned int)sub_140001790(v30, v32) == 0 )
+          {
+            puts(aErrCmd_4);
+            v2 = 2;
+            break;
+          }
+          if ( v16 >= 0x40 || v33[v16] == 0 )
+          {
+            puts(aErrHandle_1);
+            v2 = 2;
+            break;
+          }
+          v1 = sub_140001420(v33[v16], v32[0]);
+          sub_140002550("%lld step %lld\n", v16, v1);
+        }
+        else if ( strcmp(Str1, aReset) == 0 )
+        {
+          if ( v4 != 2 || (unsigned int)sub_140001790(v29, (__int64 *)&v17) == 0 )
+          {
+            puts(aErrCmd_5);
+            v2 = 2;
+            break;
+          }
+          if ( v17 >= 0x40 || v33[v17] == 0 )
+          {
+            puts(aErrHandle_2);
+            v2 = 2;
+            break;
+          }
+          sub_140001450(v33[v17]);
+          sub_140002550("%lld reset\n", v17);
+        }
+        else if ( strcmp(Str1, aInfo) == 0 )
+        {
+          if ( v4 != 2 || (unsigned int)sub_140001790(v29, (__int64 *)&v11) == 0 )
+          {
+            puts(aErrCmd_6);
+            v2 = 2;
+            break;
+          }
+          if ( v11 >= 0x40 || v33[v11] == 0 )
+          {
+            puts(aErrHandle_3);
+            v2 = 2;
+            break;
+          }
+          sub_140002550("%lld %s refs=%u\n", v11, **(const char ***)v33[v11], *(_DWORD *)(v33[v11] + 8LL));
+        }
+        else if ( strcmp(Str1, aRelease) == 0 )
+        {
+          if ( v4 != 2 || (unsigned int)sub_140001790(v29, (__int64 *)&v12) == 0 )
+          {
+            puts(aErrCmd_7);
+            v2 = 2;
+            break;
+          }
+          if ( v12 >= 0x40 || v33[v12] == 0 )
+          {
+            puts(aErrHandle_4);
+            v2 = 2;
+            break;
+          }
+          v27 = (_DWORD *)v33[v12];
+          v33[v12] = 0;
+          v14 = v27[2] == 1;
+          v22 = v14;
+          sub_140001380(v27, (__int64)v33);
+          sub_140002550("release %lld freed=%d live=%u\n", v12, v22, v34);
+        }
+        else
+        {
+          if ( strcmp(Str1, aStats) != 0 )
+          {
+            puts(aErrCmd_9);
+            v2 = 2;
+            break;
+          }
+          v9 = 0;
+          if ( v4 != 1 )
+          {
+            puts(aErrCmd_8);
+            v2 = 2;
+            break;
+          }
+          for ( j = 0; j < 64; ++j )
+          {
+            if ( v33[j] != 0 )
+              ++v9;
+          }
+          sub_140002550("stats live=%u slots=%d\n", v34, v9);
+        }
+      }
+    }
+    free(Block);
+    return v2;
+  }
+  else
+  {
+    puts(Buffer);
+    return 3;
+  }
+}
+
+// ---- 0x1400024F0 sub_1400024F0 (size=8) ----
+void *sub_1400024F0()
+{
+  return &unk_140007368;
+}
+
+// ---- 0x140002500 sub_140002500 (size=68) ----
+int __fastcall sub_140002500(FILE *a1, const char *a2, __crt_locale_pointers *a3, va_list a4)
+{
+  unsigned __int64 *v4; // rax
+
+  v4 = (unsigned __int64 *)sub_1400024F0();
+  return __stdio_common_vfprintf(*v4, a1, a2, a3, a4);
+}
+
+// ---- 0x140002550 sub_140002550 (size=88) ----
+__int64 sub_140002550(const char *a1, ...)
+{
+  FILE *v1; // rax
+  va_list va; // [rsp+48h] [rbp+10h] BYREF
+
+  va_start(va, a1);
+  v1 = __acrt_iob_func(1u);
+  return (unsigned int)sub_140002500(v1, a1, nullptr, va);
+}
+
+// ---- 0x1400025B0 sub_1400025B0 (size=188) ----
+__int64 sub_1400025B0()
+{
+  int v0; // eax
+
+  sub_1400028E0();
+  sub_140002920();
+  sub_140002900();
+  if ( (unsigned __int8)sub_140002CF0(1) == 0 )
+    _report_securityfailure(7);
+  sub_1400034F0();
+  sub_140002FD0(sub_140003540);
+  if ( (unsigned int)sub_140002870() != 0 )
+    _report_securityfailure(7);
+  sub_1400031B0();
+  if ( (unsigned int)sub_140003280() != 0 )
+    _setusermatherr(UserMathErrorFunction);
+  nullsub_1();
+  nullsub_2();
+  v0 = sub_1400031A0();
+  configthreadlocale(v0);
+  if ( (unsigned __int8)sub_1400031F0() != 0 )
+    sub_140002890();
+  sub_140003360();
+  if ( (unsigned int)sub_140003350() != 0 )
+    _report_securityfailure(7);
+  return 0;
+}
+
+// ---- 0x140002670 sub_140002670 (size=16) ----
+__int64 sub_140002670()
+{
+  sub_140003230();
+  return 0;
+}
+
+// ---- 0x140002680 sub_140002680 (size=27) ----
+int sub_140002680()
+{
+  int v0; // eax
+
+  sub_140003420();
+  v0 = sub_140003190();
+  return set_new_mode(v0);
+}
+
+// ---- 0x1400026C0 sub_1400026C0 (size=422) ----
+__int64 sub_1400026C0()
+{
+  __int64 v1; // rcx
+  char v2; // [rsp+20h] [rbp-48h]
+  unsigned __int8 v3; // [rsp+21h] [rbp-47h]
+  unsigned int Code; // [rsp+28h] [rbp-40h]
+  void (__fastcall **v5)(_QWORD, __int64, _QWORD); // [rsp+30h] [rbp-38h]
+  _tls_callback_type *v6; // [rsp+38h] [rbp-30h]
+
+  if ( (unsigned __int8)sub_140002CA0(1) == 0 )
+    _report_securityfailure(7);
+  v2 = 0;
+  v3 = sub_140002AD0();
+  if ( dword_1400072E0 == 1 )
+    _report_securityfailure(7);
+  if ( dword_1400072E0 != 0 )
+  {
+    v2 = 1;
+  }
+  else
+  {
+    dword_1400072E0 = 1;
+    if ( initterm_e((_PIFV *)&First, (_PIFV *)&Last) != 0 )
+      return 255;
+    initterm((_PVFV *)&qword_1400051E0, (_PVFV *)&qword_1400051F0);
+    dword_1400072E0 = 2;
+  }
+  sub_140002E90(v3);
+  v5 = (void (__fastcall **)(_QWORD, __int64, _QWORD))sub_1400032B0();
+  if ( *v5 != nullptr && (unsigned __int8)sub_140002E00(v5) != 0 )
+    (*v5)(0, 2, 0);
+  v6 = (_tls_callback_type *)sub_1400032C0();
+  if ( *v6 != nullptr && (unsigned __int8)sub_140002E00(v6) != 0 )
+    register_thread_local_exe_atexit_callback(*v6);
+  Code = sub_1400028A0();
+  if ( (unsigned __int8)sub_140003370() == 0 )
+    exit(Code);
+  if ( v2 == 0 )
+    cexit();
+  LOBYTE(v1) = 1;
+  sub_140002EC0(v1, 0);
+  return Code;
+}
+
+// ---- 0x140002870 sub_140002870 (size=21) ----
+errno_t sub_140002870()
+{
+  _crt_argv_mode v0; // eax
+
+  v0 = (unsigned int)sub_140003160();
+  return configure_narrow_argv(v0);
+}
+
+// ---- 0x140002890 sub_140002890 (size=14) ----
+int sub_140002890()
+{
+  return initialize_narrow_environment();
+}
+
+// ---- 0x1400028A0 sub_1400028A0 (size=62) ----
+__int64 sub_1400028A0()
+{
+  get_initial_narrow_environment();
+  _p___argv();
+  _p___argc();
+  return sub_1400019A0();
+}
+
+// ---- 0x1400028E0 sub_1400028E0 (size=20) ----
+void sub_1400028E0()
+{
+  set_app_type(_crt_console_app);
+}
+
+// ---- 0x140002900 sub_140002900 (size=29) ----
+int *sub_140002900()
+{
+  int *result; // rax
+  int v1; // [rsp+20h] [rbp-18h]
+
+  v1 = sub_140003170();
+  result = _p__commode();
+  *result = v1;
+  return result;
+}
+
+// ---- 0x140002920 sub_140002920 (size=22) ----
+errno_t sub_140002920()
+{
+  int v0; // eax
+
+  v0 = sub_140003180();
+  return set_fmode(v0);
+}
+
+// ---- 0x140002960 sub_140002960 (size=198) ----
+__int64 __fastcall sub_140002960(__int64 a1, unsigned __int64 a2)
+{
+  __int64 i; // [rsp+0h] [rbp-38h]
+  __int64 v4; // [rsp+8h] [rbp-30h]
+
+  v4 = *(int *)(a1 + 60) + a1;
+  for ( i = v4 + *(unsigned __int16 *)(v4 + 20) + 24;
+        i != 40LL * *(unsigned __int16 *)(v4 + 6) + v4 + *(unsigned __int16 *)(v4 + 20) + 24;
+        i += 40 )
+  {
+    if ( a2 >= *(unsigned int *)(i + 12) && a2 < (unsigned int)(*(_DWORD *)(i + 8) + *(_DWORD *)(i + 12)) )
+      return i;
+  }
+  return 0;
+}
+
+// ---- 0x140002A30 sub_140002A30 (size=138) ----
+bool __fastcall sub_140002A30(__int64 a1)
+{
+  __int64 v2; // [rsp+8h] [rbp-20h]
+
+  if ( a1 == 0 )
+    return false;
+  if ( *(_WORD *)a1 != 23117 )
+    return false;
+  v2 = *(int *)(a1 + 60) + a1;
+  return *(_DWORD *)v2 == 17744 && *(_WORD *)(v2 + 24) == 523;
+}
+
+// ---- 0x140002AC0 sub_140002AC0 (size=10) ----
+_TEB *sub_140002AC0()
+{
+  return NtCurrentTeb();
+}
+
+// ---- 0x140002AD0 sub_140002AD0 (size=98) ----
+char sub_140002AD0()
+{
+  signed __int64 v1; // [rsp+20h] [rbp-28h]
+  PVOID StackBase; // [rsp+28h] [rbp-20h]
+
+  if ( (unsigned int)sub_140003EC0() == 0 )
+    return 0;
+  StackBase = sub_140002AC0()->NtTib.StackBase;
+  while ( 1 )
+  {
+    v1 = _InterlockedCompareExchange64(&qword_1400072E8, (signed __int64)StackBase, 0);
+    if ( v1 == 0 )
+      break;
+    if ( StackBase == (PVOID)v1 )
+      return 1;
+  }
+  return 0;
+}
+
+// ---- 0x140002B40 sub_140002B40 (size=47) ----
+char sub_140002B40()
+{
+  if ( (unsigned int)sub_140003EC0() != 0 )
+  {
+    sub_1400039D0();
+  }
+  else
+  {
+    if ( sub_140002870() != 0 )
+      return 0;
+    sub_140002890();
+  }
+  return 1;
+}
+
+// ---- 0x140002B70 sub_140002B70 (size=29) ----
+bool sub_140002B70()
+{
+  return (unsigned __int8)sub_140002CF0(0) != 0;
+}
+
+// ---- 0x140002B90 sub_140002B90 (size=48) ----
+char sub_140002B90()
+{
+  if ( (unsigned __int8)sub_1400041E0() == 0 )
+    return 0;
+  if ( (unsigned __int8)sub_1400041E0() != 0 )
+    return 1;
+  sub_1400041F0();
+  return 0;
+}
+
+// ---- 0x140002BC0 sub_140002BC0 (size=21) ----
+char sub_140002BC0()
+{
+  sub_1400041F0();
+  sub_1400041F0();
+  return 1;
+}
+
+// ---- 0x140002BE0 sub_140002BE0 (size=102) ----
+int __fastcall sub_140002BE0(
+        __int64 a1,
+        int a2,
+        __int64 a3,
+        void (__fastcall *a4)(__int64, _QWORD, __int64),
+        unsigned int ExceptionNum,
+        struct _EXCEPTION_POINTERS *ExceptionPtr)
+{
+  if ( (unsigned int)sub_140003EC0() == 0 && a2 == 1 )
+    a4(a1, 0, a3);
+  return seh_filter_dll(ExceptionNum, ExceptionPtr);
+}
+
+// ---- 0x140002C50 sub_140002C50 (size=48) ----
+void sub_140002C50()
+{
+  if ( (unsigned int)sub_140003EC0() != 0 )
+  {
+    execute_onexit_table(&Table);
+  }
+  else if ( (unsigned int)sub_140004220() == 0 )
+  {
+    cexit();
+  }
+}
+
+// ---- 0x140002C80 sub_140002C80 (size=22) ----
+__int64 sub_140002C80()
+{
+  __int64 v0; // rcx
+
+  sub_140004210(0);
+  return sub_140004210(v0);
+}
+
+// ---- 0x140002CA0 sub_140002CA0 (size=74) ----
+char __fastcall sub_140002CA0(int a1)
+{
+  if ( a1 == 0 )
+    byte_1400072F0 = 1;
+  sub_1400039D0();
+  if ( (unsigned __int8)sub_1400041D0() == 0 )
+    return 0;
+  if ( (unsigned __int8)sub_1400041D0() != 0 )
+    return 1;
+  sub_140004200(0);
+  return 0;
+}
+
+// ---- 0x140002CF0 sub_140002CF0 (size=261) ----
+char __fastcall sub_140002CF0(unsigned int a1)
+{
+  _onexit_table_t v2; // [rsp+28h] [rbp-50h] BYREF
+  _onexit_table_t v3[2]; // [rsp+40h] [rbp-38h] BYREF
+
+  if ( byte_1400072F1 != 0 )
+    return 1;
+  if ( a1 >= 2 )
+    _report_securityfailure(5);
+  if ( (unsigned int)sub_140003EC0() == 0 || a1 != 0 )
+  {
+    memset(&v2, 255, sizeof(v2));
+    Table = v2;
+    memset(v3, 255, 24);
+    stru_140007310 = v3[0];
+  }
+  else
+  {
+    if ( initialize_onexit_table(&Table) != 0 )
+      return 0;
+    if ( initialize_onexit_table(&stru_140007310) != 0 )
+      return 0;
+  }
+  byte_1400072F1 = 1;
+  return 1;
+}
+
+// ---- 0x140002E00 sub_140002E00 (size=139) ----
+bool __fastcall sub_140002E00(__int64 a1)
+{
+  __int64 v2; // [rsp+30h] [rbp-28h]
+
+  if ( !sub_140002A30(0x140000000LL) )
+    return false;
+  v2 = sub_140002960(0x140000000LL, a1 - 0x140000000LL);
+  return v2 != 0 && *(_DWORD *)(v2 + 36) >= 0;
+}
+
+// ---- 0x140002E90 sub_140002E90 (size=47) ----
+__int64 __fastcall sub_140002E90(unsigned __int8 a1)
+{
+  __int64 result; // rax
+
+  result = sub_140003EC0();
+  if ( (_DWORD)result != 0 )
+  {
+    result = a1;
+    if ( a1 == 0 )
+      return _InterlockedExchange64(&qword_1400072E8, 0);
+  }
+  return result;
+}
+
+// ---- 0x140002EC0 sub_140002EC0 (size=63) ----
+char __fastcall sub_140002EC0(unsigned __int8 a1, char a2)
+{
+  if ( byte_1400072F0 != 0 && a2 != 0 )
+    return 1;
+  sub_140004200(a1);
+  sub_140004200(a1);
+  return 1;
+}
+
+// ---- 0x140002F00 sub_140002F00 (size=125) ----
+void (__cdecl *__fastcall sub_140002F00(void (__cdecl *a1)()))()
+{
+  if ( Table._first == (_PVFV *)-1LL )
+  {
+    if ( crt_atexit(a1) != 0 )
+      return nullptr;
+    else
+      return a1;
+  }
+  else if ( register_onexit_function(&Table, (_onexit_t)a1) != 0 )
+  {
+    return nullptr;
+  }
+  else
+  {
+    return a1;
+  }
+}
+
+// ---- 0x140002F80 sub_140002F80 (size=75) ----
+int __fastcall sub_140002F80(void (__cdecl *a1)())
+{
+  if ( stru_140007310._first == (_PVFV *)-1LL )
+    return crt_at_quick_exit(a1);
+  else
+    return register_onexit_function(&stru_140007310, (_onexit_t)a1);
+}
+
+// ---- 0x140002FD0 sub_140002FD0 (size=51) ----
+__int64 __fastcall sub_140002FD0(void (__cdecl *a1)())
+{
+  if ( sub_140002F00(a1) != nullptr )
+    return 0;
+  else
+    return (unsigned int)-1;
+}
+
+// ---- 0x140003150 UserMathErrorFunction (size=8) ----
+__int64 __fastcall UserMathErrorFunction(struct _exception *a1)
+{
+  return 0;
+}
+
+// ---- 0x140003160 sub_140003160 (size=6) ----
+__int64 sub_140003160()
+{
+  return 1;
+}
+
+// ---- 0x140003170 sub_140003170 (size=3) ----
+__int64 sub_140003170()
+{
+  return 0;
+}
+
+// ---- 0x140003180 sub_140003180 (size=6) ----
+__int64 sub_140003180()
+{
+  return 0x4000;
+}
+
+// ---- 0x140003190 sub_140003190 (size=3) ----
+__int64 sub_140003190()
+{
+  return 0;
+}
+
+// ---- 0x1400031A0 sub_1400031A0 (size=3) ----
+__int64 sub_1400031A0()
+{
+  return 0;
+}
+
+// ---- 0x1400031B0 sub_1400031B0 (size=23) ----
+void sub_1400031B0()
+{
+  InitializeSListHead(&ListHead);
+}
+
+// ---- 0x1400031D0 sub_1400031D0 (size=22) ----
+__int64 sub_1400031D0()
+{
+  return _std_type_info_destroy_list(&ListHead);
+}
+
+// ---- 0x1400031F0 sub_1400031F0 (size=3) ----
+char sub_1400031F0()
+{
+  return 1;
+}
+
+// ---- 0x140003200 nullsub_1 (size=3) ----
+void nullsub_1()
+{
+  ;
+}
+
+// ---- 0x140003210 nullsub_2 (size=3) ----
+void nullsub_2()
+{
+  ;
+}
+
+// ---- 0x140003220 sub_140003220 (size=8) ----
+void *sub_140003220()
+{
+  return &unk_140007348;
+}
+
+// ---- 0x140003230 sub_140003230 (size=69) ----
+__int64 sub_140003230()
+{
+  __int64 result; // rax
+  _QWORD *v1; // [rsp+20h] [rbp-18h]
+  _QWORD *v2; // [rsp+28h] [rbp-10h]
+
+  v1 = sub_1400024F0();
+  *v1 |= 0x24uLL;
+  v2 = sub_140003220();
+  result = *v2 | 2LL;
+  *v2 = result;
+  return result;
+}
+
+// ---- 0x140003280 sub_140003280 (size=37) ----
+_BOOL8 sub_140003280()
+{
+  return dword_1400071BC == 0;
+}
+
+// ---- 0x1400032B0 sub_1400032B0 (size=8) ----
+void *sub_1400032B0()
+{
+  return &unk_140007378;
+}
+
+// ---- 0x1400032C0 sub_1400032C0 (size=8) ----
+void *sub_1400032C0()
+{
+  return &unk_140007370;
+}
+
+// ---- 0x1400032D0 sub_1400032D0 (size=15) ----
+void sub_1400032D0()
+{
+  dword_140007350 = 0;
+}
+
+// ---- 0x1400032EC nullsub_3 (size=1) ----
+void nullsub_3()
+{
+  ;
+}
+
+// ---- 0x1400032F0 sub_1400032F0 (size=81) ----
+__int64 sub_1400032F0()
+{
+  struct _STARTUPINFOW StartupInfo; // [rsp+30h] [rbp-78h] BYREF
+
+  memset(&StartupInfo, 0, sizeof(StartupInfo));
+  GetStartupInfoW(&StartupInfo);
+  if ( (StartupInfo.dwFlags & 1) != 0 )
+    return StartupInfo.wShowWindow;
+  else
+    return 10;
+}
+
+// ---- 0x140003350 sub_140003350 (size=14) ----
+__int64 sub_140003350()
+{
+  return sub_140003440();
+}
+
+// ---- 0x140003360 sub_140003360 (size=3) ----
+__int64 sub_140003360()
+{
+  return 0;
+}
+
+// ---- 0x140003370 sub_140003370 (size=166) ----
+bool sub_140003370()
+{
+  HMODULE ModuleHandleW; // [rsp+20h] [rbp-18h]
+  char *v2; // [rsp+28h] [rbp-10h]
+
+  ModuleHandleW = GetModuleHandleW(nullptr);
+  if ( ModuleHandleW == nullptr )
+    return false;
+  if ( *(_WORD *)ModuleHandleW != 23117 )
+    return false;
+  v2 = (char *)ModuleHandleW + *((int *)ModuleHandleW + 15);
+  if ( *(_DWORD *)v2 != 17744 )
+    return false;
+  if ( *((_WORD *)v2 + 12) != 523 )
+    return false;
+  if ( *((_DWORD *)v2 + 33) > 0xEu )
+    return *((_DWORD *)v2 + 62) != 0;
+  return false;
+}
+
+// ---- 0x140003420 sub_140003420 (size=23) ----
+LPTOP_LEVEL_EXCEPTION_FILTER sub_140003420()
+{
+  return SetUnhandledExceptionFilter(TopLevelExceptionFilter);
+}
+
+// ---- 0x140003440 sub_140003440 (size=3) ----
+__int64 sub_140003440()
+{
+  return 0;
+}
+
+// ---- 0x140003450 TopLevelExceptionFilter (size=155) ----
+__int64 __fastcall TopLevelExceptionFilter(struct _EXCEPTION_POINTERS *ExceptionInfo)
+{
+  PEXCEPTION_RECORD ExceptionRecord; // [rsp+20h] [rbp-18h]
+  PCONTEXT ContextRecord; // [rsp+28h] [rbp-10h]
+
+  ExceptionRecord = ExceptionInfo->ExceptionRecord;
+  if ( ExceptionInfo->ExceptionRecord->ExceptionCode == -529697949
+    && ExceptionRecord->NumberParameters == 4
+    && (LODWORD(ExceptionRecord->ExceptionInformation[0]) == 429065504
+     || LODWORD(ExceptionRecord->ExceptionInformation[0]) == 429065505
+     || LODWORD(ExceptionRecord->ExceptionInformation[0]) == 429065506
+     || LODWORD(ExceptionRecord->ExceptionInformation[0]) == 26820608) )
+  {
+    *(_QWORD *)_current_exception() = ExceptionRecord;
+    ContextRecord = ExceptionInfo->ContextRecord;
+    *(_QWORD *)_current_exception_context() = ContextRecord;
+    terminate();
+  }
+  return 0;
+}
+
+// ---- 0x1400034F0 sub_1400034F0 (size=66) ----
+void __spoils<> sub_1400034F0()
+{
+  ;
+}
+
+// ---- 0x140003540 sub_140003540 (size=66) ----
+void __spoils<> sub_140003540()
+{
+  ;
+}
+
+// ---- 0x140003590 sub_140003590 (size=6) ----
+void sub_140003590()
+{
+  ;
+}
+
+// ---- 0x1400035A0 sub_1400035A0 (size=30) ----
+__int64 __fastcall sub_1400035A0(__int64 a1)
+{
+  return *(_QWORD *)a1;
+}
+
+// ---- 0x1400035C0 sub_1400035C0 (size=24) ----
+__int64 __fastcall sub_1400035C0(__int64 a1)
+{
+  return sub_1400035A0(a1);
+}
+
+// ---- 0x1400035E0 sub_1400035E0 (size=29) ----
+__int64 __fastcall sub_1400035E0(__int64 a1)
+{
+  __int64 result; // rax
+
+  result = sub_140003730(a1);
+  if ( (_DWORD)result != 0 )
+    __debugbreak();
+  return result;
+}
+
+// ---- 0x140003600 sub_140003600 (size=35) ----
+__int64 __fastcall sub_140003600(__int64 a1)
+{
+  __int64 result; // rax
+
+  result = sub_140003730(a1);
+  if ( (_DWORD)result != 0 )
+    __fastfail(0x41u);
+  return result;
+}
+
+// ---- 0x140003630 sub_140003630 (size=6) ----
+void sub_140003630()
+{
+  ;
+}
+
+// ---- 0x140003640 sub_140003640 (size=39) ----
+__int64 __fastcall sub_140003640(__int64 a1)
+{
+  __int64 result; // rax
+
+  result = sub_140003730(a1);
+  if ( (_DWORD)result != 0 )
+    return sub_140003670(a1);
+  return result;
+}
+
+// ---- 0x140003670 sub_140003670 (size=49) ----
+__int64 (__fastcall *__fastcall sub_140003670(__int64 a1))(__int64)
+{
+  __int64 (__fastcall *result)(__int64); // rax
+
+  result = (__int64 (__fastcall *)(__int64))sub_1400035C0((__int64)&_castguard_check_failure_os_handled_fptr);
+  if ( result != nullptr )
+    return (__int64 (__fastcall *)(__int64))result(a1);
+  return result;
+}
+
+// ---- 0x1400036B0 sub_1400036B0 (size=39) ----
+__int64 __fastcall sub_1400036B0(__int64 a1)
+{
+  __int64 result; // rax
+
+  result = sub_140003730(a1);
+  if ( (_DWORD)result != 0 )
+    return sub_1400036E0(a1);
+  return result;
+}
+
+// ---- 0x1400036E0 sub_1400036E0 (size=66) ----
+__int64 (__fastcall *__fastcall sub_1400036E0(__int64 a1))(__int64)
+{
+  __int64 (__fastcall *result)(__int64); // rax
+
+  result = (__int64 (__fastcall *)(__int64))sub_1400035C0((__int64)&unk_140007358);
+  if ( result != nullptr )
+    return (__int64 (__fastcall *)(__int64))result(a1);
+  return result;
+}
+
+// ---- 0x140003730 sub_140003730 (size=107) ----
+_BOOL8 __fastcall sub_140003730(void *a1)
+{
+  return a1 == &unk_140005480;
+}
+
+// ---- 0x1400037A0 sub_1400037A0 (size=37) ----
+__int64 __fastcall sub_1400037A0(__int64 a1)
+{
+  return _InterlockedExchange64(&qword_140007358, a1);
+}
+
+// ---- 0x1400037D0 sub_1400037D0 (size=63) ----
+__int64 __fastcall sub_1400037D0(void *a1, __int64 a2, __int64 a3)
+{
+  __int64 result; // rax
+
+  result = sub_140003910(a1, a2, a3);
+  if ( (_DWORD)result != 0 )
+  {
+    result = sub_140003730(a1);
+    if ( (_DWORD)result != 0 )
+      __debugbreak();
+  }
+  return result;
+}
+
+// ---- 0x140003810 sub_140003810 (size=69) ----
+__int64 __fastcall sub_140003810(void *a1, __int64 a2, __int64 a3)
+{
+  __int64 result; // rax
+
+  result = sub_140003910(a1, a2, a3);
+  if ( (_DWORD)result != 0 )
+  {
+    result = sub_140003730(a1);
+    if ( (_DWORD)result != 0 )
+      __fastfail(0x41u);
+  }
+  return result;
+}
+
+// ---- 0x140003860 sub_140003860 (size=16) ----
+void sub_140003860()
+{
+  ;
+}
+
+// ---- 0x140003870 sub_140003870 (size=73) ----
+__int64 (__fastcall *__fastcall sub_140003870(void *a1, __int64 a2, __int64 a3))(__int64)
+{
+  __int64 (__fastcall *result)(__int64); // rax
+
+  result = (__int64 (__fastcall *)(__int64))sub_140003910(a1, a2, a3);
+  if ( (_DWORD)result != 0 )
+  {
+    result = (__int64 (__fastcall *)(__int64))sub_140003730(a1);
+    if ( (_DWORD)result != 0 )
+      return sub_140003670((__int64)a1);
+  }
+  return result;
+}
+
+// ---- 0x1400038C0 sub_1400038C0 (size=73) ----
+__int64 (__fastcall *__fastcall sub_1400038C0(void *a1, __int64 a2, __int64 a3))(__int64)
+{
+  __int64 (__fastcall *result)(__int64); // rax
+
+  result = (__int64 (__fastcall *)(__int64))sub_140003910(a1, a2, a3);
+  if ( (_DWORD)result != 0 )
+  {
+    result = (__int64 (__fastcall *)(__int64))sub_140003730(a1);
+    if ( (_DWORD)result != 0 )
+      return sub_1400036E0((__int64)a1);
+  }
+  return result;
+}
+
+// ---- 0x140003910 sub_140003910 (size=105) ----
+_BOOL8 __fastcall sub_140003910(__int64 a1, __int64 a2, unsigned __int64 a3)
+{
+  return a1 - ((__int64)&unk_140005480 + a2) > a3;
+}
+
+// ---- 0x140003980 sub_140003980 (size=55) ----
+_BOOL8 sub_140003980()
+{
+  return sub_1400035C0((__int64)_guard_check_icall_fptr) != (_QWORD)sub_140003590;
+}
+
+// ---- 0x1400039C0 sub_1400039C0 (size=3) ----
+__int64 sub_1400039C0()
+{
+  return 0;
+}
+
+// ---- 0x1400039D0 sub_1400039D0 (size=1261) ----
+__int64 sub_1400039D0()
+{
+  bool v26; // [rsp+0h] [rbp-68h]
+  int v27; // [rsp+10h] [rbp-58h]
+  int v28; // [rsp+24h] [rbp-44h]
+
+  _RAX = 0;
+  __asm { cpuid }
+  v28 = _RAX;
+  v26 = ((unsigned int)_RCX ^ 0x6C65746E | (unsigned int)_RDX ^ 0x49656E69 | (unsigned int)_RBX ^ 0x756E6547) == 0;
+  _RAX = 1;
+  __asm { cpuid }
+  if ( v26 )
+  {
+    qword_1400071C8 = 0x8000;
+    qword_1400071D0 = -1;
+    if ( (_RAX & 0xFFF3FF0) == 0x106C0
+      || (_RAX & 0xFFF3FF0) == 0x20660
+      || (_RAX & 0xFFF3FF0) == 0x20670
+      || (_RAX & 0xFFF3FF0) == 0x30650
+      || (_RAX & 0xFFF3FF0) == 0x30660
+      || (_RAX & 0xFFF3FF0) == 0x30670 )
+    {
+      dword_140007360 |= 1u;
+    }
+  }
+  v27 = _RCX;
+  if ( v28 >= 7 )
+  {
+    _RAX = 7;
+    __asm { cpuid }
+    if ( (_RBX & 0x200) != 0 )
+      dword_140007360 |= 2u;
+    if ( (int)_RAX >= 1 )
+    {
+      _RAX = 7;
+      __asm { cpuid }
+    }
+    if ( v28 >= 36 )
+    {
+      _RAX = 36;
+      __asm { cpuid }
+    }
+  }
+  dword_1400071C0 = 1;
+  dword_1400071C4 = 2;
+  qword_1400071D8 &= ~1uLL;
+  if ( (v27 & 0x100000) != 0 )
+  {
+    dword_1400071C0 = 2;
+    dword_1400071C4 |= 4u;
+    qword_1400071D8 &= ~0x10uLL;
+  }
+  if ( (v27 & 0x8000000) != 0 )
+    __asm { xgetbv }
+  return 0;
+}
+
+// ---- 0x140003EC0 sub_140003EC0 (size=37) ----
+_BOOL8 sub_140003EC0()
+{
+  return dword_140007250 != 0;
+}
+
+// ---- 0x14000406C nullsub_4 (size=1) ----
+void nullsub_4()
+{
+  ;
+}
+
+// ---- 0x140004077 nullsub_5 (size=1) ----
+void nullsub_5()
+{
+  ;
+}
+
+// ---- 0x14000408C nullsub_6 (size=1) ----
+void nullsub_6()
+{
+  ;
+}
+
+// ---- 0x1400040A5 nullsub_7 (size=1) ----
+void nullsub_7()
+{
+  ;
+}
+
+// ---- 0x1400041D0 sub_1400041D0 (size=3) ----
+char sub_1400041D0()
+{
+  return 1;
+}
+
+// ---- 0x1400041E0 sub_1400041E0 (size=3) ----
+char sub_1400041E0()
+{
+  return 1;
+}
+
+// ---- 0x1400041F0 sub_1400041F0 (size=3) ----
+char sub_1400041F0()
+{
+  return 1;
+}
+
+// ---- 0x140004200 sub_140004200 (size=7) ----
+char sub_140004200()
+{
+  return 1;
+}
+
+// ---- 0x140004210 sub_140004210 (size=7) ----
+char sub_140004210()
+{
+  return 1;
+}
+
+// ---- 0x140004220 sub_140004220 (size=3) ----
+__int64 sub_140004220()
+{
+  return 0;
+}
+
+// ---- 0x140004240 _guard_dispatch_icall_nop (size=2) ----
+__int64 __fastcall guard_dispatch_icall_nop()
+{
+  __int64 (*v0)(void); // rax
+
+  return v0();
+}
+
+// ---- 0x140004260 _guard_xfg_dispatch_icall_nop (size=6) ----
+// attributes: thunk
+__int64 __fastcall guard_xfg_dispatch_icall_nop()
+{
+  __int64 (*v0)(void); // rax
+
+  return v0();
+}
+
+// ---- 0x140004270 sub_140004270 (size=48) ----
+int __fastcall sub_140004270(__int64 a1, __int64 a2)
+{
+  *(_QWORD *)(a2 + 64) = a1;
+  *(_DWORD *)(a2 + 36) = ***(_DWORD ***)(a2 + 64);
+  return seh_filter_exe(*(_DWORD *)(a2 + 36), *(struct _EXCEPTION_POINTERS **)(a2 + 64));
+}
+
+// ---- 0x1400042A0 sub_1400042A0 (size=61) ----
+__int64 __fastcall sub_1400042A0(__int64 a1, __int64 a2)
+{
+  *(_QWORD *)(a2 + 72) = a1;
+  *(_DWORD *)(a2 + 36) = ***(_DWORD ***)(a2 + 72);
+  *(_DWORD *)(a2 + 32) = *(_DWORD *)(a2 + 36) == -1073741819;
+  return *(unsigned int *)(a2 + 32);
+}
+
+---
+
+Output exactly one ```c code block with the complete C source file.

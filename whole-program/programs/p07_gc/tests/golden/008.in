@@ -1,0 +1,4 @@
+new 0 12
+new 1 0
+link 0 11 1
+stat

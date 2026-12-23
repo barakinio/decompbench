@@ -1,0 +1,823 @@
+You are an expert reverse engineer and C programmer. You will be given decompiler pseudo-C for a Windows x86-64 PE program, a binary metadata context pack, and a minimal command-line I/O contract. Reconstruct the complete C source code of the program so that it behaves identically to the original binary.
+
+Rules:
+- Single-shot: you cannot execute code, inspect the binary, access files, or use tools. Work only from the supplied material.
+- Output the complete C source for one translation unit (a single `.c` file) that compiles cleanly as C11 with MSVC x64 (`cl /std:c11 /MD`) and links against the standard C runtime and Windows system libraries available in a default MSVC developer prompt.
+- Put `main` and every helper function, struct, constant, and table needed by the program in that one file. Do not output a build script, tests, or prose outside the code block.
+- Match observable behavior exactly: every byte written to stdout (including text-mode/CRLF vs binary-mode behavior), exit codes, argument handling, malformed-input handling, and edge cases.
+- The contract only gives the I/O shape and error exit codes. The algorithms, constants, tables, and error conditions must be recovered from the pseudo-C.
+- Decompiler artifacts such as `uVar1`, `FUN_140001000`, `undefined8`, `_QWORD`, and missing types are expected; infer real types and semantics from the code.
+- Keep the implementation deterministic and self-contained. Do not call external programs or read files other than stdin.
+- Output format: exactly one fenced code block containing C code, with no commentary before or after it. The response is capped at 16384 tokens; prioritize a complete, compiling program over explanations.
+
+
+# Target
+
+- Program: `p00_calib`
+- Variant: `B1`
+- Decompiler track: `ida`
+
+Reconstruct the original program as a single C11 source file. The full decompiler output, binary context, and CLI contract follow. Nothing has been truncated.
+
+---
+
+## Binary context
+
+# Binary context: p00_calib / B1
+
+## File
+- binary: `p00_calib.exe`
+- sha256: `ec6768fe4993cec4a5a910de0f686d028ced867a96c930456dc2ea8b3fd687d6`
+- size: 13824 bytes
+- format: PE32+, machine=0x8664 (x86-64)
+- subsystem: 3 (console)
+- image base: 0x140000000
+- entry point: RVA 0x163C (VA 0x14000163C)
+- linker version: 14.50, OS version: 6.0
+- DllCharacteristics: 0x8160 (HIGH_ENTROPY_VA, DYNAMIC_BASE, NX_COMPAT, TERMINAL_SERVER_AWARE/CET_COMPAT)
+- debug directory in artifact: yes (not used, stripped before decompilation)
+- PDB file beside artifact: yes (never loaded)
+
+## Sections
+
+| name | VA | vsize | raw | entropy | characteristics |
+|---|---|---|---|---|---|
+| .text | 0x140001000 | 0x145C | 0x1600 | 5.860 | CNT_CODE, MEM_EXECUTE, MEM_READ |
+| .rdata | 0x140003000 | 0x1248 | 0x1400 | 3.886 | CNT_INITIALIZED_DATA, MEM_READ |
+| .data | 0x140005000 | 0x140 | 0x200 | 0.532 | CNT_INITIALIZED_DATA, MEM_READ, MEM_WRITE |
+| .pdata | 0x140006000 | 0x264 | 0x400 | 2.635 | CNT_INITIALIZED_DATA, MEM_READ |
+| .reloc | 0x140007000 | 0x2C | 0x200 | 0.638 | CNT_INITIALIZED_DATA, MEM_DISCARDABLE, MEM_READ |
+
+## Imports
+
+- **KERNEL32.dll** (8): `QueryPerformanceCounter`, `GetCurrentProcessId`, `GetCurrentThreadId`, `GetSystemTimeAsFileTime`, `InitializeSListHead`, `SetUnhandledExceptionFilter`, `GetStartupInfoW`, `GetModuleHandleW`
+- **VCRUNTIME140.dll** (6): `__C_specific_handler`, `__std_type_info_destroy_list`, `__current_exception`, `__current_exception_context`, `memset`, `memcpy`
+- **api-ms-win-crt-stdio-l1-1-0.dll** (5): `_set_fmode`, `puts`, `__stdio_common_vfprintf`, `__p__commode`, `__acrt_iob_func`
+- **api-ms-win-crt-string-l1-1-0.dll** (1): `strlen`
+- **api-ms-win-crt-runtime-l1-1-0.dll** (21): `_initialize_narrow_environment`, `_get_initial_narrow_environment`, `_initterm`, `_configure_narrow_argv`, `_set_app_type`, `exit`, `_exit`, `terminate`, `__p___argc`, `__p___argv`, `_cexit`, `_initterm_e`, `_register_thread_local_exe_atexit_callback`, `_seh_filter_exe`, `_c_exit`, `_crt_at_quick_exit`, `_seh_filter_dll`, `_initialize_onexit_table`, `_register_onexit_function`, `_execute_onexit_table`, `_crt_atexit`
+- **api-ms-win-crt-math-l1-1-0.dll** (1): `__setusermatherr`
+- **api-ms-win-crt-locale-l1-1-0.dll** (1): `_configthreadlocale`
+- **api-ms-win-crt-heap-l1-1-0.dll** (1): `_set_new_mode`
+
+## Exports
+
+(none)
+
+## Load config / hardening
+
+- Load config directory: present (size 0x140)
+- Security cookie (/GS): present (VA 0x140005040)
+- CFG GuardFlags: 0x00000100 (CF_INSTRUMENTED)
+- CFG function table: absent
+- CFG check function pointer: present
+
+## TLS
+
+- TLS directory: absent
+
+## Resources
+
+(none)
+
+## Strings
+
+126 printable runs (ASCII or UTF-16LE, length >= 2), including repeated addresses and possible false positives.
+
+| VA | section | encoding | text |
+|---|---|---|---|
+| 0x140003010 | .rdata | ascii | `(>` |
+| 0x140003018 | .rdata | ascii | `>>` |
+| 0x140003020 | .rdata | ascii | `X>` |
+| 0x140003028 | .rdata | ascii | `n>` |
+| 0x140003068 | .rdata | ascii | `,?` |
+| 0x140003070 | .rdata | ascii | `>B` |
+| 0x1400030D8 | .rdata | ascii | `4@` |
+| 0x1400030E0 | .rdata | ascii | `<@` |
+| 0x1400030E8 | .rdata | ascii | `lA` |
+| 0x1400030F0 | .rdata | ascii | `R@` |
+| 0x1400030F8 | .rdata | ascii | `\`@` |
+| 0x140003100 | .rdata | ascii | `n@` |
+| 0x140003108 | .rdata | ascii | `&@` |
+| 0x140003120 | .rdata | ascii | `x@` |
+| 0x140003128 | .rdata | ascii | `VA` |
+| 0x140003148 | .rdata | ascii | `0A` |
+| 0x140003150 | .rdata | ascii | `HA` |
+| 0x140003160 | .rdata | ascii | `D@` |
+| 0x140003168 | .rdata | ascii | `Z?` |
+| 0x140003170 | .rdata | ascii | `b?` |
+| 0x140003180 | .rdata | ascii | `H?` |
+| 0x140003190 | .rdata | ascii | `\|?` |
+| 0x1400031B8 | .rdata | ascii | ` $` |
+| 0x1400031C0 | .rdata | ascii | ` $` |
+| 0x140003230 | .rdata | ascii | `ERR usage` |
+| 0x140003240 | .rdata | ascii | `ERR hex` |
+| 0x140003248 | .rdata | ascii | `ERR varint` |
+| 0x140003258 | .rdata | ascii | `%llu %016llx` |
+| 0x1400032D8 | .rdata | ascii | `@P` |
+| 0x1400035D0 | .rdata | ascii | `e!` |
+| 0x1400035D4 | .rdata | ascii | `t!` |
+| 0x1400035DC | .rdata | ascii | `&"` |
+| 0x1400035E0 | .rdata | ascii | `{"` |
+| 0x1400035F4 | .rdata | ascii | `&$` |
+| 0x140003A2C | .rdata | ascii | `&$` |
+| 0x140003A3C | .rdata | ascii | `&$` |
+| 0x140003A84 | .rdata | ascii | `D$` |
+| 0x140003BA4 | .rdata | ascii | `X<` |
+| 0x140003BC4 | .rdata | ascii | `6?` |
+| 0x140003BC8 | .rdata | ascii | `H0` |
+| 0x140003BD8 | .rdata | ascii | `xA` |
+| 0x140003BDC | .rdata | ascii | `\`1` |
+| 0x140003C68 | .rdata | ascii | `(>` |
+| 0x140003C70 | .rdata | ascii | `>>` |
+| 0x140003C78 | .rdata | ascii | `X>` |
+| 0x140003C80 | .rdata | ascii | `n>` |
+| 0x140003CC0 | .rdata | ascii | `,?` |
+| 0x140003CC8 | .rdata | ascii | `>B` |
+| 0x140003D30 | .rdata | ascii | `4@` |
+| 0x140003D38 | .rdata | ascii | `<@` |
+| 0x140003D40 | .rdata | ascii | `lA` |
+| 0x140003D48 | .rdata | ascii | `R@` |
+| 0x140003D50 | .rdata | ascii | `\`@` |
+| 0x140003D58 | .rdata | ascii | `n@` |
+| 0x140003D60 | .rdata | ascii | `&@` |
+| 0x140003D78 | .rdata | ascii | `x@` |
+| 0x140003D80 | .rdata | ascii | `VA` |
+| 0x140003DA0 | .rdata | ascii | `0A` |
+| 0x140003DA8 | .rdata | ascii | `HA` |
+| 0x140003DB8 | .rdata | ascii | `D@` |
+| 0x140003DC0 | .rdata | ascii | `Z?` |
+| 0x140003DC8 | .rdata | ascii | `b?` |
+| 0x140003DD8 | .rdata | ascii | `H?` |
+| 0x140003DE8 | .rdata | ascii | `\|?` |
+| 0x140003DFA | .rdata | ascii | `QueryPerformanceCounter` |
+| 0x140003E14 | .rdata | ascii | `GetCurrentProcessId` |
+| 0x140003E2A | .rdata | ascii | `GetCurrentThreadId` |
+| 0x140003E40 | .rdata | ascii | `GetSystemTimeAsFileTime` |
+| 0x140003E5A | .rdata | ascii | `InitializeSListHead` |
+| 0x140003E70 | .rdata | ascii | `SetUnhandledExceptionFilter` |
+| 0x140003E8E | .rdata | ascii | `GetStartupInfoW` |
+| 0x140003EA0 | .rdata | ascii | `GetModuleHandleW` |
+| 0x140003EB2 | .rdata | ascii | `KERNEL32.dll` |
+| 0x140003EC2 | .rdata | ascii | `__C_specific_handler` |
+| 0x140003EDA | .rdata | ascii | `__std_type_info_destroy_list` |
+| 0x140003EFA | .rdata | ascii | `__current_exception` |
+| 0x140003F10 | .rdata | ascii | `__current_exception_context` |
+| 0x140003F2A | .rdata | utf16 | `t>` |
+| 0x140003F2E | .rdata | ascii | `memset` |
+| 0x140003F36 | .rdata | ascii | `VCRUNTIME140.dll` |
+| 0x140003F4A | .rdata | ascii | `__acrt_iob_func` |
+| 0x140003F5C | .rdata | ascii | `puts` |
+| 0x140003F64 | .rdata | ascii | `__stdio_common_vfprintf` |
+| 0x140003F7E | .rdata | ascii | `strlen` |
+| 0x140003F88 | .rdata | ascii | `_seh_filter_exe` |
+| 0x140003F96 | .rdata | utf16 | `eB` |
+| 0x140003F9A | .rdata | ascii | `_set_app_type` |
+| 0x140003FAA | .rdata | ascii | `__setusermatherr` |
+| 0x140003FBE | .rdata | ascii | `_configure_narrow_argv` |
+| 0x140003FD8 | .rdata | ascii | `_initialize_narrow_environment` |
+| 0x140003FFA | .rdata | ascii | `_get_initial_narrow_environment` |
+| 0x140004018 | .rdata | utf16 | `t6` |
+| 0x14000401C | .rdata | ascii | `_initterm` |
+| 0x140004024 | .rdata | utf16 | `m7` |
+| 0x140004028 | .rdata | ascii | `_initterm_e` |
+| 0x140004032 | .rdata | utf16 | `eU` |
+| 0x140004036 | .rdata | ascii | `exit` |
+| 0x14000403E | .rdata | ascii | `_exit` |
+| 0x140004042 | .rdata | utf16 | `tT` |
+| 0x140004046 | .rdata | ascii | `_set_fmode` |
+| 0x140004054 | .rdata | ascii | `__p___argc` |
+| 0x140004062 | .rdata | ascii | `__p___argv` |
+| 0x140004070 | .rdata | ascii | `_cexit` |
+| 0x14000407A | .rdata | ascii | `_c_exit` |
+| 0x140004080 | .rdata | utf16 | `t=` |
+| 0x140004084 | .rdata | ascii | `_register_thread_local_exe_atexit_callback` |
+| 0x1400040B2 | .rdata | ascii | `_configthreadlocale` |
+| 0x1400040C8 | .rdata | ascii | `_set_new_mode` |
+| 0x1400040D8 | .rdata | ascii | `__p__commode` |
+| 0x1400040E8 | .rdata | ascii | `_seh_filter_dll` |
+| 0x1400040F6 | .rdata | utf16 | `l4` |
+| 0x1400040FA | .rdata | ascii | `_initialize_onexit_table` |
+| 0x140004116 | .rdata | ascii | `_register_onexit_function` |
+| 0x14000412E | .rdata | utf16 | `n"` |
+| 0x140004132 | .rdata | ascii | `_execute_onexit_table` |
+| 0x14000414A | .rdata | ascii | `_crt_atexit` |
+| 0x140004158 | .rdata | ascii | `_crt_at_quick_exit` |
+| 0x14000416E | .rdata | ascii | `terminate` |
+| 0x140004178 | .rdata | ascii | `api-ms-win-crt-stdio-l1-1-0.dll` |
+| 0x140004198 | .rdata | ascii | `api-ms-win-crt-string-l1-1-0.dll` |
+| 0x1400041BA | .rdata | ascii | `api-ms-win-crt-runtime-l1-1-0.dll` |
+| 0x1400041DC | .rdata | ascii | `api-ms-win-crt-math-l1-1-0.dll` |
+| 0x1400041FC | .rdata | ascii | `api-ms-win-crt-locale-l1-1-0.dll` |
+| 0x14000421E | .rdata | ascii | `api-ms-win-crt-heap-l1-1-0.dll` |
+| 0x140004240 | .rdata | ascii | `memcpy` |
+| 0x140005081 | .data | ascii | `] ` |
+
+## Addressed data (hex, little endian)
+Initialized bytes only. Debug records are zeroed. Section tails beyond the initialized bytes are zero-filled.
+Rows show the starting VA, then up to 16 bytes. Numeric addresses match the pseudo-C.
+
+.rdata
+~~~
+140003000  f83d0000 00000000 123e0000 00000000
+140003010  283e0000 00000000 3e3e0000 00000000
+140003020  583e0000 00000000 6e3e0000 00000000
+140003030  8c3e0000 00000000 9e3e0000 00000000
+140003040  00000000 00000000 c03e0000 00000000
+140003050  d83e0000 00000000 f83e0000 00000000
+140003060  0e3f0000 00000000 2c3f0000 00000000
+140003070  3e420000 00000000 00000000 00000000
+140003080  c6400000 00000000 00000000 00000000
+140003090  b0400000 00000000 00000000 00000000
+1400030A0  a83f0000 00000000 00000000 00000000
+1400030B0  d63f0000 00000000 f83f0000 00000000
+1400030C0  1a400000 00000000 bc3f0000 00000000
+1400030D0  983f0000 00000000 34400000 00000000
+1400030E0  3c400000 00000000 6c410000 00000000
+1400030F0  52400000 00000000 60400000 00000000
+140003100  6e400000 00000000 26400000 00000000
+140003110  82400000 00000000 863f0000 00000000
+140003120  78400000 00000000 56410000 00000000
+140003130  e6400000 00000000 f8400000 00000000
+140003140  14410000 00000000 30410000 00000000
+140003150  48410000 00000000 00000000 00000000
+140003160  44400000 00000000 5a3f0000 00000000
+140003170  623f0000 00000000 d6400000 00000000
+140003180  483f0000 00000000 00000000 00000000
+140003190  7c3f0000 00000000 00000000 00000000
+1400031A0  a81d0040 01000000 a81d0040 01000000
+1400031B0  00240040 01000000 20240040 01000000
+1400031C0  20240040 01000000 00000000 00000000
+1400031D0  db230040 01000000 00000000 00000000
+1400031E0  00140040 01000000 00000000 00000000
+1400031F0  00000000 00000000 38130040 01000000
+140003200  f0130040 01000000 00000000 00000000
+140003210  00000000 00000000 00000000 00000000
+140003220  00000000 00000000 00000000 00000000
+140003230  45525220 75736167 65000000 00000000
+140003240  45525220 68657800 45525220 76617269
+140003250  6e740000 00000000 256c6c75 20253031
+140003260  366c6c78 0a000000 00000000 00000000
+140003270  ffffffff ffffffff ffffffff ffffffff
+140003280  40010000 00000000 00000000 00000000
+140003290  00000000 00000000 00000000 00000000
+1400032A0  00000000 00000000 00000000 00000000
+1400032B0  00000000 00000000 00000000 00000000
+1400032C0  00000000 00000000 00000000 00000000
+1400032D0  00000000 00000000 40500040 01000000
+1400032E0  00000000 00000000 00000000 00000000
+1400032F0  a0310040 01000000 b0310040 01000000
+140003300  00000000 00000000 00000000 00000000
+140003310  00010000 00000000 00000000 00000000
+140003320  00000000 00000000 00000000 00000000
+140003330  00000000 00000000 00000000 00000000
+140003340  00000000 00000000 00000000 00000000
+140003350  00000000 00000000 00000000 00000000
+140003360  00000000 00000000 00000000 00000000
+140003370  00000000 00000000 00000000 00000000
+140003380  80350040 01000000 00000000 00000000
+140003390  00000000 00000000 a8310040 01000000
+1400033A0  b8310040 01000000 c0310040 01000000
+1400033B0  c8310040 01000000 d0310040 01000000
+1400033C0  00000000 00000000 00000000 00000000
+1400033D0  00000000 00000000 00000000 00000000
+1400033E0  00000000 00000000 00000000 00000000
+1400033F0  00000000 00000000 00000000 00000000
+140003400  00000000 00000000 00000000 00000000
+140003410  00000000 00000000 00000000 00000000
+140003420  00000000 00000000 00000000 00000000
+140003430  00000000 00000000 00000000 00000000
+140003440  00000000 00000000 00000000 00000000
+140003450  00000000 00000000 00000000 00000000
+140003460  00000000 00000000 00000000 00000000
+140003470  00000000 00000000 00000000 00000000
+140003480  00000000 00000000 00000000 00000000
+140003490  00000000 00000000 00000000 00000000
+1400034A0  00000000 00000000 00000000 00000000
+1400034B0  00000000 00000000 00000000 00000000
+1400034C0  00000000 00000000 00000000 00000000
+1400034D0  00000000 00000000 00000000 00000000
+1400034E0  00000000 00000000 00000000 00000000
+1400034F0  00000000 00000000 00000000 00000000
+140003500  00000000 00000000 00000000 00000000
+140003510  00000000 00000000 00000000 00000000
+140003520  00000000 00000000 00000000 00000000
+140003530  00000000 00000000 00000000 00000000
+140003540  00000000 00000000 00000000 00000000
+140003550  00000000 00000000 00000000 00000000
+140003560  00000000 00000000 00000000 00000000
+140003570  00000000 00000000 00000000 00000000
+140003580  18000000 03800380 98350000 4c000000
+140003590  e4350000 18000000 cc160000 e5160000
+1400035A0  fb160000 bb190000 ac1d0000 b01d0000
+1400035B0  181e0000 301e0000 641e0000 801e0000
+1400035C0  b81e0000 711f0000 bd1f0000 f01f0000
+1400035D0  65210000 74210000 d6210000 26220000
+1400035E0  7b220000 00100000 c0120000 c4230000
+1400035F0  17000000 26240000 36000000 00000000
+140003600  00000000 00000000 00000000 00000000
+140003610  00000000 00000000 00000000 00000000
+140003620  00000000 00000000 00000000 00000000
+140003630  00000000 00000000 00000000 00000000
+140003640  00000000 00000000 00000000 00000000
+140003650  00000000 00000000 00000000 00000000
+140003660  00000000 00000000 00000000 00000000
+140003670  00000000 00000000 00000000 00000000
+140003680  00000000 00000000 00000000 00000000
+140003690  00000000 00000000 00000000 00000000
+1400036A0  00000000 00000000 00000000 00000000
+1400036B0  00000000 00000000 00000000 00000000
+1400036C0  00000000 00000000 00000000 00000000
+1400036D0  00000000 00000000 00000000 00000000
+1400036E0  00000000 00000000 00000000 00000000
+1400036F0  00000000 00000000 00000000 00000000
+140003700  00000000 00000000 00000000 00000000
+140003710  00000000 00000000 00000000 00000000
+140003720  00000000 00000000 00000000 00000000
+140003730  00000000 00000000 00000000 00000000
+140003740  00000000 00000000 00000000 00000000
+140003750  00000000 00000000 00000000 00000000
+140003760  00000000 00000000 00000000 00000000
+140003770  00000000 00000000 00000000 00000000
+140003780  00000000 00000000 00000000 00000000
+140003790  00000000 00000000 00000000 00000000
+1400037A0  00000000 00000000 00000000 00000000
+1400037B0  00000000 00000000 00000000 00000000
+1400037C0  00000000 00000000 00000000 00000000
+1400037D0  00000000 00000000 00000000 00000000
+1400037E0  00000000 00000000 00000000 00000000
+1400037F0  00000000 00000000 00000000 00000000
+140003800  00000000 00000000 00000000 00000000
+140003810  00000000 00000000 00000000 00000000
+140003820  00000000 00000000 00000000 00000000
+140003830  00000000 00000000 00000000 00000000
+140003840  00000000 00000000 00000000 00000000
+140003850  00000000 00000000 00000000 00000000
+140003860  00000000 00000000 00000000 00000000
+140003870  00000000 00000000 00000000 00000000
+140003880  00000000 00000000 00000000 00000000
+140003890  00000000 00000000 00000000 00000000
+1400038A0  00000000 00000000 00000000 00000000
+1400038B0  00000000 00000000 00000000 00000000
+1400038C0  00000000 00000000 00000000 00000000
+1400038D0  00000000 00000000 00000000 00000000
+1400038E0  00000000 00000000 00000000 00000000
+1400038F0  00000000 00000000 00000000 00000000
+140003900  00000000 00000000 00000000 00000000
+140003910  00000000 00000000 00000000 00000000
+140003920  00000000 00000000 00000000 00000000
+140003930  00000000 00000000 00000000 00000000
+140003940  00000000 00000000 00000000 00000000
+140003950  00000000 00000000 010a0400 0a740200
+140003960  05340100 01090500 09620570 04600350
+140003970  02300000 011b0400 1b521770 16601530
+140003980  01040100 04820000 210a0400 0a740800
+140003990  05340a00 50110000 79110000 80390000
+1400039A0  21000400 00740800 00340a00 50110000
+1400039B0  79110000 80390000 21000400 00740800
+1400039C0  00340a00 50110000 79110000 80390000
+1400039D0  01040100 04420000 01040100 04420000
+1400039E0  01060200 06320230 010a0400 0a340600
+1400039F0  0a320670 01060200 06320230 01040100
+140003A00  04420000 01040100 04420000 090f0600
+140003A10  0f640900 0f340800 0f520b70 f0220000
+140003A20  02000000 59140000 5e150000 26240000
+140003A30  5e150000 92150000 a4150000 26240000
+140003A40  5e150000 01060200 06320250 01040100
+140003A50  04420000 01040100 04420000 01040100
+140003A60  04420000 01060200 06320230 09040100
+140003A70  04220000 f0220000 01000000 13190000
+140003A80  9d190000 44240000 9d190000 01020100
+140003A90  02500000 01040100 04420000 01060200
+140003AA0  06320230 01040100 04420000 01060200
+140003AB0  06320230 01060200 06320230 01140800
+140003AC0  14640800 14540700 14340600 14321070
+140003AD0  01040100 04420000 01040100 04420000
+140003AE0  01040100 04420000 01040100 04420000
+140003AF0  01040100 04420000 01040100 04420000
+140003B00  010d0400 0d340a00 0d520650 01090200
+140003B10  09320250 01040100 04420000 01070200
+140003B20  07011300 01040100 04420000 010a0400
+140003B30  0a340600 0a320670 010a0400 0a340600
+140003B40  0a320670 010a0400 0a340600 0a320670
+140003B50  01040100 04420000 01040100 04420000
+140003B60  01040100 04420000 01040100 04420000
+140003B70  01040100 04420000 01040100 04420000
+140003B80  01140800 14640700 14540600 14340500
+140003B90  14121070 00000000 01000000 00000000
+140003BA0  01000000 583c0000 00000000 00000000
+140003BB0  b23e0000 00300000 a03c0000 00000000
+140003BC0  00000000 363f0000 48300000 b83d0000
+140003BD0  00000000 00000000 78410000 60310000
+140003BE0  e83d0000 00000000 00000000 98410000
+140003BF0  90310000 083d0000 00000000 00000000
+140003C00  ba410000 b0300000 f83c0000 00000000
+140003C10  00000000 dc410000 a0300000 e83c0000
+140003C20  00000000 00000000 fc410000 90300000
+140003C30  d83c0000 00000000 00000000 1e420000
+140003C40  80300000 00000000 00000000 00000000
+140003C50  00000000 00000000 f83d0000 00000000
+140003C60  123e0000 00000000 283e0000 00000000
+140003C70  3e3e0000 00000000 583e0000 00000000
+140003C80  6e3e0000 00000000 8c3e0000 00000000
+140003C90  9e3e0000 00000000 00000000 00000000
+140003CA0  c03e0000 00000000 d83e0000 00000000
+140003CB0  f83e0000 00000000 0e3f0000 00000000
+140003CC0  2c3f0000 00000000 3e420000 00000000
+140003CD0  00000000 00000000 c6400000 00000000
+140003CE0  00000000 00000000 b0400000 00000000
+140003CF0  00000000 00000000 a83f0000 00000000
+140003D00  00000000 00000000 d63f0000 00000000
+140003D10  f83f0000 00000000 1a400000 00000000
+140003D20  bc3f0000 00000000 983f0000 00000000
+140003D30  34400000 00000000 3c400000 00000000
+140003D40  6c410000 00000000 52400000 00000000
+140003D50  60400000 00000000 6e400000 00000000
+140003D60  26400000 00000000 82400000 00000000
+140003D70  863f0000 00000000 78400000 00000000
+140003D80  56410000 00000000 e6400000 00000000
+140003D90  f8400000 00000000 14410000 00000000
+140003DA0  30410000 00000000 48410000 00000000
+140003DB0  00000000 00000000 44400000 00000000
+140003DC0  5a3f0000 00000000 623f0000 00000000
+140003DD0  d6400000 00000000 483f0000 00000000
+140003DE0  00000000 00000000 7c3f0000 00000000
+140003DF0  00000000 00000000 80045175 65727950
+140003E00  6572666f 726d616e 6365436f 756e7465
+140003E10  72004102 47657443 75727265 6e745072
+140003E20  6f636573 73496400 45024765 74437572
+140003E30  72656e74 54687265 61644964 00001903
+140003E40  47657453 79737465 6d54696d 65417346
+140003E50  696c6554 696d6500 9903496e 69746961
+140003E60  6c697a65 534c6973 74486561 6400b705
+140003E70  53657455 6e68616e 646c6564 45786365
+140003E80  7074696f 6e46696c 74657200 00034765
+140003E90  74537461 72747570 496e666f 5700a402
+140003EA0  4765744d 6f64756c 6548616e 646c6557
+140003EB0  00004b45 524e454c 33322e64 6c6c0000
+140003EC0  08005f5f 435f7370 65636966 69635f68
+140003ED0  616e646c 65720000 25005f5f 7374645f
+140003EE0  74797065 5f696e66 6f5f6465 7374726f
+140003EF0  795f6c69 73740000 1b005f5f 63757272
+140003F00  656e745f 65786365 7074696f 6e001c00
+140003F10  5f5f6375 7272656e 745f6578 63657074
+140003F20  696f6e5f 636f6e74 65787400 3e006d65
+140003F30  6d736574 00005643 52554e54 494d4531
+140003F40  34302e64 6c6c0000 00005f5f 61637274
+140003F50  5f696f62 5f66756e 63009300 70757473
+140003F60  00000300 5f5f7374 64696f5f 636f6d6d
+140003F70  6f6e5f76 66707269 6e746600 8b007374
+140003F80  726c656e 00004000 5f736568 5f66696c
+140003F90  7465725f 65786500 42005f73 65745f61
+140003FA0  70705f74 79706500 09005f5f 73657475
+140003FB0  7365726d 61746865 72720000 18005f63
+140003FC0  6f6e6669 67757265 5f6e6172 726f775f
+140003FD0  61726776 00003300 5f696e69 7469616c
+140003FE0  697a655f 6e617272 6f775f65 6e766972
+140003FF0  6f6e6d65 6e740000 28005f67 65745f69
+140004000  6e697469 616c5f6e 6172726f 775f656e
+140004010  7669726f 6e6d656e 74003600 5f696e69
+140004020  74746572 6d003700 5f696e69 74746572
+140004030  6d5f6500 55006578 69740000 23005f65
+140004040  78697400 54005f73 65745f66 6d6f6465
+140004050  00000400 5f5f705f 5f5f6172 67630000
+140004060  05005f5f 705f5f5f 61726776 00001600
+140004070  5f636578 69740000 15005f63 5f657869
+140004080  74003d00 5f726567 69737465 725f7468
+140004090  72656164 5f6c6f63 616c5f65 78655f61
+1400040A0  74657869 745f6361 6c6c6261 636b0000
+1400040B0  08005f63 6f6e6669 67746872 6561646c
+1400040C0  6f63616c 65001600 5f736574 5f6e6577
+1400040D0  5f6d6f64 65000100 5f5f705f 5f636f6d
+1400040E0  6d6f6465 00003f00 5f736568 5f66696c
+1400040F0  7465725f 646c6c00 34005f69 6e697469
+140004100  616c697a 655f6f6e 65786974 5f746162
+140004110  6c650000 3c005f72 65676973 7465725f
+140004120  6f6e6578 69745f66 756e6374 696f6e00
+140004130  22005f65 78656375 74655f6f 6e657869
+140004140  745f7461 626c6500 1e005f63 72745f61
+140004150  74657869 74001d00 5f637274 5f61745f
+140004160  71756963 6b5f6578 69740000 67007465
+140004170  726d696e 61746500 6170692d 6d732d77
+140004180  696e2d63 72742d73 7464696f 2d6c312d
+140004190  312d302e 646c6c00 6170692d 6d732d77
+1400041A0  696e2d63 72742d73 7472696e 672d6c31
+1400041B0  2d312d30 2e646c6c 00006170 692d6d73
+1400041C0  2d77696e 2d637274 2d72756e 74696d65
+1400041D0  2d6c312d 312d302e 646c6c00 6170692d
+1400041E0  6d732d77 696e2d63 72742d6d 6174682d
+1400041F0  6c312d31 2d302e64 6c6c0000 6170692d
+140004200  6d732d77 696e2d63 72742d6c 6f63616c
+140004210  652d6c31 2d312d30 2e646c6c 00006170
+140004220  692d6d73 2d77696e 2d637274 2d686561
+140004230  702d6c31 2d312d30 2e646c6c 00003c00
+140004240  6d656d63 70790000
+~~~
+
+.data
+~~~
+140005000  ffffffff 01000000 01000000 02000000
+140005010  00000800 00000000 00000002 00000000
+140005020  ffffffff ffffffff 00000000 00000000
+140005030  00000000 00000000 00000000 00000000
+140005040  32a2df2d 992b0000 00000000 00000000
+140005050  00000000 00000000 00000000 00000000
+140005060  00000000 00000000 00000000 00000000
+140005070  00000000 00000000 00000000 00000000
+140005080  cd5d20d2 66d4ffff 00000000 00000000
+140005090  01000000 00000000 00000000 00000000
+1400050A0  00000000 00000000 00000000 00000000
+1400050B0  00000000 00000000 00000000 00000000
+1400050C0  00000000 00000000 00000000 00000000
+1400050D0  00000000 00000000 00000000 00000000
+1400050E0  00000000 00000000 00000000 00000000
+1400050F0  00000000 00000000 00000000 00000000
+140005100  00000000 00000000 00000000 00000000
+140005110  00000000 00000000 00000000 00000000
+140005120  00000000 00000000 00000000 00000000
+140005130  00000000 00000000 00000000 00000000
+~~~
+
+## Possible string pointers
+Slot VA -> target VA, text, next eight bytes at slot+8 (hex, little endian).
+~~~
+1400033A0 -> 1400031B8 " $"  c0310040 01000000
+1400033A8 -> 1400031C0 " $"  c8310040 01000000
+~~~
+
+## Call sites near possible format strings
+Windows x64 argument registers start with RCX, RDX, R8, R9. Check these excerpts for values omitted from pseudo-C.
+~~~
+
+14000125E  jne 0000000140001281
+140001260  lea rcx,[0000000140003248h]
+140001267  call qword ptr [0000000140003168h]
+14000126D  mov rbx,qword ptr [rsp+50h]
+140001272  mov eax,3
+140001277  mov rdi,qword ptr [rsp+40h]
+14000127C  add rsp,48h
+140001280  ret
+140001281  mov rdx,rbx
+140001284  lea rcx,[rsp+20h]
+140001289  call 0000000140001000
+14000128E  mov rdx,qword ptr [rsp+60h]
+140001293  lea rcx,[0000000140003258h]
+14000129A  mov r8,rax
+14000129D  call 00000001400012E0
+~~~
+
+---
+
+## CLI contract
+
+# p00_calib — CLI contract
+
+    p00_calib <hex>
+
+Supply one hexadecimal byte string as an argument. On success, stdout contains
+an unsigned decimal integer, one space and exactly 16 lowercase hexadecimal
+digits on a single line.
+
+Exit 0 on success, 2 for `ERR usage` or `ERR hex`, and 3 for `ERR varint`.
+Errors are written to stdout.
+
+Example: `p00_calib ac02` prints `300 9f21ad2968f8013b` and exits 0.
+
+---
+
+## Decompiler pseudo-C
+
+/*
+ * decompbench input
+ * program: p00_calib
+ * variant: B1
+ * binary_sha256: ec6768fe4993cec4a5a910de0f686d028ced867a96c930456dc2ea8b3fd687d6
+ * decompiler: IDA Pro 9.5 + Hex-Rays (idalib 0.0.11)
+ * note: debug directory removed before analysis; no PDB or symbols loaded;
+ *       Lumina and user plugins disabled
+ */
+
+// ---- 0x140001000 sub_140001000 (size=53) ----
+__int64 __fastcall sub_140001000(__int64 a1, unsigned __int64 a2)
+{
+  unsigned __int64 v2; // r9
+  __int64 result; // rax
+  __int64 v4; // r8
+
+  v2 = 0;
+  for ( result = 0x9E3779B97F4A7C15uLL; v2 < a2; result = 0x100000001B3LL * (v4 ^ result) )
+    v4 = *(unsigned __int8 *)(a1 + v2++);
+  return result;
+}
+
+// ---- 0x140001040 sub_140001040 (size=133) ----
+unsigned __int64 __fastcall sub_140001040(__int64 a1, unsigned __int64 a2, _QWORD *a3)
+{
+  __int64 v3; // r10
+  int v4; // r9d
+  unsigned __int64 i; // rax
+  char v7; // r8
+
+  v3 = 0;
+  v4 = 0;
+  for ( i = 0; i < a2; ++i )
+  {
+    if ( i >= 0xA )
+      break;
+    v7 = *(_BYTE *)(a1 + i);
+    if ( v4 == 63 && (v7 & 0x7Fu) > 1 )
+      break;
+    v3 |= (unsigned __int64)(v7 & 0x7F) << v4;
+    if ( v7 >= 0 )
+    {
+      if ( i == 0 || v7 != 0 )
+      {
+        *a3 = v3;
+        return i + 1;
+      }
+      return 0;
+    }
+    v4 += 7;
+  }
+  return 0;
+}
+
+// ---- 0x1400010E0 sub_1400010E0 (size=58) ----
+int __fastcall sub_1400010E0(FILE *Stream, char *Format, _locale_t Locale, va_list ArgList)
+{
+  unsigned __int64 *v8; // rax
+
+  v8 = _local_stdio_printf_options();
+  return __stdio_common_vfprintf(*v8, Stream, Format, Locale, ArgList);
+}
+
+// ---- 0x140001150 main (size=388) ----
+int __fastcall main(int argc, const char **argv, const char **envp)
+{
+  const char *v4; // rdi
+  size_t v5; // rax
+  unsigned __int64 v6; // rbx
+  unsigned __int64 v7; // r8
+  int v8; // ecx
+  int v9; // ecx
+  int v10; // edx
+  int v11; // edx
+  _BYTE v12[32]; // [rsp+20h] [rbp-28h] BYREF
+  __int64 v13; // [rsp+60h] [rbp+18h] BYREF
+
+  v13 = 0;
+  if ( argc != 2 )
+  {
+    puts("ERR usage");
+    return 2;
+  }
+  v4 = argv[1];
+  v5 = strlen(v4);
+  if ( v5 == 0 || (v5 & 1) != 0 || v5 > 0x28 )
+    goto LABEL_27;
+  v6 = v5 >> 1;
+  v7 = 0;
+  if ( v5 >> 1 != 0 )
+  {
+    while ( 1 )
+    {
+      v8 = (unsigned __int8)v4[2 * v7];
+      if ( (unsigned int)(v8 - 48) > 9 )
+      {
+        if ( (unsigned int)(v8 - 97) > 5 )
+          v9 = (unsigned int)(v8 - 65) > 5 ? -1 : v8 - 55;
+        else
+          v9 = v8 - 87;
+      }
+      else
+      {
+        v9 = v8 - 48;
+      }
+      v10 = (unsigned __int8)v4[2 * v7 + 1];
+      if ( (unsigned int)(v10 - 48) > 9 )
+      {
+        if ( (unsigned int)(v10 - 97) > 5 )
+          v11 = (unsigned int)(v10 - 65) > 5 ? -1 : v10 - 55;
+        else
+          v11 = v10 - 87;
+      }
+      else
+      {
+        v11 = v10 - 48;
+      }
+      if ( v9 < 0 || v11 < 0 )
+        break;
+      v12[v7++] = v11 | (16 * v9);
+      if ( v7 >= v6 )
+        goto LABEL_24;
+    }
+LABEL_27:
+    puts("ERR hex");
+    return 2;
+  }
+LABEL_24:
+  if ( sub_140001040((__int64)v12, v6, &v13) != 0 )
+  {
+    sub_140001000((__int64)v12, v6);
+    sub_1400012E0("%llu %016llx\n");
+    return 0;
+  }
+  else
+  {
+    puts("ERR varint");
+    return 3;
+  }
+}
+
+// ---- 0x1400012E0 sub_1400012E0 (size=85) ----
+int sub_1400012E0(char *Format, ...)
+{
+  FILE *v2; // rbx
+  unsigned __int64 *v3; // rax
+  va_list va; // [rsp+58h] [rbp+10h] BYREF
+
+  va_start(va, Format);
+  v2 = __acrt_iob_func(1u);
+  v3 = _local_stdio_printf_options();
+  return __stdio_common_vfprintf(*v3, v2, Format, nullptr, va);
+}
+
+// ---- 0x140001600 sub_140001600 (size=10) ----
+void sub_140001600()
+{
+  set_app_type(_crt_console_app);
+}
+
+// ---- 0x140001C10 sub_140001C10 (size=11) ----
+void sub_140001C10()
+{
+  dword_140005110 = 0;
+}
+
+// ---- 0x140001C20 nullsub_3 (size=1) ----
+void nullsub_3()
+{
+  ;
+}
+
+// ---- 0x140001CD0 sub_140001CD0 (size=3) ----
+__int64 sub_140001CD0()
+{
+  return 0;
+}
+
+// ---- 0x140001DAC sub_140001DAC (size=4) ----
+__int64 __fastcall sub_140001DAC(__int64 a1)
+{
+  return *(_QWORD *)a1;
+}
+
+// ---- 0x140001DB0 sub_140001DB0 (size=4) ----
+__int64 __fastcall sub_140001DB0(__int64 a1)
+{
+  return *(_QWORD *)a1;
+}
+
+// ---- 0x140001DF4 nullsub_4 (size=3) ----
+void nullsub_4()
+{
+  ;
+}
+
+// ---- 0x140001EB8 sub_140001EB8 (size=11) ----
+__int64 __fastcall sub_140001EB8(__int64 a1)
+{
+  return _InterlockedExchange64(&_castguard_check_failure_user_handled_fptr, a1);
+}
+
+// ---- 0x140001F34 nullsub_5 (size=3) ----
+void nullsub_5()
+{
+  ;
+}
+
+// ---- 0x140002008 sub_140002008 (size=3) ----
+__int64 sub_140002008()
+{
+  return 0;
+}
+
+// ---- 0x140002400 _guard_dispatch_icall_nop (size=2) ----
+__int64 __fastcall guard_dispatch_icall_nop()
+{
+  __int64 (*v0)(void); // rax
+
+  return v0();
+}
+
+// ---- 0x140002420 _guard_xfg_dispatch_icall_nop (size=6) ----
+// attributes: thunk
+__int64 __fastcall guard_xfg_dispatch_icall_nop()
+{
+  __int64 (*v0)(void); // rax
+
+  return v0();
+}
+
+---
+
+Output exactly one ```c code block with the complete C source file.

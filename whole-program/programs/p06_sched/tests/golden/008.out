@@ -1,0 +1,7 @@
+run tick 0
+run tick 1
+run tick 2
+run tick 3
+run tick 4
+done tick 4
+ticks 5

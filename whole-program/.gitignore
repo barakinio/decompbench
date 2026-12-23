@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env*
+solver/
+answers/
+scores*.json
+*.exe
+*.obj
+*.pdb
+*.log

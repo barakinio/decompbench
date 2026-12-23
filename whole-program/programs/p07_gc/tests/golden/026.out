@@ -1,0 +1,3 @@
+new 0 id=1
+collect marked=1 freed=0 live=1 bytes=32
+new 0 id=2

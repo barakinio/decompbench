@@ -1,0 +1,8 @@
+new 0 accum
+new 1 accum
+new 2 mix
+2 step 2
+release 0 freed=0 live=3
+2 step 4
+2 mix refs=1
+stats live=3 slots=2

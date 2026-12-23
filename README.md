@@ -4,6 +4,10 @@ How close does decompiler output come to the original C, and how much do AI mode
 improve it? Each function is swapped back into its own project, rebuilt, and run against
 the project's tests. Every binary under test is open-source code compiled here.
 
+## Whole-program reconstruction
+
+The [whole-program benchmark](whole-program/README.md) asks models to reconstruct ten complete Windows programs from IDA and Ghidra output. [Read the writeup](whole-program/ARTICLE.md) or [run the frozen prompts](whole-program/README.md#try-one-prompt) without installing either decompiler.
+
 ## Windows (main benchmark)
 
 PE DLLs built from source with MSVC 19.44.35230 and clang-cl 23.1.7 (Windows SDK

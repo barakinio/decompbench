@@ -1,0 +1,11 @@
+new 0 accum
+new 1 accum
+new 2 mix
+2 step 10
+2 step 24
+2 step 26
+2 reset
+2 step 4
+0 step 102
+0 reset
+0 step 1

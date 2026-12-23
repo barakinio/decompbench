@@ -1,0 +1,15 @@
+
+        push 2
+        push 3
+        add
+        print
+        push 10
+        push 3
+        sub
+        print
+        push 6
+        push 7
+        mul
+        print
+        halt
+    

@@ -1,0 +1,10 @@
+run high 0
+run high 1
+done high 1
+run low 0
+run low 1
+run low 2
+run low 3
+run low 4
+done low 6
+ticks 7

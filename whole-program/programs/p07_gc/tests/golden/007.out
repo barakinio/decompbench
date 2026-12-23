@@ -1,0 +1,8 @@
+new 0 id=1
+new 1 id=2
+new 2 id=3
+new 3 id=4
+new 4 id=5
+new 5 id=6
+stat live=6 bytes=448 barriers=0
+collect marked=6 freed=0 live=6 bytes=448

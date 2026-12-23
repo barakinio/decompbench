@@ -1,0 +1,4 @@
+new 0 id=1
+new 1 id=2
+stat live=2 bytes=64 barriers=1
+stat live=2 bytes=64 barriers=2

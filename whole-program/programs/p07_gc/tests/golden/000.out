@@ -1,0 +1,4 @@
+new 0 id=1
+stat live=1 bytes=32 barriers=0
+collect marked=1 freed=0 live=1 bytes=32
+stat live=1 bytes=32 barriers=0

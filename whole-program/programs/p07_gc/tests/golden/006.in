@@ -1,0 +1,6 @@
+new 5 12
+set 5 4294967295
+get 5
+set 5 0
+get 5
+collect

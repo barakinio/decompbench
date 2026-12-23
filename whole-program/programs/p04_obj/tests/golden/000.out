@@ -1,0 +1,12 @@
+new 0 scale
+new 1 accum
+new 2 offset
+new 3 mix
+0 step 15
+1 step 10
+1 step 15
+2 step 3
+3 step 31
+3 mix refs=1
+1 accum refs=2
+stats live=4 slots=4

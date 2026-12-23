@@ -1,0 +1,4 @@
+new 0 accum
+new 1 accum
+release 0 freed=1 live=1
+ERR handle

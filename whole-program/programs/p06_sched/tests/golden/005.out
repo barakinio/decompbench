@@ -1,0 +1,11 @@
+run x 0
+run y 0
+run x 1
+run y 1
+run y 2
+run y 3
+done y 5
+run x 2
+run x 3
+done x 8
+ticks 9

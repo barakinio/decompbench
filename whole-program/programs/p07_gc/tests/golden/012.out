@@ -1,0 +1,2 @@
+collect marked=0 freed=0 live=0 bytes=0
+stat live=0 bytes=0 barriers=0

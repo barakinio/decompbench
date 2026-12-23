@@ -1,0 +1,10 @@
+new 0 2
+new 1 2
+new 2 0
+link 0 0 1
+link 1 0 2
+stat
+collect
+drop 0
+collect
+stat
