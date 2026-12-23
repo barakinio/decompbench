@@ -109,6 +109,21 @@ def _load_fuzz_cache(cache_path: Path, count: int) -> list[dict]:
     return cases
 
 
+def load_fuzz(prog: str) -> list[dict]:
+    return _load_fuzz_cache(ROOT / "cases" / (prog + ".jsonl.gz"), 10000)
+
+
+def load_extra(prog: str) -> list[dict]:
+    """Boundary cases. The header states the count."""
+    path = ROOT / "cases" / "extra" / (prog + ".jsonl.gz")
+    with gzip.open(path, "rb") as gz:
+        count = json.loads(gz.readline())["count"]
+    cases = _load_fuzz_cache(path, count)
+    for c in cases:
+        c["id"], c["source"] = "x" + c["id"][1:], "extra"
+    return cases
+
+
 def _evenly(seq: list, k: int) -> list:
     if k <= 0:
         return []

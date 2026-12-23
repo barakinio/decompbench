@@ -11,3 +11,4 @@ scores*.json
 *.obj
 *.pdb
 *.log
+*.partial.json

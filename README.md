@@ -1,21 +1,43 @@
-# DecompBench v2
+# DecompBench v1
 
 How much of a C program can a model recover from a decompiler listing? Give it a frozen prompt, collect one C file and compare the result with the original source. **We rank models by structural similarity and report behavioral tests separately.**
+
+**TL;DR:** Gemini 4 Neon (76.4%) and Claude Opus 5.6 (76.3%) are tied. GPT-6.2 Sol trails at 67.3%. An average wrong program scores 42.0%, so these are not percentages of code recovered. Of 900 answers, 896 passed every behavioral test.
+
+![Mean structural similarity. Gemini 4 Neon 76.4%, Claude Opus 5.6 76.3%, GPT-6.2 Sol 67.3%, raw IDA output 40.6%, raw Ghidra output 34.7%, average wrong program 42.0%.](figures/scores.svg)
 
 [See an exact prompt](prompts/p00_calib/B0/ida.md) · [Browse the task list](tasks.json) · [Inspect the grades](results/attempts.json) · [Compare programs](figures/programs.svg)
 
 | System | IDA input | Ghidra input | All tests passed |
 |---|---:|---:|---:|
-| Application-only listing | 40.45% | 34.62% | No standalone builds |
-| GPT-6.2 Sol | 65.15% | 64.81% | 298/300 |
-| Gemini 4 Neon | 73.18% | 73.20% | Incomplete run |
-| Claude Opus 5.6 | 75.72% | 75.84% | 300/300 |
+| Average wrong program | 41.95% | 41.95% | |
+| Everything the decompiler exported | 35.97% | 23.35% | |
+| Application-only listing | 40.64% | 34.74% | No standalone builds |
+| GPT-6.2 Sol | 67.45% | 67.20% | 298/300 |
+| Gemini 4 Neon | 76.35% | 76.49% | 300/300 |
+| Claude Opus 5.6 | 76.24% | 76.38% | 298/300 |
 
-The percentages show mean structural similarity. Each model supplied three answers for every combination of 10 programs, 5 builds and 2 decompilers. All 900 answers have structural scores. We stopped the Gemini behavioral run after 204 submissions and excluded its partial results. The repository ships the inputs as text. You can use it without IDA, Ghidra, an API key or the original executables.
+The percentages show mean structural similarity. Each model supplied three answers for every combination of 10 programs, 5 builds and 2 decompilers.
 
-DeepSeek V4.1 Flash 1214 Free generated the ten reference programs. Shared coding conventions can influence the scores, especially for related models. The [loop-style check](results/loop-style.json) records how scores changed when we moved loop variable declarations in copies of the code. Official scores use the original submissions.
+Gemini and Opus are tied. The gap is 0.12 points and the program bootstrap interval for Opus minus Gemini is [-3.52, +2.99]. Both lead Sol.
+
+Four answers failed a test. Two are Opus attempts at `p02_vm/B1/ida`. They accept `push +1`, which the original rejects. The compiler folded the `+` and `-` checks into one bitmask, and the answers recovered only the `-`. The other two are Sol attempts at `p05_exc`. They report some error positions wrongly.
+
+## How to read the scores
+
+- **Loop declarations and prototypes barely count.** Without normalization, moving a loop variable into `for (...)` costs a perfect answer 4.1 points on average. With it, 0.7. Leaving out prototypes goes from 0.6 to nothing. [normalize.py](harness/normalize.py) applies the same rewrite to both sides before scoring. Submitted code is still compiled untouched.
+- **Scores come with a floor.** Each reference program is scored as an answer for the other nine. The [average wrong program](results/floor.json) gets 41.95%, so zero is not where the scale starts. The report also shows each model above the floor, where 0% is the average wrong program and 100% is the original source.
+- **2,481 boundary cases back up the fuzzing.** We planted 400 bugs in the references. The 439 hand-picked cases plus a 600-case fuzz sample per program caught 305. With the [boundary cases](tools/extra_cases.py), 343 are caught. Most survivors cannot change the output.
+
+The boundary outputs were drafted from the reference source on Linux, then confirmed on Windows. MSVC-built references matched all 2,481 boundary cases and the 439 hand-picked ones. `python bench.py confirm --execute-in-vm` repeats that check inside the VM described below.
+
+DeepSeek V4.1 Flash 1214 Free generated the ten reference programs. Shared coding conventions can influence the scores, especially for related models. The [loop-style check](results/loop-style.json) is the experiment that led to the normalization. It used a pre-release scorer, so its totals differ from the table above.
 
 Sol used Codex CLI, Opus used Claude Code subagents, and the Gemini return reports Bucks subagents running `gemini-4-neon`. The Gemini prompt and answer digests checked out. The return did not include solver transcripts.
+
+For 204 Gemini submissions we started a fresh process for every test case. For the remaining 96 we used one Windows AppContainer process per submission, reloading the candidate DLL between cases. This resets the program's globals while sharing process state. We checked five previously graded submissions, including one with known failures. All five matched the saved pass counts and failure samples.
+
+The boundary cases ran on Windows with MSVC 19.50, using one AppContainer process per submission for all three models. All 177 mismatches were reproduced in fresh processes. The [grades](results/attempts.json) identify the execution method used for the hand-picked and fuzz cases in each Gemini submission. The optional behavior command below uses fresh processes.
 
 ## Check the results offline
 
@@ -28,7 +50,7 @@ python bench.py verify --baselines
 python test_bench.py
 ```
 
-`report.py` rebuilds the comparisons from numeric grades. Add `--figure` to regenerate the per-program chart. `verify` checks file digests, compares each reference with itself and loads the test corpora. With `--baselines` it also scores the 100 filtered listings and checks all five components. These commands never compile or execute submitted C.
+`report.py` rebuilds the comparisons from numeric grades. Add `--figure` to regenerate both charts. `verify` checks file digests, compares each reference with itself and loads the test corpora. With `--baselines` it also recomputes the 100 filtered listings and the wrong-program floor. These commands never compile or execute submitted C.
 
 The release includes hashes of the historical candidate files and their grades. It omits model answers, conversations and binaries. You can recompute aggregates and regrade the raw baselines. Independently regrading the 900 historical model answers would require those source files.
 
@@ -114,14 +136,15 @@ Try `--task p00_calib/B0/ida --repeat 1` first with a different output filename.
 
 - **L0** compiles one C11 translation unit with MSVC x64 and `/MD`. **L1** links it and checks startup with empty input. Failure leaves subsequent rates unobserved.
 - **L2** compares stdout bytes and exit codes on the program’s curated cases. The ten programs have 439 in total.
-- **L3** does the same for 10,000 fixed seed-1 inputs per program, using cached outputs from the unoptimized reference build. Cases can repeat. All attempts reuse the same corpus.
+- **L3** does the same for 10,000 fixed seed-1 inputs per program, using cached outputs from the unoptimized reference build. Cases can repeat. Depending on the program, 6,911 to 9,970 inputs are distinct. All attempts reuse the same corpus.
 - **L4** repeats a selected subset of L2 and L3, including errors and large or short cases. It adds no independent coverage.
+- **extra** is the boundary suite. It covers limits, every VM opcode, each error path and malformed input.
 
 Each observed level is stored as `[passed, total]`. A perfect submission passes both gates and every checked case. Timeouts and crashes count against it. Tests cannot establish equivalence on unseen inputs. Compiler and execution environments can affect behavior.
 
 ## What the score measures
 
-[The implementation](harness/structure_v2.py) uses Tree-sitter C to compare feature counts. Multiset Dice overlap is twice the number of shared occurrences divided by the combined count. Two empty sets score one. A submission with no parsed functions scores zero. Syntax and types also reuse parts of the [function alignment and type analysis](harness/structural.py).
+[The implementation](harness/structure.py) runs on [normalized](harness/normalize.py) source and uses Tree-sitter C to compare feature counts. Multiset Dice overlap is twice the number of shared occurrences divided by the combined count. Two empty sets score one. A submission with no parsed functions scores zero. Syntax and types also reuse parts of the [function alignment and type analysis](harness/structural.py).
 
 | Structural similarity component | Weight | Evidence |
 |---|---:|---|

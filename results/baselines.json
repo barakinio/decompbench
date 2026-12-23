@@ -1,1202 +1,1202 @@
 {
   "p00_calib/B0/ghidra": {
-    "L5": 0.453575,
+    "L5": 0.455456,
     "ast": 0.476229,
     "cfg": 0.551084,
     "constants": 0.683761,
     "dataflow": 0.214286,
-    "full_v2": 0.10049,
+    "full": 0.100544,
     "mapped": 4,
     "parse_errors": 0,
     "retained": 4,
-    "type": 0.254855
+    "type": 0.267395
   },
   "p00_calib/B0/ida": {
-    "L5": 0.586713,
+    "L5": 0.590966,
     "ast": 0.561759,
     "cfg": 0.721519,
     "constants": 0.666667,
     "dataflow": 0.415584,
-    "full_v2": 0.169835,
+    "full": 0.168617,
     "mapped": 4,
     "parse_errors": 0,
     "retained": 4,
-    "type": 0.503116
+    "type": 0.531474
   },
   "p00_calib/B1/ghidra": {
-    "L5": 0.385674,
+    "L5": 0.387177,
     "ast": 0.420353,
     "cfg": 0.45614,
     "constants": 0.617647,
     "dataflow": 0.175439,
-    "full_v2": 0.123033,
+    "full": 0.123131,
     "mapped": 4,
     "parse_errors": 0,
     "retained": 3,
-    "type": 0.177137
+    "type": 0.187157
   },
   "p00_calib/B1/ida": {
-    "L5": 0.481097,
+    "L5": 0.485351,
     "ast": 0.440644,
     "cfg": 0.507645,
     "constants": 0.614173,
     "dataflow": 0.329114,
-    "full_v2": 0.427761,
+    "full": 0.429861,
     "mapped": 4,
     "parse_errors": 0,
     "retained": 3,
-    "type": 0.536665
+    "type": 0.565022
   },
   "p00_calib/B2/ghidra": {
-    "L5": 0.385674,
+    "L5": 0.387177,
     "ast": 0.420353,
     "cfg": 0.45614,
     "constants": 0.617647,
     "dataflow": 0.175439,
-    "full_v2": 0.148076,
+    "full": 0.148125,
     "mapped": 3,
     "parse_errors": 0,
     "retained": 3,
-    "type": 0.177137
+    "type": 0.187157
   },
   "p00_calib/B2/ida": {
-    "L5": 0.481097,
+    "L5": 0.485351,
     "ast": 0.440644,
     "cfg": 0.507645,
     "constants": 0.614173,
     "dataflow": 0.329114,
-    "full_v2": 0.462281,
+    "full": 0.46554,
     "mapped": 3,
     "parse_errors": 0,
     "retained": 3,
-    "type": 0.536665
+    "type": 0.565022
   },
   "p00_calib/B3/ghidra": {
-    "L5": 0.327082,
+    "L5": 0.329743,
     "ast": 0.285601,
     "cfg": 0.37415,
     "constants": 0.576,
     "dataflow": 0.15,
-    "full_v2": 0.147062,
+    "full": 0.146985,
     "mapped": 1,
     "parse_errors": 0,
     "retained": 1,
-    "type": 0.259763
+    "type": 0.277501
   },
   "p00_calib/B3/ida": {
-    "L5": 0.376306,
+    "L5": 0.380846,
     "ast": 0.306863,
     "cfg": 0.346667,
     "constants": 0.57377,
     "dataflow": 0.266667,
-    "full_v2": 0.388006,
+    "full": 0.391231,
     "mapped": 1,
     "parse_errors": 0,
     "retained": 1,
-    "type": 0.476763
+    "type": 0.507031
   },
   "p00_calib/B4/ghidra": {
-    "L5": 0.268493,
+    "L5": 0.270931,
     "ast": 0.230754,
     "cfg": 0.291391,
     "constants": 0.52459,
     "dataflow": 0.147239,
-    "full_v2": 0.134889,
+    "full": 0.134912,
     "mapped": 1,
     "parse_errors": 0,
     "retained": 1,
-    "type": 0.170963
+    "type": 0.187216
   },
   "p00_calib/B4/ida": {
-    "L5": 0.376306,
+    "L5": 0.380846,
     "ast": 0.306863,
     "cfg": 0.346667,
     "constants": 0.57377,
     "dataflow": 0.266667,
-    "full_v2": 0.385225,
+    "full": 0.388396,
     "mapped": 1,
     "parse_errors": 0,
     "retained": 1,
-    "type": 0.476763
+    "type": 0.507031
   },
   "p01_wire/B0/ghidra": {
-    "L5": 0.486799,
+    "L5": 0.488225,
     "ast": 0.522978,
     "cfg": 0.549047,
     "constants": 0.787097,
     "dataflow": 0.27665,
-    "full_v2": 0.260828,
+    "full": 0.261188,
     "mapped": 10,
     "parse_errors": 0,
     "retained": 10,
-    "type": 0.220547
+    "type": 0.230052
   },
   "p01_wire/B0/ida": {
-    "L5": 0.618125,
+    "L5": 0.621711,
     "ast": 0.601673,
     "cfg": 0.713338,
     "constants": 0.820144,
     "dataflow": 0.432511,
-    "full_v2": 0.381325,
+    "full": 0.381591,
     "mapped": 10,
     "parse_errors": 2,
     "retained": 10,
-    "type": 0.475934
+    "type": 0.49984
   },
   "p01_wire/B1/ghidra": {
-    "L5": 0.433714,
+    "L5": 0.434193,
     "ast": 0.429302,
     "cfg": 0.505186,
     "constants": 0.692029,
     "dataflow": 0.255788,
-    "full_v2": 0.28471,
+    "full": 0.284971,
     "mapped": 10,
     "parse_errors": 0,
     "retained": 8,
-    "type": 0.243033
+    "type": 0.24622
   },
   "p01_wire/B1/ida": {
-    "L5": 0.459955,
+    "L5": 0.462285,
     "ast": 0.396219,
     "cfg": 0.476029,
     "constants": 0.705645,
     "dataflow": 0.335697,
-    "full_v2": 0.44736,
+    "full": 0.449407,
     "mapped": 10,
     "parse_errors": 1,
     "retained": 8,
-    "type": 0.439202
+    "type": 0.454736
   },
   "p01_wire/B2/ghidra": {
-    "L5": 0.452775,
+    "L5": 0.453252,
     "ast": 0.435354,
     "cfg": 0.540428,
     "constants": 0.76,
     "dataflow": 0.270936,
-    "full_v2": 0.327132,
+    "full": 0.327013,
     "mapped": 6,
     "parse_errors": 0,
     "retained": 6,
-    "type": 0.21614
+    "type": 0.219322
   },
   "p01_wire/B2/ida": {
-    "L5": 0.476471,
+    "L5": 0.478736,
     "ast": 0.393805,
     "cfg": 0.504106,
     "constants": 0.764444,
     "dataflow": 0.357977,
-    "full_v2": 0.477984,
+    "full": 0.480093,
     "mapped": 6,
     "parse_errors": 1,
     "retained": 6,
-    "type": 0.426268
+    "type": 0.441365
   },
   "p01_wire/B3/ghidra": {
-    "L5": 0.368794,
+    "L5": 0.37019,
     "ast": 0.301675,
     "cfg": 0.475983,
     "constants": 0.770791,
     "dataflow": 0.196679,
-    "full_v2": 0.288328,
+    "full": 0.288993,
     "mapped": 2,
     "parse_errors": 0,
     "retained": 2,
-    "type": 0.094498
+    "type": 0.10381
   },
   "p01_wire/B3/ida": {
-    "L5": 0.405062,
+    "L5": 0.408315,
     "ast": 0.306757,
     "cfg": 0.44598,
     "constants": 0.757238,
     "dataflow": 0.265332,
-    "full_v2": 0.410667,
+    "full": 0.413829,
     "mapped": 2,
     "parse_errors": 0,
     "retained": 2,
-    "type": 0.321032
+    "type": 0.342713
   },
   "p01_wire/B4/ghidra": {
-    "L5": 0.368619,
+    "L5": 0.370127,
     "ast": 0.316553,
     "cfg": 0.453757,
     "constants": 0.769547,
     "dataflow": 0.199243,
-    "full_v2": 0.295115,
+    "full": 0.295797,
     "mapped": 2,
     "parse_errors": 0,
     "retained": 2,
-    "type": 0.099299
+    "type": 0.109356
   },
   "p01_wire/B4/ida": {
-    "L5": 0.405062,
+    "L5": 0.408315,
     "ast": 0.306757,
     "cfg": 0.44598,
     "constants": 0.757238,
     "dataflow": 0.265332,
-    "full_v2": 0.410431,
+    "full": 0.413576,
     "mapped": 2,
     "parse_errors": 0,
     "retained": 2,
-    "type": 0.321032
+    "type": 0.342713
   },
   "p02_vm/B0/ghidra": {
-    "L5": 0.516726,
+    "L5": 0.517203,
     "ast": 0.503157,
     "cfg": 0.656928,
     "constants": 0.686076,
     "dataflow": 0.309333,
-    "full_v2": 0.32202,
+    "full": 0.321863,
     "mapped": 9,
     "parse_errors": 0,
     "retained": 9,
-    "type": 0.348238
+    "type": 0.351416
   },
   "p02_vm/B0/ida": {
-    "L5": 0.602648,
+    "L5": 0.605058,
     "ast": 0.610813,
     "cfg": 0.6621,
     "constants": 0.670241,
     "dataflow": 0.484966,
-    "full_v2": 0.426897,
+    "full": 0.427226,
     "mapped": 9,
     "parse_errors": 3,
     "retained": 9,
-    "type": 0.53732
+    "type": 0.553389
   },
   "p02_vm/B1/ghidra": {
-    "L5": 0.433464,
+    "L5": 0.433408,
     "ast": 0.368024,
     "cfg": 0.580431,
     "constants": 0.612975,
     "dataflow": 0.295054,
-    "full_v2": 0.322452,
+    "full": 0.322211,
     "mapped": 9,
     "parse_errors": 0,
     "retained": 8,
-    "type": 0.2783
+    "type": 0.277924
   },
   "p02_vm/B1/ida": {
-    "L5": 0.452089,
+    "L5": 0.453752,
     "ast": 0.376722,
     "cfg": 0.499235,
     "constants": 0.644362,
     "dataflow": 0.357025,
-    "full_v2": 0.448528,
+    "full": 0.449401,
     "mapped": 9,
     "parse_errors": 2,
     "retained": 9,
-    "type": 0.427038
+    "type": 0.438124
   },
   "p02_vm/B2/ghidra": {
-    "L5": 0.429004,
+    "L5": 0.428842,
     "ast": 0.359082,
     "cfg": 0.585387,
     "constants": 0.645465,
     "dataflow": 0.285205,
-    "full_v2": 0.351516,
+    "full": 0.351253,
     "mapped": 5,
     "parse_errors": 0,
     "retained": 4,
-    "type": 0.235548
+    "type": 0.234466
   },
   "p02_vm/B2/ida": {
-    "L5": 0.43754,
+    "L5": 0.43926,
     "ast": 0.361441,
     "cfg": 0.48568,
     "constants": 0.656291,
     "dataflow": 0.33653,
-    "full_v2": 0.441537,
+    "full": 0.443219,
     "mapped": 5,
     "parse_errors": 1,
     "retained": 5,
-    "type": 0.391765
+    "type": 0.403227
   },
   "p02_vm/B3/ghidra": {
-    "L5": 0.377396,
+    "L5": 0.377936,
     "ast": 0.299642,
     "cfg": 0.474545,
     "constants": 0.709091,
     "dataflow": 0.258407,
-    "full_v2": 0.318947,
+    "full": 0.318621,
     "mapped": 2,
     "parse_errors": 0,
     "retained": 2,
-    "type": 0.158285
+    "type": 0.161879
   },
   "p02_vm/B3/ida": {
-    "L5": 0.3738,
+    "L5": 0.375614,
     "ast": 0.293711,
     "cfg": 0.386477,
     "constants": 0.650667,
     "dataflow": 0.260714,
-    "full_v2": 0.379643,
+    "full": 0.381421,
     "mapped": 2,
     "parse_errors": 1,
     "retained": 2,
-    "type": 0.349068
+    "type": 0.361162
   },
   "p02_vm/B4/ghidra": {
-    "L5": 0.368025,
+    "L5": 0.368995,
     "ast": 0.295908,
     "cfg": 0.436915,
     "constants": 0.704811,
     "dataflow": 0.258681,
-    "full_v2": 0.311165,
+    "full": 0.310869,
     "mapped": 2,
     "parse_errors": 0,
     "retained": 2,
-    "type": 0.17
+    "type": 0.176471
   },
   "p02_vm/B4/ida": {
-    "L5": 0.382824,
+    "L5": 0.384606,
     "ast": 0.304086,
     "cfg": 0.389167,
     "constants": 0.656552,
     "dataflow": 0.275986,
-    "full_v2": 0.387994,
+    "full": 0.389781,
     "mapped": 2,
     "parse_errors": 1,
     "retained": 2,
-    "type": 0.362839
+    "type": 0.374721
   },
   "p03_crypt/B0/ghidra": {
-    "L5": 0.471086,
+    "L5": 0.47187,
     "ast": 0.434047,
     "cfg": 0.557538,
     "constants": 0.700787,
     "dataflow": 0.303511,
-    "full_v2": 0.267008,
+    "full": 0.267305,
     "mapped": 23,
     "parse_errors": 0,
     "retained": 23,
-    "type": 0.33895
+    "type": 0.344173
   },
   "p03_crypt/B0/ida": {
-    "L5": 0.587922,
+    "L5": 0.589526,
     "ast": 0.539902,
     "cfg": 0.700655,
     "constants": 0.750552,
     "dataflow": 0.468571,
-    "full_v2": 0.386832,
+    "full": 0.387626,
     "mapped": 23,
     "parse_errors": 10,
     "retained": 23,
-    "type": 0.452794
+    "type": 0.463491
   },
   "p03_crypt/B1/ghidra": {
-    "L5": 0.216132,
+    "L5": 0.216666,
     "ast": 0.18822,
     "cfg": 0.257599,
     "constants": 0.328744,
     "dataflow": 0.121916,
-    "full_v2": 0.180092,
+    "full": 0.180428,
     "mapped": 23,
     "parse_errors": 0,
     "retained": 13,
-    "type": 0.184451
+    "type": 0.188008
   },
   "p03_crypt/B1/ida": {
-    "L5": 0.230297,
+    "L5": 0.230985,
     "ast": 0.178562,
     "cfg": 0.260379,
     "constants": 0.327812,
     "dataflow": 0.14851,
-    "full_v2": 0.230948,
+    "full": 0.231643,
     "mapped": 23,
     "parse_errors": 1,
     "retained": 15,
-    "type": 0.267907
+    "type": 0.272492
   },
   "p03_crypt/B2/ghidra": {
-    "L5": 0.202621,
+    "L5": 0.202991,
     "ast": 0.175296,
     "cfg": 0.247285,
     "constants": 0.353704,
     "dataflow": 0.125911,
-    "full_v2": 0.189824,
+    "full": 0.190186,
     "mapped": 9,
     "parse_errors": 0,
     "retained": 9,
-    "type": 0.108458
+    "type": 0.110927
   },
   "p03_crypt/B2/ida": {
-    "L5": 0.221665,
+    "L5": 0.222395,
     "ast": 0.165356,
     "cfg": 0.24367,
     "constants": 0.349533,
     "dataflow": 0.143847,
-    "full_v2": 0.224909,
+    "full": 0.225647,
     "mapped": 9,
     "parse_errors": 0,
     "retained": 9,
-    "type": 0.247558
+    "type": 0.252428
   },
   "p03_crypt/B3/ghidra": {
-    "L5": 0.187576,
+    "L5": 0.18796,
     "ast": 0.15838,
     "cfg": 0.22069,
     "constants": 0.353933,
     "dataflow": 0.12,
-    "full_v2": 0.192025,
+    "full": 0.192431,
     "mapped": 5,
     "parse_errors": 0,
     "retained": 5,
-    "type": 0.091995
+    "type": 0.094556
   },
   "p03_crypt/B3/ida": {
-    "L5": 0.204528,
+    "L5": 0.205295,
     "ast": 0.140971,
     "cfg": 0.212295,
     "constants": 0.360116,
     "dataflow": 0.144737,
-    "full_v2": 0.20881,
+    "full": 0.209587,
     "mapped": 5,
     "parse_errors": 0,
     "retained": 5,
-    "type": 0.2229
+    "type": 0.228015
   },
   "p03_crypt/B4/ghidra": {
-    "L5": 0.18556,
+    "L5": 0.18604,
     "ast": 0.157304,
     "cfg": 0.203218,
     "constants": 0.35493,
     "dataflow": 0.118139,
-    "full_v2": 0.190316,
+    "full": 0.190721,
     "mapped": 5,
     "parse_errors": 0,
     "retained": 5,
-    "type": 0.110696
+    "type": 0.113892
   },
   "p03_crypt/B4/ida": {
-    "L5": 0.207289,
+    "L5": 0.208065,
     "ast": 0.146483,
     "cfg": 0.212295,
     "constants": 0.362052,
     "dataflow": 0.147541,
-    "full_v2": 0.212402,
+    "full": 0.213194,
     "mapped": 5,
     "parse_errors": 0,
     "retained": 5,
-    "type": 0.225542
+    "type": 0.230718
   },
   "p04_obj/B0/ghidra": {
-    "L5": 0.443469,
+    "L5": 0.444694,
     "ast": 0.488822,
     "cfg": 0.52381,
     "constants": 0.589074,
     "dataflow": 0.261168,
-    "full_v2": 0.239784,
+    "full": 0.24016,
     "mapped": 23,
     "parse_errors": 0,
     "retained": 23,
-    "type": 0.255558
+    "type": 0.263721
   },
   "p04_obj/B0/ida": {
-    "L5": 0.528965,
+    "L5": 0.529135,
     "ast": 0.530216,
     "cfg": 0.632992,
     "constants": 0.559783,
     "dataflow": 0.404082,
-    "full_v2": 0.342365,
+    "full": 0.342188,
     "mapped": 23,
     "parse_errors": 8,
     "retained": 23,
-    "type": 0.447151
+    "type": 0.448281
   },
   "p04_obj/B1/ghidra": {
-    "L5": 0.292118,
+    "L5": 0.293696,
     "ast": 0.267935,
     "cfg": 0.403533,
     "constants": 0.347945,
     "dataflow": 0.123484,
-    "full_v2": 0.221035,
+    "full": 0.221668,
     "mapped": 23,
     "parse_errors": 0,
     "retained": 16,
-    "type": 0.267598
+    "type": 0.278119
   },
   "p04_obj/B1/ida": {
-    "L5": 0.375552,
+    "L5": 0.375499,
     "ast": 0.340675,
     "cfg": 0.448759,
     "constants": 0.492505,
     "dataflow": 0.23301,
-    "full_v2": 0.385101,
+    "full": 0.385111,
     "mapped": 23,
     "parse_errors": 19,
     "retained": 21,
-    "type": 0.348885
+    "type": 0.348529
   },
   "p04_obj/B2/ghidra": {
-    "L5": 0.283476,
+    "L5": 0.284935,
     "ast": 0.254743,
     "cfg": 0.40625,
     "constants": 0.35461,
     "dataflow": 0.117096,
-    "full_v2": 0.23977,
+    "full": 0.240574,
     "mapped": 18,
     "parse_errors": 0,
     "retained": 14,
-    "type": 0.231568
+    "type": 0.241289
   },
   "p04_obj/B2/ida": {
-    "L5": 0.362856,
+    "L5": 0.362795,
     "ast": 0.316802,
     "cfg": 0.438636,
     "constants": 0.515695,
     "dataflow": 0.208696,
-    "full_v2": 0.370124,
+    "full": 0.370116,
     "mapped": 18,
     "parse_errors": 14,
     "retained": 18,
-    "type": 0.329987
+    "type": 0.329575
   },
   "p04_obj/B3/ghidra": {
-    "L5": 0.25536,
+    "L5": 0.256711,
     "ast": 0.215246,
     "cfg": 0.377321,
     "constants": 0.351124,
     "dataflow": 0.129398,
-    "full_v2": 0.239409,
+    "full": 0.240235,
     "mapped": 10,
     "parse_errors": 0,
     "retained": 6,
-    "type": 0.16252
+    "type": 0.171522
   },
   "p04_obj/B3/ida": {
-    "L5": 0.281285,
+    "L5": 0.283287,
     "ast": 0.231611,
     "cfg": 0.334349,
     "constants": 0.397237,
     "dataflow": 0.153646,
-    "full_v2": 0.20387,
+    "full": 0.204992,
     "mapped": 10,
     "parse_errors": 3,
     "retained": 9,
-    "type": 0.303879
+    "type": 0.317229
   },
   "p04_obj/B4/ghidra": {
-    "L5": 0.251526,
+    "L5": 0.252791,
     "ast": 0.212256,
     "cfg": 0.381,
     "constants": 0.338295,
     "dataflow": 0.123543,
-    "full_v2": 0.230265,
+    "full": 0.23098,
     "mapped": 10,
     "parse_errors": 0,
     "retained": 10,
-    "type": 0.155494
+    "type": 0.163924
   },
   "p04_obj/B4/ida": {
-    "L5": 0.280536,
+    "L5": 0.281166,
     "ast": 0.22856,
     "cfg": 0.335652,
     "constants": 0.380165,
     "dataflow": 0.160326,
-    "full_v2": 0.287875,
+    "full": 0.288531,
     "mapped": 10,
     "parse_errors": 3,
     "retained": 10,
-    "type": 0.313209
+    "type": 0.317406
   },
   "p05_exc/B0/ghidra": {
-    "L5": 0.443013,
+    "L5": 0.444188,
     "ast": 0.424967,
     "cfg": 0.621359,
     "constants": 0.493421,
     "dataflow": 0.22695,
-    "full_v2": 0.19563,
+    "full": 0.195908,
     "mapped": 10,
     "parse_errors": 0,
     "retained": 10,
-    "type": 0.347519
+    "type": 0.355347
   },
   "p05_exc/B0/ida": {
-    "L5": 0.496847,
+    "L5": 0.499144,
     "ast": 0.471969,
     "cfg": 0.726514,
     "constants": 0.469231,
     "dataflow": 0.26465,
-    "full_v2": 0.273636,
+    "full": 0.27377,
     "mapped": 10,
     "parse_errors": 2,
     "retained": 10,
-    "type": 0.42364
+    "type": 0.438954
   },
   "p05_exc/B1/ghidra": {
-    "L5": 0.354706,
+    "L5": 0.356154,
     "ast": 0.317734,
     "cfg": 0.483743,
     "constants": 0.438596,
     "dataflow": 0.166887,
-    "full_v2": 0.197459,
+    "full": 0.197856,
     "mapped": 9,
     "parse_errors": 0,
     "retained": 9,
-    "type": 0.317518
+    "type": 0.327172
   },
   "p05_exc/B1/ida": {
-    "L5": 0.409771,
+    "L5": 0.410464,
     "ast": 0.383533,
     "cfg": 0.507764,
     "constants": 0.482517,
     "dataflow": 0.204317,
-    "full_v2": 0.395243,
+    "full": 0.395898,
     "mapped": 9,
     "parse_errors": 2,
     "retained": 9,
-    "type": 0.43163
+    "type": 0.436254
   },
   "p05_exc/B2/ghidra": {
-    "L5": 0.354651,
+    "L5": 0.355963,
     "ast": 0.306979,
     "cfg": 0.503322,
     "constants": 0.453172,
     "dataflow": 0.168508,
-    "full_v2": 0.220036,
+    "full": 0.22057,
     "mapped": 8,
     "parse_errors": 0,
     "retained": 8,
-    "type": 0.289829
+    "type": 0.298574
   },
   "p05_exc/B2/ida": {
-    "L5": 0.410542,
+    "L5": 0.411205,
     "ast": 0.373652,
     "cfg": 0.530179,
     "constants": 0.496403,
     "dataflow": 0.196078,
-    "full_v2": 0.405279,
+    "full": 0.405972,
     "mapped": 8,
     "parse_errors": 1,
     "retained": 8,
-    "type": 0.413525
+    "type": 0.417946
   },
   "p05_exc/B3/ghidra": {
-    "L5": 0.354651,
+    "L5": 0.355963,
     "ast": 0.306979,
     "cfg": 0.503322,
     "constants": 0.453172,
     "dataflow": 0.168508,
-    "full_v2": 0.220036,
+    "full": 0.22057,
     "mapped": 8,
     "parse_errors": 0,
     "retained": 8,
-    "type": 0.289829
+    "type": 0.298574
   },
   "p05_exc/B3/ida": {
-    "L5": 0.405563,
+    "L5": 0.406276,
     "ast": 0.36458,
     "cfg": 0.530612,
     "constants": 0.498195,
     "dataflow": 0.192024,
-    "full_v2": 0.399995,
+    "full": 0.400734,
     "mapped": 8,
     "parse_errors": 1,
     "retained": 8,
-    "type": 0.40002
+    "type": 0.404776
   },
   "p05_exc/B4/ghidra": {
-    "L5": 0.352101,
+    "L5": 0.353375,
     "ast": 0.309356,
     "cfg": 0.496721,
     "constants": 0.457317,
     "dataflow": 0.157025,
-    "full_v2": 0.21131,
+    "full": 0.211782,
     "mapped": 8,
     "parse_errors": 0,
     "retained": 8,
-    "type": 0.28642
+    "type": 0.294913
   },
   "p05_exc/B4/ida": {
-    "L5": 0.40114,
+    "L5": 0.401814,
     "ast": 0.363797,
     "cfg": 0.525465,
     "constants": 0.498195,
     "dataflow": 0.175695,
-    "full_v2": 0.394799,
+    "full": 0.395531,
     "mapped": 8,
     "parse_errors": 1,
     "retained": 8,
-    "type": 0.39701
+    "type": 0.401504
   },
   "p06_sched/B0/ghidra": {
-    "L5": 0.401961,
+    "L5": 0.402557,
     "ast": 0.356269,
     "cfg": 0.509732,
     "constants": 0.560706,
     "dataflow": 0.218527,
-    "full_v2": 0.227403,
+    "full": 0.226447,
     "mapped": 16,
     "parse_errors": 0,
     "retained": 16,
-    "type": 0.338414
+    "type": 0.342385
   },
   "p06_sched/B0/ida": {
-    "L5": 0.570236,
+    "L5": 0.572443,
     "ast": 0.556226,
     "cfg": 0.729993,
     "constants": 0.557292,
     "dataflow": 0.4,
-    "full_v2": 0.353106,
+    "full": 0.352648,
     "mapped": 16,
     "parse_errors": 8,
     "retained": 16,
-    "type": 0.515174
+    "type": 0.52989
   },
   "p06_sched/B1/ghidra": {
-    "L5": 0.309399,
+    "L5": 0.309927,
     "ast": 0.260845,
     "cfg": 0.373684,
     "constants": 0.456722,
     "dataflow": 0.135501,
-    "full_v2": 0.219248,
+    "full": 0.219289,
     "mapped": 16,
     "parse_errors": 1,
     "retained": 13,
-    "type": 0.325943
+    "type": 0.329458
   },
   "p06_sched/B1/ida": {
-    "L5": 0.323982,
+    "L5": 0.325231,
     "ast": 0.285692,
     "cfg": 0.38832,
     "constants": 0.375912,
     "dataflow": 0.1939,
-    "full_v2": 0.327292,
+    "full": 0.327347,
     "mapped": 16,
     "parse_errors": 7,
     "retained": 13,
-    "type": 0.371484
+    "type": 0.379811
   },
   "p06_sched/B2/ghidra": {
-    "L5": 0.316832,
+    "L5": 0.317207,
     "ast": 0.250017,
     "cfg": 0.385185,
     "constants": 0.538631,
     "dataflow": 0.150776,
-    "full_v2": 0.255872,
+    "full": 0.255903,
     "mapped": 9,
     "parse_errors": 1,
     "retained": 9,
-    "type": 0.2808
+    "type": 0.2833
   },
   "p06_sched/B2/ida": {
-    "L5": 0.34223,
+    "L5": 0.343876,
     "ast": 0.280727,
     "cfg": 0.403941,
     "constants": 0.454343,
     "dataflow": 0.209677,
-    "full_v2": 0.350253,
+    "full": 0.351949,
     "mapped": 9,
     "parse_errors": 6,
     "retained": 9,
-    "type": 0.382823
+    "type": 0.3938
   },
   "p06_sched/B3/ghidra": {
-    "L5": 0.263943,
+    "L5": 0.26417,
     "ast": 0.182227,
     "cfg": 0.320513,
     "constants": 0.509554,
     "dataflow": 0.128603,
-    "full_v2": 0.238702,
+    "full": 0.238763,
     "mapped": 3,
     "parse_errors": 0,
     "retained": 3,
-    "type": 0.222824
+    "type": 0.224334
   },
   "p06_sched/B3/ida": {
-    "L5": 0.291506,
+    "L5": 0.293188,
     "ast": 0.209236,
     "cfg": 0.327649,
     "constants": 0.471655,
     "dataflow": 0.178295,
-    "full_v2": 0.301609,
+    "full": 0.303261,
     "mapped": 3,
     "parse_errors": 2,
     "retained": 3,
-    "type": 0.32887
+    "type": 0.340084
   },
   "p06_sched/B4/ghidra": {
-    "L5": 0.26009,
+    "L5": 0.260329,
     "ast": 0.183492,
     "cfg": 0.306148,
     "constants": 0.512931,
     "dataflow": 0.122056,
-    "full_v2": 0.231996,
+    "full": 0.232039,
     "mapped": 3,
     "parse_errors": 0,
     "retained": 3,
-    "type": 0.221719
+    "type": 0.223311
   },
   "p06_sched/B4/ida": {
-    "L5": 0.291055,
+    "L5": 0.292723,
     "ast": 0.209006,
     "cfg": 0.326853,
     "constants": 0.471655,
     "dataflow": 0.177835,
-    "full_v2": 0.302187,
+    "full": 0.303858,
     "mapped": 3,
     "parse_errors": 2,
     "retained": 3,
-    "type": 0.328108
+    "type": 0.339229
   },
   "p07_gc/B0/ghidra": {
-    "L5": 0.447217,
+    "L5": 0.449364,
     "ast": 0.441903,
     "cfg": 0.530909,
     "constants": 0.636364,
     "dataflow": 0.268007,
-    "full_v2": 0.232144,
+    "full": 0.231518,
     "mapped": 11,
     "parse_errors": 0,
     "retained": 11,
-    "type": 0.308421
+    "type": 0.322735
   },
   "p07_gc/B0/ida": {
-    "L5": 0.568011,
+    "L5": 0.57038,
     "ast": 0.56701,
     "cfg": 0.639053,
     "constants": 0.627551,
     "dataflow": 0.494226,
-    "full_v2": 0.336997,
+    "full": 0.337729,
     "mapped": 11,
     "parse_errors": 5,
     "retained": 11,
-    "type": 0.465856
+    "type": 0.481649
   },
   "p07_gc/B1/ghidra": {
-    "L5": 0.366597,
+    "L5": 0.368177,
     "ast": 0.317982,
     "cfg": 0.440355,
     "constants": 0.55,
     "dataflow": 0.176617,
-    "full_v2": 0.23889,
+    "full": 0.239445,
     "mapped": 11,
     "parse_errors": 0,
     "retained": 11,
-    "type": 0.347474
+    "type": 0.358003
   },
   "p07_gc/B1/ida": {
-    "L5": 0.391903,
+    "L5": 0.39363,
     "ast": 0.363942,
     "cfg": 0.425885,
     "constants": 0.526971,
     "dataflow": 0.251397,
-    "full_v2": 0.384908,
+    "full": 0.386671,
     "mapped": 11,
     "parse_errors": 1,
     "retained": 11,
-    "type": 0.396625
+    "type": 0.40814
   },
   "p07_gc/B2/ghidra": {
-    "L5": 0.355375,
+    "L5": 0.356899,
     "ast": 0.299759,
     "cfg": 0.445187,
     "constants": 0.565737,
     "dataflow": 0.16273,
-    "full_v2": 0.260012,
+    "full": 0.260646,
     "mapped": 9,
     "parse_errors": 0,
     "retained": 9,
-    "type": 0.299204
+    "type": 0.309359
   },
   "p07_gc/B2/ida": {
-    "L5": 0.385517,
+    "L5": 0.387496,
     "ast": 0.343898,
     "cfg": 0.438228,
     "constants": 0.539615,
     "dataflow": 0.240713,
-    "full_v2": 0.38811,
+    "full": 0.390146,
     "mapped": 9,
     "parse_errors": 0,
     "retained": 9,
-    "type": 0.371609
+    "type": 0.384799
   },
   "p07_gc/B3/ghidra": {
-    "L5": 0.293606,
+    "L5": 0.295266,
     "ast": 0.202079,
     "cfg": 0.406368,
     "constants": 0.580508,
     "dataflow": 0.149856,
-    "full_v2": 0.245019,
+    "full": 0.2459,
     "mapped": 1,
     "parse_errors": 0,
     "retained": 1,
-    "type": 0.145573
+    "type": 0.156636
   },
   "p07_gc/B3/ida": {
-    "L5": 0.320741,
+    "L5": 0.323841,
     "ast": 0.248093,
     "cfg": 0.375392,
     "constants": 0.543046,
     "dataflow": 0.189759,
-    "full_v2": 0.33116,
+    "full": 0.334303,
     "mapped": 1,
     "parse_errors": 0,
     "retained": 1,
-    "type": 0.283628
+    "type": 0.304296
   },
   "p07_gc/B4/ghidra": {
-    "L5": 0.300055,
+    "L5": 0.301901,
     "ast": 0.225066,
     "cfg": 0.397004,
     "constants": 0.581197,
     "dataflow": 0.145092,
-    "full_v2": 0.241245,
+    "full": 0.242135,
     "mapped": 1,
     "parse_errors": 0,
     "retained": 1,
-    "type": 0.162275
+    "type": 0.174581
   },
   "p07_gc/B4/ida": {
-    "L5": 0.323575,
+    "L5": 0.326405,
     "ast": 0.25506,
     "cfg": 0.375392,
     "constants": 0.546667,
     "dataflow": 0.189759,
-    "full_v2": 0.335416,
+    "full": 0.338374,
     "mapped": 1,
     "parse_errors": 0,
     "retained": 1,
-    "type": 0.284968
+    "type": 0.303836
   },
   "p08_dsp/B0/ghidra": {
-    "L5": 0.502835,
+    "L5": 0.505748,
     "ast": 0.456571,
     "cfg": 0.621438,
     "constants": 0.682927,
     "dataflow": 0.293194,
-    "full_v2": 0.273025,
+    "full": 0.2731,
     "mapped": 11,
     "parse_errors": 0,
     "retained": 11,
-    "type": 0.427238
+    "type": 0.446659
   },
   "p08_dsp/B0/ida": {
-    "L5": 0.586006,
+    "L5": 0.589077,
     "ast": 0.548102,
     "cfg": 0.725122,
     "constants": 0.680473,
     "dataflow": 0.43038,
-    "full_v2": 0.369979,
+    "full": 0.369203,
     "mapped": 11,
     "parse_errors": 1,
     "retained": 11,
-    "type": 0.49111
+    "type": 0.511583
   },
   "p08_dsp/B1/ghidra": {
-    "L5": 0.313292,
+    "L5": 0.31588,
     "ast": 0.26291,
     "cfg": 0.348101,
     "constants": 0.462963,
     "dataflow": 0.209908,
-    "full_v2": 0.225754,
+    "full": 0.226326,
     "mapped": 11,
     "parse_errors": 0,
     "retained": 8,
-    "type": 0.309751
+    "type": 0.327008
   },
   "p08_dsp/B1/ida": {
-    "L5": 0.408985,
+    "L5": 0.409713,
     "ast": 0.369929,
     "cfg": 0.425556,
     "constants": 0.567442,
     "dataflow": 0.276113,
-    "full_v2": 0.409157,
+    "full": 0.409883,
     "mapped": 11,
     "parse_errors": 1,
     "retained": 8,
-    "type": 0.433893
+    "type": 0.438747
   },
   "p08_dsp/B2/ghidra": {
-    "L5": 0.307108,
+    "L5": 0.309619,
     "ast": 0.2654,
     "cfg": 0.335159,
     "constants": 0.473485,
     "dataflow": 0.209887,
-    "full_v2": 0.244463,
+    "full": 0.245737,
     "mapped": 6,
     "parse_errors": 0,
     "retained": 6,
-    "type": 0.274618
+    "type": 0.291356
   },
   "p08_dsp/B2/ida": {
-    "L5": 0.401473,
+    "L5": 0.402265,
     "ast": 0.35291,
     "cfg": 0.416426,
     "constants": 0.579572,
     "dataflow": 0.2723,
-    "full_v2": 0.407111,
+    "full": 0.407963,
     "mapped": 6,
     "parse_errors": 0,
     "retained": 6,
-    "type": 0.424753
+    "type": 0.430029
   },
   "p08_dsp/B3/ghidra": {
-    "L5": 0.268748,
+    "L5": 0.27111,
     "ast": 0.198137,
     "cfg": 0.32396,
     "constants": 0.475096,
     "dataflow": 0.166811,
-    "full_v2": 0.130854,
+    "full": 0.131374,
     "mapped": 3,
     "parse_errors": 0,
     "retained": 3,
-    "type": 0.21354
+    "type": 0.229286
   },
   "p08_dsp/B3/ida": {
-    "L5": 0.353877,
+    "L5": 0.356772,
     "ast": 0.271677,
     "cfg": 0.383991,
     "constants": 0.588235,
     "dataflow": 0.255682,
-    "full_v2": 0.360867,
+    "full": 0.363764,
     "mapped": 3,
     "parse_errors": 0,
     "retained": 3,
-    "type": 0.331921
+    "type": 0.351227
   },
   "p08_dsp/B4/ghidra": {
-    "L5": 0.267545,
+    "L5": 0.270337,
     "ast": 0.21866,
     "cfg": 0.269251,
     "constants": 0.471028,
     "dataflow": 0.177066,
-    "full_v2": 0.129464,
+    "full": 0.130009,
     "mapped": 3,
     "parse_errors": 0,
     "retained": 3,
-    "type": 0.249469
+    "type": 0.268077
   },
   "p08_dsp/B4/ida": {
-    "L5": 0.360809,
+    "L5": 0.363824,
     "ast": 0.281907,
     "cfg": 0.381228,
     "constants": 0.589928,
     "dataflow": 0.276127,
-    "full_v2": 0.368298,
+    "full": 0.371335,
     "mapped": 3,
     "parse_errors": 0,
     "retained": 3,
-    "type": 0.340142
+    "type": 0.360243
   },
   "p09_pack/B0/ghidra": {
-    "L5": 0.526539,
+    "L5": 0.527305,
     "ast": 0.501356,
     "cfg": 0.635884,
     "constants": 0.737752,
     "dataflow": 0.341541,
-    "full_v2": 0.330421,
+    "full": 0.330662,
     "mapped": 12,
     "parse_errors": 0,
     "retained": 12,
-    "type": 0.368452
+    "type": 0.373556
   },
   "p09_pack/B0/ida": {
-    "L5": 0.596532,
+    "L5": 0.597739,
     "ast": 0.554818,
     "cfg": 0.684329,
     "constants": 0.744461,
     "dataflow": 0.478185,
-    "full_v2": 0.432269,
+    "full": 0.432449,
     "mapped": 12,
     "parse_errors": 2,
     "retained": 12,
-    "type": 0.504052
+    "type": 0.512095
   },
   "p09_pack/B1/ghidra": {
-    "L5": 0.307109,
+    "L5": 0.307835,
     "ast": 0.246846,
     "cfg": 0.354677,
     "constants": 0.492647,
     "dataflow": 0.210797,
-    "full_v2": 0.240498,
+    "full": 0.240815,
     "mapped": 12,
     "parse_errors": 0,
     "retained": 8,
-    "type": 0.259129
+    "type": 0.263971
   },
   "p09_pack/B1/ida": {
-    "L5": 0.371263,
+    "L5": 0.371999,
     "ast": 0.29397,
     "cfg": 0.395738,
     "constants": 0.585034,
     "dataflow": 0.262961,
-    "full_v2": 0.368799,
+    "full": 0.369526,
     "mapped": 12,
     "parse_errors": 1,
     "retained": 9,
-    "type": 0.37959
+    "type": 0.384494
   },
   "p09_pack/B2/ghidra": {
-    "L5": 0.301647,
+    "L5": 0.302365,
     "ast": 0.23878,
     "cfg": 0.349546,
     "constants": 0.507096,
     "dataflow": 0.211141,
-    "full_v2": 0.253406,
+    "full": 0.253811,
     "mapped": 6,
     "parse_errors": 0,
     "retained": 6,
-    "type": 0.232605
+    "type": 0.237398
   },
   "p09_pack/B2/ida": {
-    "L5": 0.373261,
+    "L5": 0.374052,
     "ast": 0.296072,
     "cfg": 0.397843,
     "constants": 0.591813,
     "dataflow": 0.264591,
-    "full_v2": 0.37554,
+    "full": 0.376333,
     "mapped": 6,
     "parse_errors": 0,
     "retained": 6,
-    "type": 0.376789
+    "type": 0.38206
   },
   "p09_pack/B3/ghidra": {
-    "L5": 0.253217,
+    "L5": 0.253874,
     "ast": 0.191132,
     "cfg": 0.285139,
     "constants": 0.484574,
     "dataflow": 0.190789,
-    "full_v2": 0.241475,
+    "full": 0.241884,
     "mapped": 2,
     "parse_errors": 0,
     "retained": 2,
-    "type": 0.155254
+    "type": 0.159637
   },
   "p09_pack/B3/ida": {
-    "L5": 0.322005,
+    "L5": 0.322914,
     "ast": 0.232665,
     "cfg": 0.334484,
     "constants": 0.550598,
     "dataflow": 0.238624,
-    "full_v2": 0.32512,
+    "full": 0.326034,
     "mapped": 2,
     "parse_errors": 0,
     "retained": 2,
-    "type": 0.334672
+    "type": 0.340735
   },
   "p09_pack/B4/ghidra": {
-    "L5": 0.241588,
+    "L5": 0.242098,
     "ast": 0.181452,
     "cfg": 0.258086,
     "constants": 0.474667,
     "dataflow": 0.180371,
-    "full_v2": 0.23185,
+    "full": 0.232211,
     "mapped": 2,
     "parse_errors": 0,
     "retained": 2,
-    "type": 0.162503
+    "type": 0.165899
   },
   "p09_pack/B4/ida": {
-    "L5": 0.321478,
+    "L5": 0.322387,
     "ast": 0.231962,
     "cfg": 0.334484,
     "constants": 0.546436,
     "dataflow": 0.240267,
-    "full_v2": 0.325129,
+    "full": 0.32605,
     "mapped": 2,
     "parse_errors": 0,
     "retained": 2,
-    "type": 0.335085
+    "type": 0.341148
   }
 }
