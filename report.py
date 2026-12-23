@@ -108,7 +108,7 @@ def figure(data):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--add", type=Path, help="A complete score file with a new model label")
-    parser.add_argument("--figure", action="store_true", help="Regenerate the article chart")
+    parser.add_argument("--figure", action="store_true", help="Regenerate the per-program chart")
     args = parser.parse_args()
     tasks = verify()
     rows = read("results/attempts.json")
