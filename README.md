@@ -1,6 +1,6 @@
 # DecompBench v1
 
-How much of a C program can a model recover from a decompiler listing? Give it a frozen prompt, collect one C file and compare the result with the original source. **We rank models by structural similarity and report behavioral tests separately.**
+How much of a C program can a model recover from a decompiler listing? Give it a frozen prompt, collect one C file and compare the result with the original source. **I rank models by structural similarity and report behavioral tests separately.**
 
 **TL;DR:** Gemini and Opus tie for first, and Sol trails.
 
@@ -27,7 +27,7 @@ Four answers failed a test. Two are Opus attempts at `p02_vm/B1/ida`. They accep
 
 - **Loop declarations and prototypes barely count.** Without normalization, moving a loop variable into `for (...)` costs a perfect answer 4.1 points on average. With it, 0.7. Leaving out prototypes goes from 0.6 to nothing. [normalize.py](harness/normalize.py) applies the same rewrite to both sides before scoring. Submitted code is still compiled untouched.
 - **Scores come with a floor.** Each reference program is scored as an answer for the other nine. The [average wrong program](results/floor.json) gets 41.95%, so zero is not where the scale starts. The report also shows each model above the floor, where 0% is the average wrong program and 100% is the original source.
-- **2,481 boundary cases back up the fuzzing.** We planted 400 bugs in the references. The 439 hand-picked cases plus a 600-case fuzz sample per program caught 305. With the [boundary cases](tools/extra_cases.py), 343 are caught. Most survivors cannot change the output.
+- **2,481 boundary cases back up the fuzzing.** I planted 400 bugs in the references. The 439 hand-picked cases plus a 600-case fuzz sample per program caught 305. With the [boundary cases](tools/extra_cases.py), 343 are caught. Most survivors cannot change the output.
 
 The boundary outputs were drafted from the reference source on Linux, then confirmed on Windows. MSVC-built references matched all 2,481 boundary cases and the 439 hand-picked ones. `python bench.py confirm --execute-in-vm` repeats that check inside the VM described below.
 
@@ -35,7 +35,7 @@ DeepSeek V4.1 Flash 1214 Free generated the ten reference programs. Shared codin
 
 Sol used Codex CLI, Opus used Claude Code subagents, and Gemini used Hermes subagents running `gemini-4-neon`. The Gemini prompt and answer digests checked out. The return did not include solver transcripts.
 
-For 204 Gemini submissions we started a fresh process for every test case. For the remaining 96 we used one Windows AppContainer process per submission, reloading the candidate DLL between cases. This resets the program's globals while sharing process state. We checked five previously graded submissions, including one with known failures. All five matched the saved pass counts and failure samples.
+For 204 Gemini submissions I started a fresh process for every test case. For the remaining 96 I used one Windows AppContainer process per submission, reloading the candidate DLL between cases. This resets the program's globals while sharing process state. I checked five previously graded submissions, including one with known failures. All five matched the saved pass counts and failure samples.
 
 The boundary cases ran on Windows with MSVC 19.50, using one AppContainer process per submission for all three models. All 177 mismatches were reproduced in fresh processes. The [grades](results/attempts.json) identify the execution method used for the hand-picked and fuzz cases in each Gemini submission. The optional behavior command below uses fresh processes.
 
@@ -163,3 +163,7 @@ The corpus consists of small Windows x64 programs built with MSVC 14.50. B0 uses
 The prompts include full listings from IDA Pro 9.5 with Hex-Rays or Ghidra 11.4.2, a CLI contract and selected binary context. The [baselines](baselines) use only application functions matched by entry address against private linker maps. Relinking was checked against each original code section. Of 410 mapped application addresses, IDA listings retained 387 and Ghidra retained 370. Missing entries were left missing. No source names were inserted. The raw listings use dialect-specific syntax. None compiled as standalone C.
 
 The benchmark starts at the frozen prompts. Regenerating binaries, decompiler exports or the private linker maps is outside this snapshot. The [results](results) include per-task baseline data, model grades and a diagnostic about loop style. The bootstrap resamples all ten programs with replacement 5,000 times using seed 1. Each sampled program retains its builds, decompilers and attempts.
+
+## License
+
+DecompBench is available under the [MIT License](LICENSE). Use it, change it and share it. The prompts also contain decompiled Microsoft C runtime code that the linker put into the binaries. That code isn't mine to license.
