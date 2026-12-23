@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+<title id="title">DecompBench v1 overall scores</title>
+<desc id="desc">Mean structural similarity. Gemini 4 Neon 76.4%. Claude Opus 5.6 76.3%. GPT-6.2 Sol 67.3%. IDA output, no model 40.6%. Ghidra output, no model 34.7%. An average wrong program scores 42.0%.</desc>
+<rect width="960" height="420" fill="#faf9f5"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="32" y="45" fill="#172b37" font-size="28" text-anchor="start" font-weight="650">How closely did each model recover the original C?</text>
+<text x="32" y="75" fill="#516474" font-size="16" text-anchor="start" font-weight="400">Mean structural similarity to the original source, 300 answers per model. 100% is identical structure.</text>
+<path d="M250.0 128V358" stroke="#d8deda"/>
+<text x="250.0" y="380" fill="#516474" font-size="14" text-anchor="middle" font-weight="400">0%</text>
+<path d="M378.0 128V358" stroke="#d8deda"/>
+<text x="378.0" y="380" fill="#516474" font-size="14" text-anchor="middle" font-weight="400">20%</text>
+<path d="M506.0 128V358" stroke="#d8deda"/>
+<text x="506.0" y="380" fill="#516474" font-size="14" text-anchor="middle" font-weight="400">40%</text>
+<path d="M634.0 128V358" stroke="#d8deda"/>
+<text x="634.0" y="380" fill="#516474" font-size="14" text-anchor="middle" font-weight="400">60%</text>
+<path d="M762.0 128V358" stroke="#d8deda"/>
+<text x="762.0" y="380" fill="#516474" font-size="14" text-anchor="middle" font-weight="400">80%</text>
+<path d="M890.0 128V358" stroke="#d8deda"/>
+<text x="890.0" y="380" fill="#516474" font-size="14" text-anchor="middle" font-weight="400">100%</text>
+<text x="32" y="158" fill="#172b37" font-size="17" text-anchor="start" font-weight="400">Gemini 4 Neon</text>
+<path d="M250.0 140H735.1q4 0 4 4v16q0 4 -4 4H250.0Z" fill="#00704f"/>
+<text x="749.1" y="158" fill="#172b37" font-size="17" text-anchor="start" font-weight="600">76.4%</text>
+<text x="32" y="202" fill="#172b37" font-size="17" text-anchor="start" font-weight="400">Claude Opus 5.6</text>
+<path d="M250.0 184H734.4q4 0 4 4v16q0 4 -4 4H250.0Z" fill="#a33a12"/>
+<text x="748.4" y="202" fill="#172b37" font-size="17" text-anchor="start" font-weight="600">76.3%</text>
+<text x="32" y="246" fill="#172b37" font-size="17" text-anchor="start" font-weight="400">GPT-6.2 Sol</text>
+<path d="M250.0 228H676.9q4 0 4 4v16q0 4 -4 4H250.0Z" fill="#1f6fb5"/>
+<text x="690.9" y="246" fill="#172b37" font-size="17" text-anchor="start" font-weight="600">67.3%</text>
+<text x="32" y="290" fill="#172b37" font-size="17" text-anchor="start" font-weight="400">IDA output, no model</text>
+<path d="M250.0 272H506.1q4 0 4 4v16q0 4 -4 4H250.0Z" fill="#8b999d"/>
+<text x="528.5" y="290" fill="#172b37" font-size="17" text-anchor="start" font-weight="600">40.6%</text>
+<text x="32" y="334" fill="#172b37" font-size="17" text-anchor="start" font-weight="400">Ghidra output, no model</text>
+<path d="M250.0 316H468.3q4 0 4 4v16q0 4 -4 4H250.0Z" fill="#8b999d"/>
+<text x="528.5" y="334" fill="#172b37" font-size="17" text-anchor="start" font-weight="600">34.7%</text>
+<path d="M518.5 118V358" stroke="#516474" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="518.5" y="110" fill="#516474" font-size="14" text-anchor="middle" font-weight="400">Average wrong program 42.0%</text>
+<text x="32" y="406" fill="#516474" font-size="14" text-anchor="start" font-weight="400">DecompBench v1</text>
+</g></svg>

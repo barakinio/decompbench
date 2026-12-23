@@ -1,4 +1,4 @@
-"""L5 v2. Compare structure without requiring recovery of private symbol names.
+"""L5. Compare structure without requiring recovery of private symbol names.
 
 All feature bags are multisets, with symmetric overlap (Dice). Function-local
 and program-wide evidence are mixed to allow for inlining and outlining.
@@ -182,8 +182,8 @@ def type_key(n, decl, aliases):
     return tykey, tuple(wrappers)
 
 
-def features(files):
-    trees = [(c._PARSER.parse(f.read_bytes()),f) for f in files]
+def features(files, prepare=bytes):
+    trees = [(c._PARSER.parse(prepare(f.read_bytes())),f) for f in files]
     aliases = c._collect_typedefs(trees)
     bags = {k:Counter() for k in WEIGHTS}
     for tree, _ in trees:
@@ -216,11 +216,11 @@ def features(files):
     return bags
 
 
-def compare(gt_files, candidate_files, legacy):
-    left, right = features(gt_files), features(candidate_files)
+def compare(gt_files, candidate_files, legacy, prepare=bytes):
+    left, right = features(gt_files, prepare), features(candidate_files, prepare)
     scores = {k:dice(left[k],right[k]) for k in WEIGHTS}
     details = legacy["details"]
-    details["v1"] = {k:legacy[k] for k in ("ast","cfg","identifier","type","score")}
+    details["legacy"] = {k:legacy[k] for k in ("ast","cfg","identifier","type","score")}
     details["feature_overlap"] = {k:round(v,6) for k,v in scores.items()}
     # Give partial credit for matching structure across split or inlined functions.
     scores["ast"] = .5 * scores["ast"] + .5 * legacy["ast"]
@@ -228,6 +228,6 @@ def compare(gt_files, candidate_files, legacy):
     if not details["functions"]["candidate_count"]:
         scores = dict.fromkeys(WEIGHTS, 0.)
     result = {k:round(v,6) for k,v in scores.items()}
-    result.update(version="v2", weights=WEIGHTS, identifier=legacy["identifier"],
+    result.update(weights=WEIGHTS, identifier=legacy["identifier"],
                   score=round(sum(scores[k]*w for k,w in WEIGHTS.items()),6), details=details)
     return result

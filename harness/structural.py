@@ -3,8 +3,8 @@
 
   py -3.13 harness/structural.py --prog p00_calib --candidate path/to/candidate.c
 
-The default V2 scorer is implemented in structure_v2.py.
-The frozen V1 diagnostic combines four continuous components (all in [0, 1]):
+The v1 scorer is structure.py applied to normalized source. See normalize.py.
+`raw` skips the normalization. The `legacy` diagnostic combines four continuous components (all in [0, 1]):
 
   ast_similarity   0.40  per-function normalized AST node-type sequence and
                          normalized token sequence similarity (difflib ratio,
@@ -553,13 +553,13 @@ def _collect_typedefs(trees) -> dict[str, str]:
     return aliases
 
 
-def analyze_sources(files: list[Path]) -> dict:
+def analyze_sources(files: list[Path], prepare=bytes) -> dict:
     """Parse C/H files and return functions + identifier/type aggregates."""
     trees = []
     parse_errors = 0
     total_nodes = 0
     for p in files:
-        data = p.read_bytes()
+        data = prepare(p.read_bytes())
         tree = _PARSER.parse(data)
         trees.append((tree, p))
         for n in _walk(tree.root_node):
@@ -845,21 +845,25 @@ def collect_sources(path: Path) -> list[Path]:
     return files
 
 
-def structural_score(gt_src_dir: Path, candidate_path: Path, *, version="v2") -> dict:
+def structural_score(gt_src_dir: Path, candidate_path: Path, *, version="v1") -> dict:
     gt_files = collect_sources(Path(gt_src_dir))
     cand_files = collect_sources(Path(candidate_path))
     if not gt_files or not cand_files:
         raise ValueError("L5 requires C source files for both reference and candidate")
-    gt = analyze_sources(gt_files)
+    if version not in ("v1", "raw", "legacy"):
+        raise ValueError(version)
+    prepare = bytes
+    if version == "v1":
+        from normalize import normalize as prepare
+    gt = analyze_sources(gt_files, prepare)
     if not gt["functions"]:
         raise ValueError(f"L5 found no reference functions in {gt_src_dir}")
-    cand = analyze_sources(cand_files)
+    cand = analyze_sources(cand_files, prepare)
     res = compare_analyses(gt, cand)
-    if version == "v2":
-        import structure_v2
-        res = structure_v2.compare(gt_files, cand_files, res)
-    elif version != "v1":
-        raise ValueError(version)
+    if version != "legacy":
+        import structure
+        res = structure.compare(gt_files, cand_files, res, prepare)
+        res["version"] = version
     res["gt_files"] = [str(p) for p in gt_files]
     res["candidate_files"] = [str(p) for p in cand_files]
     return res
@@ -867,7 +871,7 @@ def structural_score(gt_src_dir: Path, candidate_path: Path, *, version="v2") ->
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--version", choices=("v1","v2"), default="v2")
+    ap.add_argument("--version", choices=("v1","raw","legacy"), default="v1")
     ap.add_argument("--prog", help="program id (ground truth programs/<prog>/src)")
     ap.add_argument("--gt", help="explicit ground-truth source dir/file")
     ap.add_argument("--candidate", required=True)

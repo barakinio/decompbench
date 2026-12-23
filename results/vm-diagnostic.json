@@ -28,7 +28,7 @@
     ]
   },
   "changed_sha256": "b8fe4049d1e63fd8441d57b663b0c7981435a40624ea76d83ad0baebc7391cc6",
-  "experiment": "Pre-v2 Sol p02_vm/B0/ida rep0, diagnostic only, excluded from rankings",
+  "experiment": "Pre-release Sol p02_vm/B0/ida rep0, diagnostic only, excluded from rankings",
   "original_sha256": "8c9ba0eb4c5991213a3ccfd8919f5e6297aa12cb16d90fa8f7620e74ed8413c1",
   "quoted_strings": {
     "ld": "load",

@@ -1,7 +1,12 @@
-"""Score DecompBench v2 as text. Only the behavior command executes submitted C."""
+"""Score DecompBench v1 as text.
+
+Only `behavior` and `confirm` compile and run C.
+"""
 import argparse
+from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 import hashlib
+from itertools import permutations
 import json
 import os
 from pathlib import Path
@@ -46,11 +51,37 @@ def verify():
 @lru_cache(maxsize=1)
 def cases(prog):
     golden = behavior.load_golden(prog)
-    fuzz = behavior._load_fuzz_cache(ROOT / "cases" / (prog + ".jsonl.gz"), 10000)
+    fuzz = behavior.load_fuzz(prog)
+    extra = behavior.load_extra(prog)
     subset, _ = behavior.select_adversarial(golden, fuzz)
-    if not golden or not subset:
+    if not golden or not subset or not extra:
         raise ValueError(f"Missing tests for {prog}")
-    return {"L2": golden, "L3": fuzz, "L4": subset}
+    return {"L2": golden, "L3": fuzz, "L4": subset, "extra": extra}
+
+
+def similarity(job):
+    """(reference program, path to score, scorer version) for a process pool."""
+    from structural import structural_score
+    prog, path, version = job
+    s = structural_score(ROOT / "programs" / prog / "src", path, version=version)
+    return {"L5": s["score"], **{k: s[k] for k in COMPONENTS}}
+
+
+def programs(tasks):
+    return sorted({k.split("/")[0] for k in tasks})
+
+
+def wrong_programs(tasks):
+    """Score every reference program as an answer for each of the others."""
+    pairs = list(permutations(programs(tasks), 2))
+    with ProcessPoolExecutor() as pool:
+        scores = list(pool.map(similarity, [(a, ROOT / "programs" / b / "src", "v1") for a, b in pairs]))
+    return {a: {b: s["L5"] for (x, b), s in zip(pairs, scores) if x == a} for a in programs(tasks)}
+
+
+def raw_scores(tasks):
+    with ProcessPoolExecutor() as pool:
+        return dict(zip(tasks, pool.map(similarity, [(k.split("/")[0], ROOT / "baselines" / (k + ".c"), "v1") for k in tasks])))
 
 
 def check(tasks, rescore):
@@ -58,7 +89,7 @@ def check(tasks, rescore):
     raw = read("results/baselines.json")
     if len(tasks) != 100 or set(raw) != set(tasks):
         raise ValueError("Expected 100 matching tasks")
-    totals = dict.fromkeys(("L2", "L3", "L4"), 0)
+    totals = dict.fromkeys(("L2", "L3", "L4", "extra"), 0)
     for prog in sorted({k.split("/")[0] for k in tasks}):
         src = ROOT / "programs" / prog / "src"
         if structural_score(src, src)["score"] != 1:
@@ -67,12 +98,12 @@ def check(tasks, rescore):
             totals[level] += len(items)
     print(f"{len(tasks)} prompts, reference self-comparisons passed, cases {totals}")
     if rescore:
-        for key, ref in raw.items():
-            result = structural_score(ROOT / "programs" / key.split("/")[0] / "src",
-                                      ROOT / "baselines" / (key + ".c"))
-            if result["score"] != ref["L5"] or any(result[k] != ref[k] for k in COMPONENTS):
+        for key, result in raw_scores(tasks).items():
+            if any(result[k] != raw[key][k] for k in ("L5", *COMPONENTS)):
                 raise ValueError(f"Baseline mismatch for {key}")
-        print("Reproduced all 100 baseline scores and their components.")
+        if wrong_programs(tasks) != read("results/floor.json"):
+            raise ValueError("Wrong-program floor mismatch")
+        print("Reproduced all 100 baseline scores, their components and the wrong-program floor.")
 
 
 def export(tasks, dest):
@@ -91,7 +122,7 @@ def evaluate(prog, path, work):
     comp = behavior.compile_and_link(path, work)
     if comp["compile_rc"] == 90:
         raise RuntimeError("MSVC environment setup failed")
-    status = {"L0": comp["l0_pass"], "L1": False, "L2": None, "L3": None, "L4": None}
+    status = {"L0": comp["l0_pass"], "L1": False, "L2": None, "L3": None, "L4": None, "extra": None}
     if not status["L0"] or not comp["link_exe_exists"]:
         return status
     exe = Path(comp["exe"])
@@ -121,11 +152,11 @@ def grade(key, rep, model, answer, execute):
     prog = key.split("/")[0]
     text = answer.read_text(encoding="utf-8-sig")
     code, meta = extract_code(text)
-    row = dict(task=key, rep=rep, model=model, extraction=meta["strategy"], behavior=None,
+    row = dict(task=key, rep=rep, model=model, extraction=meta["strategy"], behavior=None, scorer="v1",
                candidate_sha256=sha((code or "").encode()), L5=0., **dict.fromkeys(COMPONENTS, 0.))
     if not code:
         if execute:
-            row["behavior"] = dict(L0=False, L1=False, L2=None, L3=None, L4=None)
+            row["behavior"] = dict(L0=False, L1=False, L2=None, L3=None, L4=None, extra=None)
         return row
     with tempfile.TemporaryDirectory(prefix="db_") as tmp:
         path = Path(tmp) / "answer.c"
@@ -137,9 +168,24 @@ def grade(key, rep, model, answer, execute):
     return row
 
 
+def confirm(tasks):
+    """Check that the MSVC-built references produce every expected output."""
+    failed = 0
+    for prog in programs(tasks):
+        with tempfile.TemporaryDirectory(prefix="db_") as tmp:
+            comp = behavior.compile_and_link(ROOT / "programs" / prog / "src", Path(tmp))
+            if not comp["link_exe_exists"]:
+                raise SystemExit(f"{prog} did not build\n{comp['compile_log']}\n{comp['link_log']}")
+            for level in ("L2", "extra"):
+                r = behavior.evaluate_cases(Path(comp["exe"]), cases(prog)[level])
+                failed += r["total"] - r["passed"]
+                print(prog, level, f"{r['passed']}/{r['total']}", *r["failures_sample"][:3], flush=True)
+    raise SystemExit(f"{failed} expected outputs are wrong." if failed else 0)
+
+
 def perfect(status):
     return bool(status and status["L0"] and status["L1"] and all(
-        status[k] and status[k][0] == status[k][1] > 0 for k in ("L2", "L3", "L4")))
+        status.get(k) and status[k][0] == status[k][1] > 0 for k in ("L2", "L3", "L4", "extra")))
 
 
 def main():
@@ -157,8 +203,14 @@ def main():
         if name == "behavior":
             p.add_argument("--execute-in-vm", action="store_true", required=True,
                            help="I am running inside a disposable isolated VM. This tool provides no sandbox.")
+    p = sub.add_parser("confirm", help="Check expected outputs against MSVC-built references")
+    p.add_argument("--execute-in-vm", action="store_true", required=True)
     args = parser.parse_args()
     tasks = verify()
+    if getattr(args, "execute_in_vm", False) and (os.name != "nt" or not behavior.VCVARS.is_file()):
+        parser.error("Use an isolated Windows VM and set DECOMPBENCH_VCVARS to vcvars64.bat")
+    if args.action == "confirm":
+        return confirm(tasks)
     if args.action == "verify":
         return check(tasks, args.baselines)
     if args.task:
@@ -168,8 +220,6 @@ def main():
     if args.action == "export":
         return export(tasks, args.folder)
     execute = args.action == "behavior"
-    if execute and (os.name != "nt" or not behavior.VCVARS.is_file()):
-        parser.error("Use an isolated Windows VM and set DECOMPBENCH_VCVARS to vcvars64.bat")
     if args.out.exists():
         parser.error("Output already exists. Choose a fresh --out file.")
     jobs = [(key, rep, answer_path(args.folder, key, rep))
