@@ -1,0 +1,25 @@
+
+        push 6
+        store 0
+        call fact
+        print
+        halt
+    fact:
+        load 0
+        push 2
+        lt
+        jz rec
+        push 1
+        ret
+    rec:
+        load 0
+        store 1
+        load 0
+        push 1
+        sub
+        store 0
+        call fact
+        load 1
+        mul
+        ret
+    

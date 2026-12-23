@@ -1,0 +1,21 @@
+
+        push 0
+        push 5
+        sub
+        print
+        push 7
+        neg
+        print
+        push 0
+        not
+        print
+        push 3
+        push 3
+        eq
+        print
+        push 3
+        push 4
+        lt
+        print
+        halt
+    

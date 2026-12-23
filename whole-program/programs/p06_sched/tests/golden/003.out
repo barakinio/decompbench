@@ -1,0 +1,13 @@
+run s1 0
+run s2 0
+run s1 1
+run s2 1
+run s2 2
+run s2 3
+done s2 5
+run s1 2
+run s1 3
+run s1 4
+run s1 5
+done s1 11
+ticks 12

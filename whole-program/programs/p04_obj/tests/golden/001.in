@@ -1,0 +1,16 @@
+new accum
+new offset 1
+new mix 0 1
+new mix 2 0
+info 0
+info 1
+info 2
+info 3
+release 0
+stats
+release 1
+stats
+release 2
+stats
+release 3
+stats

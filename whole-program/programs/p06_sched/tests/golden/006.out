@@ -1,0 +1,18 @@
+run p 0
+run q 0
+run r 0
+run p 1
+run q 1
+run r 1
+done r 5
+run p 2
+run q 2
+run p 3
+run q 3
+run p 4
+run p 5
+done p 11
+run q 4
+run q 5
+done q 13
+ticks 14

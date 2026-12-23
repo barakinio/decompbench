@@ -1,0 +1,7 @@
+new 0 accum
+new 1 accum
+new 2 mix
+release 2 freed=1 live=2
+release 0 freed=1 live=1
+release 1 freed=1 live=0
+ERR handle

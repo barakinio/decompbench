@@ -1,0 +1,8 @@
+run a 0
+run b 0
+run a 1
+run b 1
+done b 3
+run a 2
+done a 4
+ticks 5

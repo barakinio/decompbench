@@ -1,0 +1,21 @@
+
+        push 1
+        push 2
+        push 3
+        swap
+        print
+        print
+        print
+        push 5
+        push 6
+        over
+        print
+        push 7
+        push 8
+        push 9
+        rot
+        print
+        print
+        print
+        halt
+    

@@ -1,0 +1,11 @@
+
+        push 100
+        push 7
+        div
+        print
+        push 100
+        push 7
+        mod
+        print
+        halt
+    

@@ -1,0 +1,4 @@
+new 5 id=1
+get 5 4294967295
+get 5 0
+collect marked=1 freed=0 live=1 bytes=128
