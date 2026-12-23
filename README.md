@@ -33,7 +33,7 @@ The boundary outputs were drafted from the reference source on Linux, then confi
 
 DeepSeek V4.1 Flash 1214 Free generated the ten reference programs. Shared coding conventions can influence the scores, especially for related models. The [loop-style check](results/loop-style.json) is the experiment that led to the normalization. It used a pre-release scorer, so its totals differ from the table above.
 
-Sol used Codex CLI, Opus used Claude Code subagents, and the Gemini return reports Bucks subagents running `gemini-4-neon`. The Gemini prompt and answer digests checked out. The return did not include solver transcripts.
+Sol used Codex CLI, Opus used Claude Code subagents, and Gemini used Hermes subagents running `gemini-4-neon`. The Gemini prompt and answer digests checked out. The return did not include solver transcripts.
 
 For 204 Gemini submissions we started a fresh process for every test case. For the remaining 96 we used one Windows AppContainer process per submission, reloading the candidate DLL between cases. This resets the program's globals while sharing process state. We checked five previously graded submissions, including one with known failures. All five matched the saved pass counts and failure samples.
 
