@@ -4,6 +4,8 @@ How much of a C program can a model recover from a decompiler listing? Give it a
 
 **TL;DR:** Gemini and Opus tie for first, and Sol trails.
 
+Read the write-up: [Can LLMs turn decompiler output back into source code?](https://barakinio.github.io/decompbench/)
+
 ![DecompBench scores](figures/scores.svg)
 
 [See an exact prompt](prompts/p00_calib/B0/ida.md) · [Browse the task list](tasks.json) · [Inspect the grades](results/attempts.json) · [Compare programs](figures/programs.svg)
